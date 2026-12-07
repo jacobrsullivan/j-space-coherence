@@ -1,0 +1,45 @@
+{
+  "cases_sha256": "354c7bab2ff910920a2110f8e5f445a5dbc7c6c624aa4bf887177c46992f9e03",
+  "configurations": 128,
+  "design_sha256": "60431ae5ff174f279d8168ff3287d41fde32fcfb2efced5f1d270e0fe595d59f",
+  "donor_oriented": 128,
+  "equal_world": {
+    "common": {
+      "mean": 9.680254839360714,
+      "world_95": [
+        8.763697680085897,
+        10.656135935336351
+      ]
+    },
+    "map_dependent": {
+      "mean": 1.7143464535474777,
+      "world_95": [
+        1.0264816531911491,
+        2.5549855019897216
+      ]
+    },
+    "matching": {
+      "mean": 11.394601292908192,
+      "world_95": [
+        10.16144239231944,
+        12.663270600140093
+      ]
+    },
+    "opposing": {
+      "mean": 7.965908385813236,
+      "world_95": [
+        6.860048288851976,
+        9.293019620329142
+      ]
+    }
+  },
+  "manifest_sha256": "1ede1d050e7ea1ff2a4fe75aa59fa167f63af63c99ca5f886bbf1e74cdefe3fd",
+  "matching_positive": 128,
+  "minimum_centered_response_rmse": 0.5717679653133152,
+  "other_signs": 0,
+  "parent_checksums_sha256": "3471798fdd34c15fd75c9f1381471d83dc1919d408495efba88491bba12d393b",
+  "receiver_reversals": 0,
+  "same_two_donors_checked": 128,
+  "stage": "score",
+  "worlds": 8
+}

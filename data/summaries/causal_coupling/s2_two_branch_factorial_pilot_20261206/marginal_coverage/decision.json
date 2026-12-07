@@ -1,0 +1,46 @@
+{
+  "arms": {
+    "natural_both": {
+      "actual_lower_mean": 0.2230234730119806,
+      "actual_positive": 6,
+      "conjunction_with_raw": 3,
+      "grouped_contradictions": 2,
+      "grouped_ties": 0,
+      "max_lp_error": 4.440892098500626e-16,
+      "n": 8,
+      "positive": {
+        "0.8": 1,
+        "0.95": 4,
+        "1.0": 6
+      },
+      "raw_contradictions": 3,
+      "scored_raw": 8,
+      "worlds": 8
+    }
+  },
+  "cases_sha256": "1da7f7f9c16dfe166b091d305f7efeb50c1ddf9cc6c0d5322ce46ce6e255e24d",
+  "counts": {
+    "actual_lower_mean": 0.2230234730119806,
+    "actual_positive": 6,
+    "conjunction_with_raw": 3,
+    "grouped_contradictions": 2,
+    "grouped_ties": 0,
+    "max_lp_error": 4.440892098500626e-16,
+    "n": 8,
+    "positive": {
+      "0.8": 1,
+      "0.95": 4,
+      "1.0": 6
+    },
+    "raw_contradictions": 3,
+    "scored_raw": 8,
+    "worlds": 8
+  },
+  "mode": "joint",
+  "proof": {
+    "events": "720dc91ab318983ee50d33db4ac949682d82c965838e0d5e62a72f1fa9ce27a4",
+    "parent": "f41a06e328845bdad876723672f4d9a1e891a16bafc64e885927d0cf74a82aa7"
+  },
+  "scorer": "bcecbdab9817b642c9f83a46e2032b9126716124afa59e4691ae908f49c4b8d2",
+  "tolerance": 1e-08
+}

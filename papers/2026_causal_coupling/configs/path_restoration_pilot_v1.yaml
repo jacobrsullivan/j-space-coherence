@@ -1,0 +1,29 @@
+assay: path_restoration
+batch_size: 3
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 3c4011b2bc6874310186c0892e4c90a61d8c59d99d94274c75d218b140fd5de5
+evidence_layer: 24
+layer: 40
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  lens_filename: qwen3.6-27b/lens.pt
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+  lens_size_bytes: 6606048507
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-05-v1-path-restoration.md
+random_seed: 2026125020
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-05-v1-path-restoration-pilot.md
+representation: explicit_route_sets
+schedules: 2
+seed: 2026125171
+verifier_layer: 48
+weights: results/summaries/direct_verdict_write_fit_20261205/weights.npz
+weights_sha256: 912b8a5e48b48425cc555318a703b52f40ed61e617885d29c00863fd36e821e1

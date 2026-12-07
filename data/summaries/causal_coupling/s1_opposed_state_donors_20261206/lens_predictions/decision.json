@@ -1,0 +1,83 @@
+{
+  "configurations": 128,
+  "forecasts_sha256": "dda217f7603d7352b0375a8646c45c8d9c18641d6d1f3ee2796566250500bc9c",
+  "max_identity_error": 2.0261570199409107e-15,
+  "reversed_matching_margin_mae": 19.360509678721428,
+  "source_manifest_sha256": "1ede1d050e7ea1ff2a4fe75aa59fa167f63af63c99ca5f886bbf1e74cdefe3fd",
+  "statistics": {
+    "jpp": {
+      "jpp_mse_gain": 0.0,
+      "margin_mae": 6.768245335668325,
+      "opposed_rmse": 1.9062863918938135,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "matching_native": {
+      "jpp_mse_gain": -2.3262533832854198,
+      "margin_mae": 3.759765937924385,
+      "opposed_rmse": 1.1435359306266304,
+      "world_95": [
+        -3.6808601417387052,
+        -1.277264230424943
+      ]
+    },
+    "ordinary": {
+      "jpp_mse_gain": -1.3141844859775207,
+      "margin_mae": 4.2178448317572474,
+      "opposed_rmse": 1.5230703601416493,
+      "world_95": [
+        -1.868395718487029,
+        -0.797645214980672
+      ]
+    },
+    "ordinary_ridge": {
+      "jpp_mse_gain": -0.14684630167559792,
+      "margin_mae": 6.173101927280749,
+      "opposed_rmse": 1.8673728889121035,
+      "world_95": [
+        -1.0886098909764945,
+        0.736566609990808
+      ]
+    },
+    "public": {
+      "jpp_mse_gain": -0.011180761446121623,
+      "margin_mae": 7.2919073342345655,
+      "opposed_rmse": 1.9033515299264643,
+      "world_95": [
+        -1.2441001889073973,
+        0.8678791229086258
+      ]
+    },
+    "residual_ridge": {
+      "jpp_mse_gain": -0.4576767405576567,
+      "margin_mae": 6.204970419004015,
+      "opposed_rmse": 1.7822039915121606,
+      "world_95": [
+        -1.7601509984789696,
+        0.8552741069096533
+      ]
+    },
+    "scaled_ordinary": {
+      "jpp_mse_gain": 0.7454065185071899,
+      "margin_mae": 7.43176396018185,
+      "opposed_rmse": 2.0926859120342747,
+      "world_95": [
+        0.03872382309639639,
+        1.4843907588398593
+      ]
+    },
+    "zero": {
+      "jpp_mse_gain": 0.3155495024964616,
+      "margin_mae": 7.965908385813236,
+      "opposed_rmse": 1.9873291902490626,
+      "world_95": [
+        -1.3028432205687448,
+        1.9312689738091855
+      ]
+    }
+  },
+  "vectors_sha256": "51f7d5b028b3e68e8c42c518a5da4a7518ab4f8f0da00d1c5a87ca48eabd69ca",
+  "worlds": 8
+}

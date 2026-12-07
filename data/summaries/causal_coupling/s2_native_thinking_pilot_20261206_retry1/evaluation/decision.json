@@ -1,0 +1,53 @@
+{
+  "blind_pairs": 82,
+  "clean_anchor_triples": 82,
+  "closed_assignments": 0,
+  "closed_correct_assignments": 0,
+  "closed_generations": 0,
+  "contrasts": {
+    "random": {
+      "gain": 0.4375,
+      "world_95": [
+        0.359375,
+        0.515625
+      ]
+    },
+    "sham": {
+      "gain": 0.4375,
+      "world_95": [
+        0.359375,
+        0.515625
+      ]
+    },
+    "unrelated": {
+      "gain": 0.4375,
+      "world_95": [
+        0.359375,
+        0.515625
+      ]
+    }
+  },
+  "donor_correct": 65,
+  "editable": 82,
+  "empty_correct": 69,
+  "flips": 2,
+  "generated_tokens": 23040,
+  "invariants": 8,
+  "labeled": 92,
+  "labeled_both_routes": 96,
+  "matched_controls": 82,
+  "per_route": {
+    "0": 0,
+    "1": 2
+  },
+  "repeat": false,
+  "target_by_arm": {
+    "alternate": 28,
+    "anchor": 0,
+    "random": 0,
+    "sham": 0,
+    "unrelated": 0
+  },
+  "textual_triples": 50,
+  "unique_generations": 90
+}

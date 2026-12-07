@@ -1,0 +1,136 @@
+{
+  "all_natural_generation_correct": {
+    "recipient_active": 128,
+    "recipient_sentinel": 128,
+    "source_only_active": 128,
+    "source_only_sentinel": 128
+  },
+  "cell_counts": {
+    "active_first": 4,
+    "active_last": 26,
+    "sentinel_first": 0,
+    "sentinel_last": 5
+  },
+  "checks": {
+    "by_schedule": true,
+    "effect": true,
+    "paired_sign": true,
+    "upstream": true
+  },
+  "common_support": 37,
+  "effects": {
+    "interaction": {
+      "high": 0.5394929303015629,
+      "low": -0.008242930301562867,
+      "mean": 0.265625,
+      "schedule_values": [
+        0.375,
+        0.4375,
+        0.1875,
+        0.0625
+      ]
+    },
+    "position": {
+      "high": 0.2735076632917477,
+      "low": 0.14836733670825233,
+      "mean": 0.2109375,
+      "schedule_values": [
+        0.25,
+        0.21875,
+        0.15625,
+        0.21875
+      ]
+    },
+    "position_for_active": {
+      "high": 0.5160049591597261,
+      "low": 0.1714950408402739,
+      "mean": 0.34375,
+      "schedule_values": [
+        0.4375,
+        0.4375,
+        0.25,
+        0.25
+      ]
+    },
+    "position_for_sentinel": {
+      "high": 0.20326532658349533,
+      "low": -0.04701532658349533,
+      "mean": 0.078125,
+      "schedule_values": [
+        0.0625,
+        0.0,
+        0.0625,
+        0.1875
+      ]
+    },
+    "role": {
+      "high": 0.39983378223761706,
+      "low": -0.009208782237617064,
+      "mean": 0.1953125,
+      "schedule_values": [
+        0.3125,
+        0.28125,
+        0.15625,
+        0.03125
+      ]
+    },
+    "role_at_first": {
+      "high": 0.14370176647656943,
+      "low": -0.01870176647656943,
+      "mean": 0.0625,
+      "schedule_values": [
+        0.125,
+        0.0625,
+        0.0625,
+        0.0
+      ]
+    },
+    "role_at_last": {
+      "high": 0.6666010028733995,
+      "low": -0.010351002873399517,
+      "mean": 0.328125,
+      "schedule_values": [
+        0.5,
+        0.5,
+        0.25,
+        0.0625
+      ]
+    }
+  },
+  "final_raw_semantic_disagreements": 0,
+  "gains": 27,
+  "generation_raw_semantic_disagreements": 0,
+  "identity_max_abs_diff": {
+    "candidate_logits": 0.0,
+    "entropy": 0.0,
+    "margin": 0.0
+  },
+  "losses": 0,
+  "natural_maps_by_order": {
+    "active_first": 37,
+    "active_last": 64
+  },
+  "natural_support_by_order": {
+    "active_first": 37,
+    "active_last": 64
+  },
+  "paired_sign_p": 7.450580596923828e-09,
+  "pass_policy": true,
+  "policy": {
+    "high": 0.5710521705601738,
+    "low": 0.27269782943982623,
+    "mean": 0.421875,
+    "schedule_values": [
+      0.3125,
+      0.375,
+      0.5,
+      0.5
+    ]
+  },
+  "six_answers_by_order": {
+    "active_first": 37,
+    "active_last": 64
+  },
+  "upstream_change": 0.0,
+  "worlds": 64
+}

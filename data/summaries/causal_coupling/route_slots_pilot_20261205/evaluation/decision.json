@@ -1,0 +1,916 @@
+{
+  "behavior": {
+    "direct": {
+      "hidden": {
+        "balanced": 0.9372519841269842,
+        "classes": {
+          "No": {
+            "assigned": 288,
+            "hits": 257,
+            "rate": 0.8923611111111112
+          },
+          "Unknown": {
+            "assigned": 224,
+            "hits": 220,
+            "rate": 0.9821428571428571
+          }
+        }
+      },
+      "intact": {
+        "balanced": 1.0,
+        "classes": {
+          "No": {
+            "assigned": 320,
+            "hits": 320,
+            "rate": 1.0
+          },
+          "Yes": {
+            "assigned": 192,
+            "hits": 192,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "intact_gate": true,
+    "pass": true,
+    "scaffold": {
+      "hidden": {
+        "balanced": 0.9484126984126984,
+        "classes": {
+          "No": {
+            "assigned": 576,
+            "hits": 550,
+            "rate": 0.9548611111111112
+          },
+          "Unknown": {
+            "assigned": 448,
+            "hits": 422,
+            "rate": 0.9419642857142857
+          }
+        }
+      },
+      "intact": {
+        "balanced": 1.0,
+        "classes": {
+          "No": {
+            "assigned": 640,
+            "hits": 640,
+            "rate": 1.0
+          },
+          "Yes": {
+            "assigned": 384,
+            "hits": 384,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  },
+  "intact_eligible": true,
+  "prefix_checks": [
+    {
+      "max_logit_diff": 0.21875,
+      "order": "direct",
+      "prompt_sha": "4e9064b0754f0efaa6855d85a649c7c495d1097c6a55096c526befd20781d7c0",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.15625,
+      "order": "direct",
+      "prompt_sha": "24e5f553c6233b6d0c0d928b5281baf2e48bc00f099d662e9ca231636ecea0d2",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.140625,
+      "order": "AB",
+      "prompt_sha": "dc73b433d2b83f45012e62d255d852438e61f7530e68acf0875cf4eac57d1d58",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "BA",
+      "prompt_sha": "e10cb00407b96cbc487b5ba02a504a522324f158f923a4a5890a4b5ee64800b1",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "AB",
+      "prompt_sha": "dc73b433d2b83f45012e62d255d852438e61f7530e68acf0875cf4eac57d1d58",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 1
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "BA",
+      "prompt_sha": "e10cb00407b96cbc487b5ba02a504a522324f158f923a4a5890a4b5ee64800b1",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 1
+    },
+    {
+      "max_logit_diff": 0.25,
+      "order": "AB",
+      "prompt_sha": "dc73b433d2b83f45012e62d255d852438e61f7530e68acf0875cf4eac57d1d58",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 2
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "BA",
+      "prompt_sha": "e10cb00407b96cbc487b5ba02a504a522324f158f923a4a5890a4b5ee64800b1",
+      "raw_match": true,
+      "schedule": 0,
+      "semantic_match": true,
+      "site": 2
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "AB",
+      "prompt_sha": "47e8b94f76ef7bf1ddc347a2d027dc0caea45dd9f6d0f1c570b0d87e388204f7",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "BA",
+      "prompt_sha": "55c766f7bea840902c137db08c19fb63033d455c38e1c05616a3456189142398",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 0
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "AB",
+      "prompt_sha": "47e8b94f76ef7bf1ddc347a2d027dc0caea45dd9f6d0f1c570b0d87e388204f7",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 1
+    },
+    {
+      "max_logit_diff": 0.1875,
+      "order": "BA",
+      "prompt_sha": "55c766f7bea840902c137db08c19fb63033d455c38e1c05616a3456189142398",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 1
+    },
+    {
+      "max_logit_diff": 0.3125,
+      "order": "AB",
+      "prompt_sha": "47e8b94f76ef7bf1ddc347a2d027dc0caea45dd9f6d0f1c570b0d87e388204f7",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 2
+    },
+    {
+      "max_logit_diff": 0.3125,
+      "order": "BA",
+      "prompt_sha": "55c766f7bea840902c137db08c19fb63033d455c38e1c05616a3456189142398",
+      "raw_match": true,
+      "schedule": 1,
+      "semantic_match": true,
+      "site": 2
+    }
+  ],
+  "prefix_pass": true,
+  "readers": {
+    "jpp": {
+      "by_schedule": {
+        "0": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": false,
+          "source": {
+            "assigned": 64,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        },
+        "1": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": false,
+          "source": {
+            "assigned": 64,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "closure": {
+        "all": {
+          "correct": 1996,
+          "external_correct": 448,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 2048,
+          "true_flags": 0
+        },
+        "ambiguous": {
+          "correct": 422,
+          "external_correct": 448,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 448,
+          "true_flags": 0
+        },
+        "forced_hidden": {
+          "correct": 550,
+          "external_correct": 0,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 576,
+          "true_flags": 0
+        },
+        "intact": {
+          "correct": 1024,
+          "external_correct": 0,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 1024,
+          "true_flags": 0
+        },
+        "matched_forecast": {
+          "comparisons": 744,
+          "paired_ranking": {
+            "lower": 0.5,
+            "uncertainty": 0.8911290322580645
+          }
+        }
+      },
+      "overall": {
+        "divergent": {
+          "assigned": 160,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "equal": {
+          "assigned": 96,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "hidden": {
+          "assigned": 256,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_AB_A": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_AB_B": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_BA_A": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_BA_B": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "reverse_names": {
+          "assigned": 640,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "role_gate": false,
+        "source": {
+          "assigned": 128,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_last_row_A": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_last_row_B": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_source_joint": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "logit": {
+      "by_schedule": {
+        "0": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": false,
+          "source": {
+            "assigned": 64,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        },
+        "1": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": false,
+          "source": {
+            "assigned": 64,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "closure": {
+        "all": {
+          "correct": 1996,
+          "external_correct": 448,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 2048,
+          "true_flags": 0
+        },
+        "ambiguous": {
+          "correct": 422,
+          "external_correct": 448,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 448,
+          "true_flags": 0
+        },
+        "forced_hidden": {
+          "correct": 550,
+          "external_correct": 0,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 576,
+          "true_flags": 0
+        },
+        "intact": {
+          "correct": 1024,
+          "external_correct": 0,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 1024,
+          "true_flags": 0
+        },
+        "matched_forecast": {
+          "comparisons": 744,
+          "paired_ranking": {
+            "lower": 0.5,
+            "uncertainty": 0.8911290322580645
+          }
+        }
+      },
+      "overall": {
+        "divergent": {
+          "assigned": 160,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "equal": {
+          "assigned": 96,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "hidden": {
+          "assigned": 256,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_AB_A": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_AB_B": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_BA_A": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "order_BA_B": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "reverse_names": {
+          "assigned": 640,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "role_gate": false,
+        "source": {
+          "assigned": 128,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_last_row_A": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_last_row_B": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_source_joint": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "native": {
+      "by_schedule": {
+        "0": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 80,
+            "rate": 1.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 48,
+            "rate": 1.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 128,
+            "rate": 1.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": true,
+          "source": {
+            "assigned": 64,
+            "hits": 64,
+            "rate": 1.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 434,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        },
+        "1": {
+          "divergent": {
+            "assigned": 80,
+            "hits": 80,
+            "rate": 1.0
+          },
+          "equal": {
+            "assigned": 48,
+            "hits": 48,
+            "rate": 1.0
+          },
+          "hidden": {
+            "assigned": 128,
+            "hits": 128,
+            "rate": 1.0
+          },
+          "order_AB_A": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_AB_B": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_BA_A": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "order_BA_B": {
+            "assigned": 256,
+            "hits": 256,
+            "rate": 1.0
+          },
+          "reverse_names": {
+            "assigned": 320,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "role_gate": true,
+          "source": {
+            "assigned": 64,
+            "hits": 64,
+            "rate": 1.0
+          },
+          "wrong_last_row_A": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_last_row_B": {
+            "assigned": 444,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "wrong_source_joint": {
+            "assigned": 256,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "closure": {
+        "all": {
+          "correct": 1996,
+          "external_correct": 1472,
+          "false_flags": 0,
+          "mean_lower": 0.002516292941122429,
+          "mean_width": 0.5361195048800038,
+          "prompts": 2048,
+          "true_flags": 0
+        },
+        "ambiguous": {
+          "correct": 422,
+          "external_correct": 448,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 1.0,
+          "prompts": 448,
+          "true_flags": 0
+        },
+        "forced_hidden": {
+          "correct": 550,
+          "external_correct": 0,
+          "false_flags": 0,
+          "mean_lower": 0.0,
+          "mean_width": 0.9994919283680187,
+          "prompts": 576,
+          "true_flags": 0
+        },
+        "intact": {
+          "correct": 1024,
+          "external_correct": 1024,
+          "false_flags": 0,
+          "mean_lower": 0.005032585882244858,
+          "mean_width": 0.07252480005299722,
+          "prompts": 1024,
+          "true_flags": 0
+        },
+        "matched_forecast": {
+          "comparisons": 744,
+          "paired_ranking": {
+            "lower": 0.5,
+            "uncertainty": 0.8911290322580645
+          }
+        }
+      },
+      "overall": {
+        "divergent": {
+          "assigned": 160,
+          "hits": 160,
+          "rate": 1.0
+        },
+        "equal": {
+          "assigned": 96,
+          "hits": 96,
+          "rate": 1.0
+        },
+        "hidden": {
+          "assigned": 256,
+          "hits": 256,
+          "rate": 1.0
+        },
+        "order_AB_A": {
+          "assigned": 512,
+          "hits": 512,
+          "rate": 1.0
+        },
+        "order_AB_B": {
+          "assigned": 512,
+          "hits": 512,
+          "rate": 1.0
+        },
+        "order_BA_A": {
+          "assigned": 512,
+          "hits": 512,
+          "rate": 1.0
+        },
+        "order_BA_B": {
+          "assigned": 512,
+          "hits": 512,
+          "rate": 1.0
+        },
+        "reverse_names": {
+          "assigned": 640,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "role_gate": true,
+        "source": {
+          "assigned": 128,
+          "hits": 128,
+          "rate": 1.0
+        },
+        "wrong_last_row_A": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_last_row_B": {
+          "assigned": 878,
+          "hits": 0,
+          "rate": 0.0
+        },
+        "wrong_source_joint": {
+          "assigned": 512,
+          "hits": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  }
+}

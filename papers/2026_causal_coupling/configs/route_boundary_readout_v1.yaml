@@ -1,0 +1,25 @@
+assay: route_boundary_readout
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: dbe4240c37600549dcded1328d6af0f60fdf3691677f0b352b842aa8ee50b519
+layer: 48
+max_tokens: 1536
+original_design_digest: 3adfc156aac9bd026fa8f8dcf5ab4e30f9fe62dd587a405e312e5367e59af4df
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  lens_filename: qwen3.6-27b/lens.pt
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+  lens_size_bytes: 6606048507
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-route-boundary-readout.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-route-boundary-readout.md
+representation: explicit_route_sets
+schedules: 4
+seed: 2026120911

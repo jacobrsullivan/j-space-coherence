@@ -1,0 +1,110 @@
+{
+  "panels": {
+    "archive": {
+      "actual_corrections": {
+        "best": 134,
+        "confidence": 78,
+        "nested": 134,
+        "nuisance": 113,
+        "proposed": 135
+      },
+      "calls": 160,
+      "comparisons": {
+        "including_maximum": {
+          "attainable": false,
+          "max_additional": 11,
+          "maximum_gain": 0.0171875,
+          "methods": [
+            "best"
+          ]
+        },
+        "original": {
+          "attainable": true,
+          "max_additional": 32,
+          "maximum_gain": 0.05,
+          "methods": [
+            "nuisance"
+          ]
+        }
+      },
+      "correctable_misses": {
+        "best": 11,
+        "confidence": 67,
+        "nested": 11,
+        "nuisance": 32,
+        "proposed": 10
+      },
+      "errors": 245,
+      "inputs": [
+        "0acb49889ec6d05989d52c7c5504d89b6eaac84dcf94ff5b6c590697d02504cc",
+        "beb3a56e92c701e18b13d5fbbf3a696b901207b313d078e83954a884d7c5eaca"
+      ],
+      "n": 640,
+      "quota_oracle": 145,
+      "required_extra": 32,
+      "routed_accuracy": {
+        "best": 0.8265625,
+        "confidence": 0.7390625,
+        "nested": 0.8265625,
+        "nuisance": 0.79375,
+        "proposed": 0.828125
+      }
+    },
+    "polarity": {
+      "actual_corrections": {
+        "best": 15,
+        "confidence": 11,
+        "nested": 15,
+        "nuisance": 15,
+        "proposed": 15
+      },
+      "calls": 16,
+      "comparisons": {
+        "including_maximum": {
+          "attainable": false,
+          "max_additional": 1,
+          "maximum_gain": 0.015625,
+          "methods": [
+            "nuisance",
+            "best"
+          ]
+        },
+        "original": {
+          "attainable": false,
+          "max_additional": 1,
+          "maximum_gain": 0.015625,
+          "methods": [
+            "nuisance"
+          ]
+        }
+      },
+      "correctable_misses": {
+        "best": 1,
+        "confidence": 5,
+        "nested": 1,
+        "nuisance": 1,
+        "proposed": 1
+      },
+      "errors": 27,
+      "inputs": [
+        "245b335de25e039376b6cd15723d34584e84782e5a2dcea16f879c01ee278ac9",
+        "fa9c6d44ad6772d2a756f44b6862e608422e03630ae9484d2b08529c0821729c"
+      ],
+      "n": 64,
+      "quota_oracle": 16,
+      "required_extra": 4,
+      "routed_accuracy": {
+        "best": 0.8125,
+        "confidence": 0.75,
+        "nested": 0.8125,
+        "nuisance": 0.8125,
+        "proposed": 0.8125
+      }
+    }
+  },
+  "parents": [
+    "1c1d51d1f0abe45c0af58ab4a65197f0b5e0982e5e0c63ab49493b6e67db4a0b",
+    "5ee46b09233d2e0534b8caeb364caa8f809b9ecb364a2dbedd5d4d586dbae923"
+  ],
+  "worlds_sha256": "7728b541b116f3a6cce183549d5e4bcd3d8a442273744c9318a68d24493ccf97"
+}

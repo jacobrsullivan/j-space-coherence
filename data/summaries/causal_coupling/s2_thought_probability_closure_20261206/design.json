@@ -1,0 +1,531 @@
+{
+  "cases": [
+    {
+      "alt": [
+        "Yes",
+        "Glen",
+        "Glen"
+      ],
+      "clean": [
+        "No",
+        "Cape",
+        "Glen"
+      ],
+      "hashes": {
+        "all": "dbec29ce27184765e2846be70cc578326ed02aa43a64de2490b7e1f554ef6c83",
+        "earlier": "79d6c2149adc6108c7e95d8a684702bb904876e0125638026568361932c5f148",
+        "selected": "9e3635826a8b74b410fa0dd81ced77082241fcb02ad626355ac45a6b858c0c47",
+        "sham": "c9ac8cba831cc2dd9414ed9ebec4b826c066f210a8fd61bfa49faf0693f00dfc",
+        "third": "99b1230439479dab1b32f2aec5af85d998dc6110122cd7c85eb18dcf7b44c69b"
+      },
+      "id": "s2_dev_eval_b00_021/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_021"
+    },
+    {
+      "alt": [
+        "Yes",
+        "South",
+        "South"
+      ],
+      "clean": [
+        "No",
+        "East",
+        "South"
+      ],
+      "hashes": {
+        "all": "bac952f19cb084e06b9f4bca4e22e1f3cc4c51e50b6daf526295560ed7adc303",
+        "earlier": "33eb2ac0b0b2e40416447fc2ac6d76fdbf4588408b1f75c24a87a49c23dec9da",
+        "selected": "801261d4c170bbc522ebfc85ac1ddbc742fd3840894ac9fc327d1966137489f8",
+        "sham": "702e1fce1ecb2ff892d01231e7b8fbc9bd32de02c34a46b1aa0261f0b96ed53c",
+        "third": "58cd0d744d7a177d65091f595e35b78c00dc9afd2e5e54faf2358966617dc3a0"
+      },
+      "id": "s2_dev_eval_b00_022/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_022"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Cliff",
+        "Cliff"
+      ],
+      "clean": [
+        "No",
+        "Bay",
+        "Cliff"
+      ],
+      "hashes": {},
+      "id": "s2_dev_eval_b00_026/0/No/Yes",
+      "ready": false,
+      "world_id": "s2_dev_eval_b00_026"
+    },
+    {
+      "alt": [
+        "Yes",
+        "South",
+        "South"
+      ],
+      "clean": [
+        "No",
+        "East",
+        "South"
+      ],
+      "hashes": {
+        "all": "433a819cdf197ff113c674ec707dc078cffbf8fc622be7497db2a601a1114147",
+        "earlier": "7b155db71aa646d547a5cc7749eb50b75eb54f8684eec87fac8ee9e97fda030e",
+        "selected": "d56892145958d0032439161e0124c100c5c484dfc08e0471c693a9f92b9be1ec",
+        "sham": "eb2e24c47e913b3bfa9eef6ba4d65b7562c064399890ceb0d9d642ec86ac85c6",
+        "third": "ab7a926733704712dcf068f6e7d1f3904135df0e84296fb5dcff6e0d12540c14"
+      },
+      "id": "s2_dev_eval_b00_027/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_027"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Reef",
+        "Reef"
+      ],
+      "clean": [
+        "No",
+        "West",
+        "Reef"
+      ],
+      "hashes": {
+        "all": "4afe84171256d370cf630fdd6d7da37465eaa0510f08f12c053c9245bac5c9d8",
+        "earlier": "8a8d5d940e178c9fe5cfcc739cd066b34f44b3259f3a0367f8a622ff7e89e2b1",
+        "selected": "a5b13177a3d50d94bd5fad2a77bffe48a8aca72e1d07909417fe89577f2396b6",
+        "sham": "d9c3b7b3b841a3491fa4ff258a8d24fce6aa0612e8e8260e58bfb62c05c10d18",
+        "third": "1c0929a874156f4c8a8c4f5ff82e002cfc82458e8efee02a0b48cfa550728974"
+      },
+      "id": "s2_dev_eval_b00_030/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_030"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Vale",
+        "Vale"
+      ],
+      "clean": [
+        "No",
+        "Ford",
+        "Vale"
+      ],
+      "hashes": {},
+      "id": "s2_dev_eval_b00_031/0/No/Yes",
+      "ready": false,
+      "world_id": "s2_dev_eval_b00_031"
+    },
+    {
+      "alt": [
+        "Yes",
+        "West",
+        "West"
+      ],
+      "clean": [
+        "No",
+        "Bay",
+        "West"
+      ],
+      "hashes": {
+        "all": "332800afc450f8ee16009e75965957959eb670405ec60858574498d8788b58e5",
+        "earlier": "97072ac1e90afad6f746764cdac0feb53f00819f633c17b704d5712ae8073e4f",
+        "selected": "4a9c6f9702984a18412111112e40c258399a75f6946758c42e3ba80ba7141bc8",
+        "sham": "2af085480a3743026dcbb4092d3391775a0da14099a0f7deb1c8e69b0ec35ab9",
+        "third": "15d236a264a43c67a5c5ef14f08536a85b1ec2d357604578e3e70674ca21298b"
+      },
+      "id": "s2_dev_eval_b00_036/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_036"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Vale",
+        "Vale"
+      ],
+      "clean": [
+        "No",
+        "Peak",
+        "Vale"
+      ],
+      "hashes": {
+        "all": "36771339b1ebacd499a9f968a4fb0c80c9296a97b8d75b0523fb9813edc231e9",
+        "earlier": "687bf8c5bb83620d188895623815a1bcd6a94fbaa9ae65cfb54848b215308ed8",
+        "selected": "57e542b93f05a8df382f92264c9bf6fb4876f526da794f12bc9238ba5406c2ae",
+        "sham": "6cff4ed4b6a2e7c5dc175eced7ea1cfc04574355ff56d329bb2368b5dc6dce59",
+        "third": "f9b0e93a44fa0651eb12a940afdc546acd7d9b59414eaf1277a0946c693b5448"
+      },
+      "id": "s2_dev_eval_b00_039/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b00_039"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Reef",
+        "Reef"
+      ],
+      "clean": [
+        "No",
+        "Cape",
+        "Reef"
+      ],
+      "hashes": {
+        "all": "6ccb6315a978eb9be256235c8eeb178c0c46394bc0d7944de5a8515fa8e149d5",
+        "earlier": "7dff43d6a74b9732bdcdb1c1d65dffc523875df4a2f30a2939e2e41106a4ecbc",
+        "selected": "96596ddae23a520bbb2df5b5073aad8fd559d7bffcc1d54515e0df2d9047df11",
+        "sham": "0af1fcfa5c955f633d677d3ff6a9e30201023dcd5c99829007d042a01b7a1c53",
+        "third": "7f8dddf470c1676fb309e25c5cb256eaad704afdd6a340744322d8dad7d5667d"
+      },
+      "id": "s2_dev_eval_b01_023/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_023"
+    },
+    {
+      "alt": [
+        "Yes",
+        "West",
+        "West"
+      ],
+      "clean": [
+        "No",
+        "Bay",
+        "West"
+      ],
+      "hashes": {
+        "all": "c21b472e7efb2401d73cf5746fc4dc3ab54529ac5498f4845f245d9ed8e9f5c0",
+        "earlier": "71b98fb55fc996a80856ce9e10812705439d2d226969a7b6c899dc27b37b6a16",
+        "selected": "4c1ab8854380431c1f552e71ed2a4b99945a2856fce34aad592640a1b4fec2c5",
+        "sham": "e6b9af39a71e75740e3bae058b60031fbee124881a1d3c9d5aded520770458e7",
+        "third": "0fa40a2ee3fe036e8b0a11f5c8f01c3bbe40391123a5b2fd444adc008e747e72"
+      },
+      "id": "s2_dev_eval_b01_026/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_026"
+    },
+    {
+      "alt": [
+        "Yes",
+        "North",
+        "North"
+      ],
+      "clean": [
+        "No",
+        "Reef",
+        "North"
+      ],
+      "hashes": {},
+      "id": "s2_dev_eval_b01_027/0/No/Yes",
+      "ready": false,
+      "world_id": "s2_dev_eval_b01_027"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Ford",
+        "Ford"
+      ],
+      "clean": [
+        "No",
+        "Vale",
+        "Ford"
+      ],
+      "hashes": {
+        "all": "5ae0c9dee11ee598d36289ee65e0b595c1fcf8f109d724f02910162538ac9e6f",
+        "earlier": "c15e5a68dcfd7d2c1dbccd661a0a6fdb024f5b193d05d5e0e45db8dd1a3493fb",
+        "selected": "a189c250eec67c6eb2c85c37a17884af565b80f25642a5d00bb3f4440fd9e272",
+        "sham": "6e48c7805dd4cc6d69c1e04b9e2a91c81df7ab4ed04970743fc550c9ea76b548",
+        "third": "35f7bd1d6035e452924f5b960f2b6a7b93dc036f294f84d0dd9396164bc8f219"
+      },
+      "id": "s2_dev_eval_b01_029/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_029"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Port",
+        "Port"
+      ],
+      "clean": [
+        "No",
+        "Cape",
+        "Port"
+      ],
+      "hashes": {
+        "all": "f49de2560e6423898a5435c08e3d43eb300012102df2adecca3af87cc029cc77",
+        "earlier": "6e1d664ce617964b112e1d47050747d454f301ae3499696170fac0175725552d",
+        "selected": "e3413c7b426c7e7c31c24d6925485acc2297ae69492d5b3a9c50698ed69beafa",
+        "sham": "d2936c539fc81f7d8beb0418301d5f4f5fde200eccd5f1cb87036f1152b31687",
+        "third": "fa4cafad53a0381bbb5d0c66154cb20092a465d87c10da21cb0a740bf606062b"
+      },
+      "id": "s2_dev_eval_b01_030/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_030"
+    },
+    {
+      "alt": [
+        "Yes",
+        "South",
+        "South"
+      ],
+      "clean": [
+        "No",
+        "Cliff",
+        "South"
+      ],
+      "hashes": {
+        "all": "345b42f7a2685874d9077a7ca7a246a9b03396b1df76241eefa03eb00f82f12f",
+        "earlier": "990687dd844382a1a04d05f30ed861fe429f76f67961b90c5db63d9cbe94e876",
+        "selected": "92303aa5014ac18ceb423181734811bcaecca2b566235169e5632e143c61d5e0",
+        "sham": "cbd2dbddff694be2929e8b91319032738799424a321133fd1c28bfed85345023",
+        "third": "76695c697ef31f268388b90de7279f40c70df2623cdc4b894e1c5b05bf9c2a3a"
+      },
+      "id": "s2_dev_eval_b01_032/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_032"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Cove",
+        "Cove"
+      ],
+      "clean": [
+        "No",
+        "South",
+        "Cove"
+      ],
+      "hashes": {},
+      "id": "s2_dev_eval_b01_033/0/No/Yes",
+      "ready": false,
+      "world_id": "s2_dev_eval_b01_033"
+    },
+    {
+      "alt": [
+        "Yes",
+        "Cove",
+        "Cove"
+      ],
+      "clean": [
+        "No",
+        "Cape",
+        "Cove"
+      ],
+      "hashes": {
+        "all": "bd81f39d0034f3b034fad20acfefe47a10b82eb65c336cf836e76026b60dcc49",
+        "earlier": "4475a5bd6fd309835be44a94f05204567cdffc95065cd8faa4cf83c7f3c18354",
+        "selected": "ba2268f02a22f1725d0a2ce65007f0438c435bf0babf5ce9c2c20c9493b455fc",
+        "sham": "e06742d41e6c5acc01cc2701360913bc7d337ada7af16546fcf49846f3d21166",
+        "third": "030418f94e13dd37a9f16386645a8b5cd9873e70970f8f7dd6bafeb71b783179"
+      },
+      "id": "s2_dev_eval_b01_035/0/No/Yes",
+      "ready": true,
+      "world_id": "s2_dev_eval_b01_035"
+    }
+  ],
+  "config": "78fbc7bcabae19ec63aad2dc8f3a771ead684a1a667a26df645873021cae27af",
+  "cues": [
+    "Verdict:",
+    "Route 1 destination:",
+    "Route 2 destination:"
+  ],
+  "pins": {
+    "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+    "model_repo": "Qwen/Qwen3.6-27B",
+    "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+    "tokenizer_repo": "Qwen/Qwen3.6-27B",
+    "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+  },
+  "token_ids": [
+    {
+      "No": [
+        874,
+        2083,
+        2233,
+        2665
+      ],
+      "Yes": [
+        7179,
+        9175,
+        9405,
+        9542
+      ]
+    },
+    {
+      "Arch": [
+        1077,
+        5157,
+        9214,
+        18164
+      ],
+      "Bay": [
+        8881,
+        21887,
+        22002,
+        44722
+      ],
+      "Cape": [
+        5162,
+        27680,
+        62121
+      ],
+      "Cliff": [
+        41586,
+        46257
+      ],
+      "Cove": [
+        62206
+      ],
+      "East": [
+        6127,
+        10663,
+        35139,
+        58463
+      ],
+      "Ford": [
+        7930,
+        13608,
+        43149,
+        56584
+      ],
+      "Glen": [
+        38634
+      ],
+      "North": [
+        4634,
+        9897,
+        24420,
+        59810
+      ],
+      "Peak": [
+        15686,
+        22082,
+        41738,
+        54869
+      ],
+      "Port": [
+        395,
+        2548,
+        5597,
+        6864
+      ],
+      "Reef": [
+        67673,
+        73339
+      ],
+      "Ridge": [
+        10858,
+        33072,
+        55893
+      ],
+      "South": [
+        4725,
+        9514,
+        24225,
+        64240
+      ],
+      "Vale": [
+        32605,
+        52157,
+        75071
+      ],
+      "West": [
+        4171,
+        9422,
+        10717,
+        22581
+      ]
+    },
+    {
+      "Arch": [
+        1077,
+        5157,
+        9214,
+        18164
+      ],
+      "Bay": [
+        8881,
+        21887,
+        22002,
+        44722
+      ],
+      "Cape": [
+        5162,
+        27680,
+        62121
+      ],
+      "Cliff": [
+        41586,
+        46257
+      ],
+      "Cove": [
+        62206
+      ],
+      "East": [
+        6127,
+        10663,
+        35139,
+        58463
+      ],
+      "Ford": [
+        7930,
+        13608,
+        43149,
+        56584
+      ],
+      "Glen": [
+        38634
+      ],
+      "North": [
+        4634,
+        9897,
+        24420,
+        59810
+      ],
+      "Peak": [
+        15686,
+        22082,
+        41738,
+        54869
+      ],
+      "Port": [
+        395,
+        2548,
+        5597,
+        6864
+      ],
+      "Reef": [
+        67673,
+        73339
+      ],
+      "Ridge": [
+        10858,
+        33072,
+        55893
+      ],
+      "South": [
+        4725,
+        9514,
+        24225,
+        64240
+      ],
+      "Vale": [
+        32605,
+        52157,
+        75071
+      ],
+      "West": [
+        4171,
+        9422,
+        10717,
+        22581
+      ]
+    }
+  ]
+}

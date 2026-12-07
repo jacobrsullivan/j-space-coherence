@@ -1,0 +1,59 @@
+{
+  "all_maps": 60,
+  "calibration_mean": 0.30591344318356956,
+  "heads_sha256": "3a53463abbc49d183eae01d1b302d8661ffdffe2a9e4a31427b9e578e606b56a",
+  "held_best_single": 86,
+  "held_oracle_per_setting": 104,
+  "held_worlds": 28,
+  "maps": {
+    "0": {
+      "attention_to_eight": 0.48862875695320884,
+      "both_top": 71,
+      "complete": 71,
+      "n": 112,
+      "native": 110,
+      "one_point": 99,
+      "tie_any": 0,
+      "two_sided_change": 0.24522073939337075,
+      "world_95": [
+        0.18066363217652132,
+        0.31241547358708294
+      ]
+    },
+    "1": {
+      "attention_to_eight": 0.48869072485717124,
+      "both_top": 70,
+      "complete": 70,
+      "n": 112,
+      "native": 109,
+      "one_point": 97,
+      "tie_any": 0,
+      "two_sided_change": 0.2389543652815232,
+      "world_95": [
+        0.1814989784419132,
+        0.2972112714191131
+      ]
+    },
+    "2": {
+      "attention_to_eight": 0.49190507615504075,
+      "both_top": 67,
+      "complete": 67,
+      "n": 112,
+      "native": 108,
+      "one_point": 95,
+      "tie_any": 0,
+      "two_sided_change": 0.24000294305719055,
+      "world_95": [
+        0.17328036280734535,
+        0.30780067725014987
+      ]
+    }
+  },
+  "pairs_sha256": "674a70ebd5617549ef48dda9b4c53b478d4f723442664a219dd189c0d68fe6b8",
+  "qualified": true,
+  "selected_head": 23,
+  "selected_layer": 47,
+  "settings": 112,
+  "source_manifest_sha256": "ed89d5d5a790c43030c3c855974e1ad5b49c2b3972c79e9f095d043e3aebc1c2",
+  "train_worlds": 28
+}

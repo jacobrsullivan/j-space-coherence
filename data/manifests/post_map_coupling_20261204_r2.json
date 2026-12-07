@@ -1,0 +1,54 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "decision.json": {
+      "sha256": "1148ca959113adf784f8d10f1fff087ee68ad6c6fec521f5a97586f51a9012b2",
+      "size_bytes": 1858
+    },
+    "pairs.csv": {
+      "sha256": "910057fd2872d555c5c846d76e86cea0b2e9edd81dae528f86ec2030a593eab7",
+      "size_bytes": 128680
+    },
+    "sha256sums.txt": {
+      "sha256": "72c5a5f8ac07467723e76f26d3559ea8a0bbf3120f75ad972840ddb86be49e81",
+      "size_bytes": 504
+    },
+    "trials.csv": {
+      "sha256": "5eef7d569979cacf5600917d491f291b452ce2cbcb0cbf9fa8a68682e11210d7",
+      "size_bytes": 793795
+    },
+    "verification.json": {
+      "sha256": "d376afb089aa1a60c07a6a9cca706d0e7e7c48e7b804378573656fe050772fbf",
+      "size_bytes": 97
+    },
+    "worlds.csv": {
+      "sha256": "3eca42f5680a147367d0f9b68ac4c5cf526dc18149d763b194b3515c9c52b14d",
+      "size_bytes": 11436
+    }
+  },
+  "completed_at_utc": "2026-12-04T17:42:16.239759+00:00",
+  "dataset_id": "post_map_bridge_v1",
+  "experiment": "archive_study",
+  "hardware": {
+    "cuda_version": "none",
+    "driver_version": "none",
+    "gpu_name": "cpu",
+    "platform": "darwin-arm64",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.14.1",
+    "vram_mib": 0
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.6-27b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "post_map_coupling_20261204_r2",
+  "started_at_utc": "2026-12-04T17:40:34.595126+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

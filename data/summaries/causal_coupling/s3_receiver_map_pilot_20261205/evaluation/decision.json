@@ -1,0 +1,880 @@
+{
+  "counts": {
+    "anchor": {
+      "all": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 0,
+        "n": 128,
+        "raw_active": 127,
+        "raw_partner": 128,
+        "raw_triple": 118,
+        "raw_verdict": 119,
+        "semantic_triple": 118,
+        "source_transfer": 65
+      },
+      "changed_items": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 0,
+        "n": 96,
+        "raw_active": 95,
+        "raw_partner": 96,
+        "raw_triple": 89,
+        "raw_verdict": 90,
+        "semantic_triple": 89,
+        "source_transfer": 65
+      },
+      "changed_zones": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 0,
+        "n": 96,
+        "raw_active": 95,
+        "raw_partner": 96,
+        "raw_triple": 89,
+        "raw_verdict": 90,
+        "semantic_triple": 89,
+        "source_transfer": 65
+      },
+      "flips": {
+        "donor_color_copy": 0,
+        "donor_zone_copy": 0,
+        "n": 64,
+        "raw_active": 64,
+        "raw_partner": 64,
+        "raw_triple": 59,
+        "raw_verdict": 59,
+        "semantic_triple": 59,
+        "source_transfer": 44
+      },
+      "invariants": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 0,
+        "n": 64,
+        "raw_active": 63,
+        "raw_partner": 64,
+        "raw_triple": 59,
+        "raw_verdict": 60,
+        "semantic_triple": 59,
+        "source_transfer": 21
+      },
+      "opposed_flips": {
+        "donor_color_copy": 0,
+        "donor_zone_copy": 0,
+        "n": 32,
+        "raw_active": 32,
+        "raw_partner": 32,
+        "raw_triple": 30,
+        "raw_verdict": 30,
+        "semantic_triple": 30,
+        "source_transfer": 20
+      }
+    },
+    "clean": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 29,
+        "raw_verdict": 62,
+        "semantic_triple": 29,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 2,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 29,
+        "raw_verdict": 60,
+        "semantic_triple": 29,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "donor": {
+      "all": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 127,
+        "n": 128,
+        "raw_active": 0,
+        "raw_partner": 26,
+        "raw_triple": 0,
+        "raw_verdict": 65,
+        "semantic_triple": 0,
+        "source_transfer": 70
+      },
+      "changed_items": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 95,
+        "n": 96,
+        "raw_active": 0,
+        "raw_partner": 25,
+        "raw_triple": 0,
+        "raw_verdict": 50,
+        "semantic_triple": 0,
+        "source_transfer": 67
+      },
+      "changed_zones": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 95,
+        "n": 96,
+        "raw_active": 0,
+        "raw_partner": 25,
+        "raw_triple": 0,
+        "raw_verdict": 50,
+        "semantic_triple": 0,
+        "source_transfer": 67
+      },
+      "flips": {
+        "donor_color_copy": 1,
+        "donor_zone_copy": 63,
+        "n": 64,
+        "raw_active": 0,
+        "raw_partner": 18,
+        "raw_triple": 0,
+        "raw_verdict": 30,
+        "semantic_triple": 0,
+        "source_transfer": 45
+      },
+      "invariants": {
+        "donor_color_copy": 0,
+        "donor_zone_copy": 64,
+        "n": 64,
+        "raw_active": 0,
+        "raw_partner": 8,
+        "raw_triple": 0,
+        "raw_verdict": 35,
+        "semantic_triple": 0,
+        "source_transfer": 25
+      },
+      "opposed_flips": {
+        "donor_color_copy": 0,
+        "donor_zone_copy": 32,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 15,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 21
+      }
+    },
+    "full": {
+      "all": {
+        "donor_color_copy": 24,
+        "donor_zone_copy": 35,
+        "n": 128,
+        "raw_active": 34,
+        "raw_partner": 127,
+        "raw_triple": 23,
+        "raw_verdict": 85,
+        "semantic_triple": 23,
+        "source_transfer": 70
+      },
+      "changed_items": {
+        "donor_color_copy": 24,
+        "donor_zone_copy": 35,
+        "n": 96,
+        "raw_active": 2,
+        "raw_partner": 95,
+        "raw_triple": 2,
+        "raw_verdict": 64,
+        "semantic_triple": 2,
+        "source_transfer": 67
+      },
+      "changed_zones": {
+        "donor_color_copy": 24,
+        "donor_zone_copy": 35,
+        "n": 96,
+        "raw_active": 2,
+        "raw_partner": 95,
+        "raw_triple": 2,
+        "raw_verdict": 64,
+        "semantic_triple": 2,
+        "source_transfer": 67
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 1,
+        "raw_verdict": 34,
+        "semantic_triple": 1,
+        "source_transfer": 45
+      },
+      "invariants": {
+        "donor_color_copy": 8,
+        "donor_zone_copy": 12,
+        "n": 64,
+        "raw_active": 33,
+        "raw_partner": 64,
+        "raw_triple": 22,
+        "raw_verdict": 51,
+        "semantic_triple": 22,
+        "source_transfer": 25
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 31,
+        "raw_triple": 0,
+        "raw_verdict": 17,
+        "semantic_triple": 0,
+        "source_transfer": 21
+      }
+    },
+    "full_random": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 28,
+        "raw_verdict": 61,
+        "semantic_triple": 28,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 2,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 28,
+        "raw_verdict": 59,
+        "semantic_triple": 28,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "full_unrelated": {
+      "all": {
+        "donor_color_copy": 22,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 13,
+        "raw_verdict": 69,
+        "semantic_triple": 13,
+        "source_transfer": 1
+      },
+      "changed_items": {
+        "donor_color_copy": 22,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 1,
+        "raw_verdict": 57,
+        "semantic_triple": 1,
+        "source_transfer": 1
+      },
+      "changed_zones": {
+        "donor_color_copy": 22,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 1,
+        "raw_verdict": 57,
+        "semantic_triple": 1,
+        "source_transfer": 1
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 24,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 1,
+        "raw_verdict": 27,
+        "semantic_triple": 1,
+        "source_transfer": 1
+      },
+      "invariants": {
+        "donor_color_copy": 6,
+        "donor_zone_copy": 13,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 12,
+        "raw_verdict": 42,
+        "semantic_triple": 12,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 10,
+        "donor_zone_copy": 10,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 13,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "identity": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 29,
+        "raw_verdict": 62,
+        "semantic_triple": 29,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 33,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 2,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 29,
+        "raw_verdict": 60,
+        "semantic_triple": 29,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "role": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 28,
+        "raw_verdict": 62,
+        "semantic_triple": 28,
+        "source_transfer": 70
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 34,
+        "semantic_triple": 0,
+        "source_transfer": 67
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 34,
+        "semantic_triple": 0,
+        "source_transfer": 67
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 3,
+        "semantic_triple": 0,
+        "source_transfer": 45
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 28,
+        "raw_verdict": 59,
+        "semantic_triple": 28,
+        "source_transfer": 25
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 21
+      }
+    },
+    "role_complement": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 24,
+        "raw_verdict": 72,
+        "semantic_triple": 24,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 1,
+        "raw_verdict": 49,
+        "semantic_triple": 1,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 1,
+        "raw_verdict": 49,
+        "semantic_triple": 1,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 1,
+        "raw_verdict": 18,
+        "semantic_triple": 1,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 23,
+        "raw_verdict": 54,
+        "semantic_triple": 23,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 6,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "role_random": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 28,
+        "raw_verdict": 60,
+        "semantic_triple": 28,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 32,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 37,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 32,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 2,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 14,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 28,
+        "raw_verdict": 58,
+        "semantic_triple": 28,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "role_unrelated": {
+      "all": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 36,
+        "n": 128,
+        "raw_active": 33,
+        "raw_partner": 127,
+        "raw_triple": 27,
+        "raw_verdict": 61,
+        "semantic_triple": 27,
+        "source_transfer": 0
+      },
+      "changed_items": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 36,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 34,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "changed_zones": {
+        "donor_color_copy": 23,
+        "donor_zone_copy": 36,
+        "n": 96,
+        "raw_active": 1,
+        "raw_partner": 95,
+        "raw_triple": 0,
+        "raw_verdict": 34,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "flips": {
+        "donor_color_copy": 16,
+        "donor_zone_copy": 23,
+        "n": 64,
+        "raw_active": 1,
+        "raw_partner": 63,
+        "raw_triple": 0,
+        "raw_verdict": 3,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      },
+      "invariants": {
+        "donor_color_copy": 7,
+        "donor_zone_copy": 13,
+        "n": 64,
+        "raw_active": 32,
+        "raw_partner": 64,
+        "raw_triple": 27,
+        "raw_verdict": 58,
+        "semantic_triple": 27,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 11,
+        "donor_zone_copy": 9,
+        "n": 32,
+        "raw_active": 0,
+        "raw_partner": 32,
+        "raw_triple": 0,
+        "raw_verdict": 1,
+        "semantic_triple": 0,
+        "source_transfer": 0
+      }
+    },
+    "unrelated": {
+      "all": {
+        "donor_color_copy": 34,
+        "donor_zone_copy": 34,
+        "n": 128,
+        "raw_active": 30,
+        "raw_partner": 31,
+        "raw_triple": 4,
+        "raw_verdict": 65,
+        "semantic_triple": 4,
+        "source_transfer": 1
+      },
+      "changed_items": {
+        "donor_color_copy": 30,
+        "donor_zone_copy": 23,
+        "n": 96,
+        "raw_active": 18,
+        "raw_partner": 22,
+        "raw_triple": 2,
+        "raw_verdict": 61,
+        "semantic_triple": 2,
+        "source_transfer": 1
+      },
+      "changed_zones": {
+        "donor_color_copy": 30,
+        "donor_zone_copy": 23,
+        "n": 96,
+        "raw_active": 18,
+        "raw_partner": 22,
+        "raw_triple": 2,
+        "raw_verdict": 61,
+        "semantic_triple": 2,
+        "source_transfer": 1
+      },
+      "flips": {
+        "donor_color_copy": 19,
+        "donor_zone_copy": 15,
+        "n": 64,
+        "raw_active": 14,
+        "raw_partner": 18,
+        "raw_triple": 2,
+        "raw_verdict": 34,
+        "semantic_triple": 2,
+        "source_transfer": 1
+      },
+      "invariants": {
+        "donor_color_copy": 15,
+        "donor_zone_copy": 19,
+        "n": 64,
+        "raw_active": 16,
+        "raw_partner": 13,
+        "raw_triple": 2,
+        "raw_verdict": 31,
+        "semantic_triple": 2,
+        "source_transfer": 0
+      },
+      "opposed_flips": {
+        "donor_color_copy": 13,
+        "donor_zone_copy": 6,
+        "n": 32,
+        "raw_active": 7,
+        "raw_partner": 11,
+        "raw_triple": 2,
+        "raw_verdict": 17,
+        "semantic_triple": 2,
+        "source_transfer": 1
+      }
+    }
+  },
+  "decisions": {
+    "full": {
+      "complement": null,
+      "contrasts": {
+        "random": {
+          "gain": 0.015625,
+          "world_95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "unrelated": {
+          "gain": 0.0,
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "controlled_flips": 0,
+      "controlled_opposed": 0,
+      "joint_control_geometry": 128,
+      "qualified": false
+    },
+    "role": {
+      "complement": {
+        "gain": -0.015625,
+        "world_95": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "contrasts": {
+        "random": {
+          "gain": 0.0,
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unrelated": {
+          "gain": 0.0,
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "controlled_flips": 0,
+      "controlled_opposed": 0,
+      "joint_control_geometry": 128,
+      "qualified": false
+    }
+  },
+  "natural_anchors": {
+    "anchor": 118,
+    "clean": 119,
+    "donor": 118
+  },
+  "repeat": false
+}

@@ -1,0 +1,390 @@
+{
+  "128": {
+    "fixed_budget_tokens": 11520,
+    "fixed_horizon_contrast": {
+      "gain": 0.010416666666666666,
+      "world_95": [
+        0.0,
+        0.03125
+      ]
+    },
+    "gains": {
+      "direct_routes": {
+        "gain": 0.08541666666666667,
+        "world_95": [
+          0.03125,
+          0.14791666666666664
+        ]
+      },
+      "last_two": {
+        "gain": 0.010416666666666666,
+        "world_95": [
+          0.0,
+          0.03125
+        ]
+      },
+      "native": {
+        "gain": 0.3104166666666667,
+        "world_95": [
+          0.22083333333333333,
+          0.4041666666666667
+        ]
+      }
+    },
+    "incremental": false,
+    "scores": {
+      "direct_routes": {
+        "alerts": 30,
+        "correct": 81,
+        "correct_names": 72,
+        "covered": 90,
+        "lost": 5,
+        "repaired": 25,
+        "unchanged": 60
+      },
+      "first_two": {
+        "alerts": 64,
+        "correct": 41,
+        "correct_names": 29,
+        "covered": 86,
+        "lost": 42,
+        "repaired": 22,
+        "unchanged": 26
+      },
+      "fixed_last_two": {
+        "alerts": 29,
+        "correct": 88,
+        "correct_names": 76,
+        "covered": 86,
+        "lost": 1,
+        "repaired": 28,
+        "unchanged": 61
+      },
+      "labeled": {
+        "alerts": 28,
+        "correct": 89,
+        "correct_names": 76,
+        "covered": 76,
+        "lost": 0,
+        "repaired": 28,
+        "unchanged": 62
+      },
+      "last_two": {
+        "alerts": 29,
+        "correct": 88,
+        "correct_names": 76,
+        "covered": 86,
+        "lost": 1,
+        "repaired": 28,
+        "unchanged": 61
+      },
+      "native": {
+        "alerts": 0,
+        "correct": 61,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "public": {
+        "alerts": 29,
+        "correct": 90,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 29,
+        "unchanged": 61
+      }
+    }
+  },
+  "256": {
+    "fixed_budget_tokens": 23040,
+    "fixed_horizon_contrast": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gains": {
+      "direct_routes": {
+        "gain": 0.0625,
+        "world_95": [
+          -0.008333333333333331,
+          0.1375
+        ]
+      },
+      "last_two": {
+        "gain": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "native": {
+        "gain": 0.2875,
+        "world_95": [
+          0.17911458333333333,
+          0.3958333333333333
+        ]
+      }
+    },
+    "incremental": false,
+    "scores": {
+      "direct_routes": {
+        "alerts": 30,
+        "correct": 81,
+        "correct_names": 72,
+        "covered": 90,
+        "lost": 5,
+        "repaired": 25,
+        "unchanged": 60
+      },
+      "first_two": {
+        "alerts": 66,
+        "correct": 39,
+        "correct_names": 29,
+        "covered": 90,
+        "lost": 44,
+        "repaired": 22,
+        "unchanged": 24
+      },
+      "fixed_last_two": {
+        "alerts": 30,
+        "correct": 87,
+        "correct_names": 62,
+        "covered": 90,
+        "lost": 2,
+        "repaired": 28,
+        "unchanged": 60
+      },
+      "labeled": {
+        "alerts": 30,
+        "correct": 87,
+        "correct_names": 77,
+        "covered": 86,
+        "lost": 2,
+        "repaired": 28,
+        "unchanged": 60
+      },
+      "last_two": {
+        "alerts": 30,
+        "correct": 87,
+        "correct_names": 77,
+        "covered": 90,
+        "lost": 2,
+        "repaired": 28,
+        "unchanged": 60
+      },
+      "native": {
+        "alerts": 0,
+        "correct": 61,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "public": {
+        "alerts": 29,
+        "correct": 90,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 29,
+        "unchanged": 61
+      }
+    }
+  },
+  "32": {
+    "fixed_budget_tokens": 2880,
+    "fixed_horizon_contrast": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gains": {
+      "direct_routes": {
+        "gain": -0.22499999999999998,
+        "world_95": [
+          -0.35,
+          -0.10624999999999998
+        ]
+      },
+      "last_two": {
+        "gain": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "native": {
+        "gain": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "incremental": false,
+    "scores": {
+      "direct_routes": {
+        "alerts": 30,
+        "correct": 81,
+        "correct_names": 72,
+        "covered": 90,
+        "lost": 5,
+        "repaired": 25,
+        "unchanged": 60
+      },
+      "first_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "fixed_last_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "labeled": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "last_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "native": {
+        "alerts": 0,
+        "correct": 61,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "public": {
+        "alerts": 29,
+        "correct": 90,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 29,
+        "unchanged": 61
+      }
+    }
+  },
+  "64": {
+    "fixed_budget_tokens": 5760,
+    "fixed_horizon_contrast": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gains": {
+      "direct_routes": {
+        "gain": -0.22499999999999998,
+        "world_95": [
+          -0.35,
+          -0.10624999999999998
+        ]
+      },
+      "last_two": {
+        "gain": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "native": {
+        "gain": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "incremental": false,
+    "scores": {
+      "direct_routes": {
+        "alerts": 30,
+        "correct": 81,
+        "correct_names": 72,
+        "covered": 90,
+        "lost": 5,
+        "repaired": 25,
+        "unchanged": 60
+      },
+      "first_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "fixed_last_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "labeled": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "last_two": {
+        "alerts": 0,
+        "correct": 61,
+        "correct_names": 0,
+        "covered": 0,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "native": {
+        "alerts": 0,
+        "correct": 61,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 0,
+        "unchanged": 90
+      },
+      "public": {
+        "alerts": 29,
+        "correct": 90,
+        "covered": 90,
+        "lost": 0,
+        "repaired": 29,
+        "unchanged": 61
+      }
+    }
+  }
+}

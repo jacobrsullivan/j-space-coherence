@@ -1,0 +1,20 @@
+{
+  "assignments_sha256": "ec9d3c62e875892c4a0dc2ebe5f924cc2697a87efaa892f3a957711dd9537fc7",
+  "calibration_sha256": "18fba55e5bb97dfd15a8de21ed4276e5ab3ccc03354c69aceda97ea11e6bbb0a",
+  "coefficients_sha256": "fa7259fac836ca1e9fcc9126632b8ea7969ffcd73789edc60570775440f22eac",
+  "configurations": 128,
+  "max_matching_mse_error": 0,
+  "methods": [
+    "jpp",
+    "ordinary",
+    "scaled_ordinary",
+    "ordinary_ridge",
+    "residual_ridge",
+    "public",
+    "zero",
+    "matching_native"
+  ],
+  "parent_checksums_sha256": "3471798fdd34c15fd75c9f1381471d83dc1919d408495efba88491bba12d393b",
+  "parent_table_sha256": "3a7abded17b4c52b3ec20474d3f68ca1607c87813eec63e93093cf46e72240ce",
+  "vectors_sha256": "51f7d5b028b3e68e8c42c518a5da4a7518ab4f8f0da00d1c5a87ca48eabd69ca"
+}

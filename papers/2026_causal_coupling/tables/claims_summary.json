@@ -1,0 +1,33 @@
+{
+  "headline_assertions": {
+    "s1_complement_subspace_hits": 32,
+    "s1_jpp_subspace_hits": 0,
+    "s1_middle_cell_complement_pilot_hits": 11,
+    "s1_middle_cell_complement_repeat_hits": 13,
+    "s1_middle_cell_jpp_pilot_hits": 0,
+    "s1_middle_cell_jpp_repeat_hits": 0,
+    "s1_native_composition_pilot_hits": 32,
+    "s1_native_composition_rep_hits": 32,
+    "s2_late_slot_verdict_flips_pilot": 0,
+    "s2_late_slot_verdict_flips_repeat": 0,
+    "s2_opposed_donor_answer_copies": 115,
+    "s2_two_row_address_flips": 0,
+    "s2_verdict_colon_surviving_log_odds": 12.333931,
+    "s3_hidden_card_two_deck_forced_unknown": 58,
+    "s3_named_role_divergent_hits": 12,
+    "s3_positional_final_divergent_hits": 457,
+    "s3_visible_distractor_fake_lp_conflicts": 118,
+    "s4_balanced_error_auc": 0.487766,
+    "s4_oracle_quota_ceiling": 0.017188,
+    "s4_prospective_injective_auc": 0.935527,
+    "s4_prospective_map_auc": 0.936527,
+    "s4_unbalanced_error_auc": 0.835286,
+    "s5_consistent_thoughts_r1_all_hits": 26,
+    "s5_consistent_thoughts_r1_selected_hits": 1,
+    "s5_direct_policy_27b_hits": 64,
+    "s5_direct_policy_9b_hits": 63
+  },
+  "paper": "2026_causal_coupling",
+  "study_count": 49,
+  "version": "2.0.0"
+}

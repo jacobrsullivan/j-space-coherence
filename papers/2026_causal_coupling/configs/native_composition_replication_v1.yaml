@@ -1,0 +1,25 @@
+assay: native_composition
+batch_size: 1
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+demo_sha256: fc75ca680524ee34dfaffa23f263a067560402b3eb710dd13ba6831688092014
+design_digest: 22740c773b0119e3da71dbc1fb5b6e96042496b4e91ff8e67b56097e31b5cfbf
+layer: 24
+max_tokens: 1536
+norm_atol: 0.0001
+norm_rtol: 0.03
+panels:
+  measurement:
+  - 2026120560
+  - 32
+  - 8cfc8cb6e4c59fb24d9ca656190f91405cbdbce32252cff46306078c23ff349e
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-conditional-bridge-replications.md
+random_seed: 2026120552
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-native-composition-replication.md

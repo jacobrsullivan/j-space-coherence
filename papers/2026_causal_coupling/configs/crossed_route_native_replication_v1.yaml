@@ -1,0 +1,22 @@
+assay: native_evidence
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+layer: 24
+max_tokens: 1536
+norm_atol: 0.0001
+norm_rtol: 0.03
+panel_sha256: f98669218c5a4c7db8ca58b4661490b2fcb35e6c9f47defd806698cfb70fe6ef
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-native-evidence-replication.md
+random_seed: 2026120423
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-native-evidence-replication.md
+replication_of: configs/pilot/crossed_route_native_v1.yaml
+seed: 2026120421
+worlds: 32

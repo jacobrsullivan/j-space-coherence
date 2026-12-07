@@ -1,0 +1,116 @@
+{
+  "case_sha256": "73f8395ef59452cb7f1320e7a4e9312dd7c4c28278accb703a1272700b879864",
+  "fixed_quota": 129,
+  "lookahead_histogram": {
+    "1": 86
+  },
+  "matched_cutoffs": 86,
+  "modes": {
+    "adaptive_labeled": {
+      "adaptive_gain": 0.0,
+      "adaptive_harms": 0,
+      "adaptive_repairs": 0,
+      "answer_agreements": 90,
+      "correct": 87,
+      "covered": 86,
+      "fallback": 4,
+      "max_tokens": 256,
+      "median_tokens": 121.0,
+      "min_tokens": 89,
+      "n": 90,
+      "tokens": 11653,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "first_two_untagged": {
+      "adaptive_gain": 0.5375,
+      "adaptive_harms": 0,
+      "adaptive_repairs": 48,
+      "answer_agreements": 42,
+      "correct": 39,
+      "covered": 90,
+      "fallback": 0,
+      "max_tokens": 154,
+      "median_tokens": 91.0,
+      "min_tokens": 70,
+      "n": 90,
+      "tokens": 8348,
+      "world_95": [
+        0.43333333333333335,
+        0.6208333333333333
+      ]
+    },
+    "fixed_labeled": {
+      "adaptive_gain": -0.02291666666666667,
+      "adaptive_harms": 2,
+      "adaptive_repairs": 0,
+      "answer_agreements": 88,
+      "correct": 89,
+      "covered": 76,
+      "fallback": 14,
+      "max_tokens": 130,
+      "median_tokens": 129.0,
+      "min_tokens": 129,
+      "n": 90,
+      "tokens": 11653,
+      "world_95": [
+        -0.05833333333333333,
+        0.0
+      ]
+    },
+    "fixed_untagged": {
+      "adaptive_gain": -0.0125,
+      "adaptive_harms": 1,
+      "adaptive_repairs": 0,
+      "answer_agreements": 89,
+      "correct": 88,
+      "covered": 86,
+      "fallback": 4,
+      "max_tokens": 130,
+      "median_tokens": 129.0,
+      "min_tokens": 129,
+      "n": 90,
+      "tokens": 11653,
+      "world_95": [
+        -0.037500000000000006,
+        0.0
+      ]
+    },
+    "last_at_adaptive": {
+      "adaptive_gain": 0.0,
+      "adaptive_harms": 0,
+      "adaptive_repairs": 0,
+      "answer_agreements": 90,
+      "correct": 87,
+      "covered": 90,
+      "fallback": 0,
+      "max_tokens": 256,
+      "median_tokens": 121.0,
+      "min_tokens": 89,
+      "n": 90,
+      "tokens": 11653,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "one_extra": 43,
+  "ordinary_correct": 61,
+  "original_full_budget": 23040,
+  "prior_agreements": 90,
+  "prompts": 90,
+  "proof": {
+    "config": "5ce8d9b5f2f8ce11525d0668e5b02acd425f485a97d83f2e9b8265a0f2206e2c",
+    "dataset": "358d8f51a0f3f568e8554e3f7385321b35ecc3b1ed2e58b89e1422ebaa954157",
+    "prior": "3a456b546e292f3197b0b85cbf551a2294ca3ddddd6a60367c60c25350a282eb",
+    "raw": "845039ed051f8edd5850629c14a961793824a6eda8937ed6ed3580b59e5d9994",
+    "traces": "9e0dca045223a7e2204d166752e57058e56e118c13eec1fb26c20832a7dcdd69"
+  },
+  "public_correct": 90,
+  "scorer": "a430584bafd53c287a51c5afd00e993df0ecc32497c0e864f16f7611c9e68556",
+  "token_budget": 11653,
+  "worlds": 16
+}

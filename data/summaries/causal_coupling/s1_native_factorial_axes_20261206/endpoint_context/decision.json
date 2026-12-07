@@ -1,0 +1,103 @@
+{
+  "cuts": {
+    "s1_dev_eval_b00_021": "3c0adce5fcf07bb4e5a3fe2319720ea2545d4e0dcd3d580ab22bb61e49340fd8",
+    "s1_dev_eval_b01_021": "abdda2770cbbccd90c1932ddba864b17a711c3df93d881971b31c2e8c62a18ea",
+    "s1_dev_eval_b02_021": "5338207ea7480ab7a5daf90230de03f88997d8abb1e636cbe71aefc52e3e1afa",
+    "s1_dev_eval_b03_021": "b1494a2c1b3736a35711247870bca9325eefebc62656dc899845aab3c12e68cb",
+    "s1_dev_eval_b04_021": "3dd512c6e63f9568979c930bc5b4d31865c83afee8510fb73ebd889cedbde6c7",
+    "s1_dev_eval_b05_021": "fac67a3e87e4157947ad7f7279ef4da080325b5ff71e0e1de55770e4e3304f26",
+    "s1_dev_eval_b06_021": "aba1e9ee056e389d4ae7909dca94f1ff9f3d5b99c95b4501b1e971d3a8fe2233",
+    "s1_dev_eval_b07_021": "063fa6c640eb88f81337f2a3f13cc9b0ccbc4e95c3a857be51a57d59e1a383b0"
+  },
+  "event_sha256": {
+    "s1_dev_eval_b00_021.json": "9c13ff951a9c2614d62314c58a9eb494d5e2955136162c7c1299ce9b538ed4b7",
+    "s1_dev_eval_b01_021.json": "1692ddcd98cb879291783b456647de2541f48cf1c78bbfcb5d87ed04f457cf52",
+    "s1_dev_eval_b02_021.json": "918f3ea9091a7c29c82243a07b55fd3bf72945f9e93c3b79883cfd12318bdfc7",
+    "s1_dev_eval_b03_021.json": "f4a987f47e4610d23b9aa460acc152beba78d4bcc252d5a2852f86f25bfdedad",
+    "s1_dev_eval_b04_021.json": "8b9d98950ab8eaa4922c498ee5206d22b2b41f588a753392972c0bc39fea8b78",
+    "s1_dev_eval_b05_021.json": "28ee590f8ed551a59621181381e71cd1e9bdc287ce8f55d23cb45b6a89ac4f1f",
+    "s1_dev_eval_b06_021.json": "5702e899f54bc05208f2d1efd7bf9cd4994f8c061737f1add369e4467f10c5c5",
+    "s1_dev_eval_b07_021.json": "702cb736482c65ffff4fed5a58ef09c87f7faf4070ffe8d0379d1f73ebd684ba"
+  },
+  "groups": {
+    "collision": {
+      "all_four_preserved": 30,
+      "competent": 30,
+      "endpoint_only_rmse_floor": 0.10617817682045078,
+      "pairs": 32,
+      "vectors": {
+        "context": {
+          "projection_on_total": 0.1968009310868899,
+          "rms": 0.280666929827324
+        },
+        "endpoint": {
+          "projection_on_total": 0.8031990689131099,
+          "rms": 0.90506812284646
+        },
+        "interaction": {
+          "rms": 0.21235635364090155
+        },
+        "total": {
+          "rms": 1.1049605222627754
+        }
+      },
+      "worlds": 8
+    },
+    "separated": {
+      "competent": 63,
+      "context_follows": 0,
+      "context_follows_competent": 0,
+      "endpoint_follows": 60,
+      "endpoint_follows_competent": 60,
+      "endpoint_only_rmse_floor": 0.38215139731870107,
+      "matched_map_settings": 32,
+      "other": 4,
+      "other_competent": 3,
+      "paired_competent_endpoint": 29,
+      "paired_maps": {
+        "competent": 31,
+        "context_follows": 0,
+        "endpoint_follows": 29
+      },
+      "pairs": 64,
+      "vectors": {
+        "context": {
+          "margin": 4.088535629212856,
+          "margin_world_95": [
+            3.489009081944823,
+            4.782376634329557
+          ],
+          "projection_on_total": 0.25592442473065863,
+          "rms": 0.8703471995467126
+        },
+        "endpoint": {
+          "margin": 11.394601292908192,
+          "margin_world_95": [
+            10.16144239231944,
+            12.663270600140093
+          ],
+          "projection_on_total": 0.7440755752693414,
+          "rms": 2.367405113572771
+        },
+        "interaction": {
+          "margin": -0.05274660885334015,
+          "margin_world_95": [
+            -0.28708525449037553,
+            0.19816086553037165
+          ],
+          "rms": 0.7643027946374021
+        },
+        "total": {
+          "margin": 15.483136922121048,
+          "margin_world_95": [
+            13.821323773637413,
+            17.25052229501307
+          ],
+          "rms": 3.1511128248080356
+        }
+      },
+      "worlds": 8
+    }
+  },
+  "output_block": 55
+}

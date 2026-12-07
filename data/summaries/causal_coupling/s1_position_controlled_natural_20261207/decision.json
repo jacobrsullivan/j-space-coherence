@@ -1,0 +1,304 @@
+{
+  "earlier_errors": [
+    {
+      "both_late": true,
+      "category": "correct_bridge",
+      "correct": 2,
+      "first": 0,
+      "four_commitments": false,
+      "gold": "Marble",
+      "historical_prefix": "fd439580619161df9a2c8be36545986f0ba98e83a13b9c957d9054a4456b9b7c",
+      "hypothesis": "Marble",
+      "inferred": "Marble",
+      "middle": 0,
+      "original": "6f0271fac314f069ad78684583ca8d75bc18e44bfc2b64fc1a89e1c96880a1ef",
+      "role1": 1,
+      "role2": 2,
+      "source": 0,
+      "words": [
+        "Bay",
+        "Port"
+      ],
+      "world": "s1_dev_eval_b06_027"
+    },
+    {
+      "both_late": true,
+      "category": "correct_bridge",
+      "correct": 2,
+      "first": 0,
+      "four_commitments": false,
+      "gold": "Clay",
+      "historical_prefix": "856a090e92db0e2cf84a6d89c2848b8cb714074089927c8bf1d57b9fe2fae533",
+      "hypothesis": "Clay",
+      "inferred": "Clay",
+      "middle": 0,
+      "original": "5d3e3c0cbcfa44ca27fe605d47aad17cdb99ad2d8bb039363c2c25ad942fe708",
+      "role1": 2,
+      "role2": 2,
+      "source": 0,
+      "words": [
+        "Arch",
+        "Port"
+      ],
+      "world": "s1_dev_eval_b07_025"
+    },
+    {
+      "both_late": true,
+      "category": "repeated_destination",
+      "correct": 1,
+      "first": 1,
+      "four_commitments": false,
+      "gold": "Clay",
+      "historical_prefix": "d628887d05984132181f7813d4726cc316c5d0f97e2cf11db0f61a42fb54ddfe",
+      "hypothesis": "other",
+      "inferred": null,
+      "middle": 0,
+      "original": "45084a5753465d0046cd7a93240baf91486aa435863f54e0d9c2a50fc945b330",
+      "role1": 2,
+      "role2": 2,
+      "source": 1,
+      "words": [
+        "Port",
+        "Port"
+      ],
+      "world": "s1_dev_eval_b07_025"
+    }
+  ],
+  "groups": {
+    "active": {
+      "categories": {
+        "correct_bridge": 54,
+        "other": 3,
+        "repeated_destination": 3,
+        "wrong_bridge": 4
+      },
+      "four_correct_commitments": 24,
+      "late_correct_across_row_move": 60,
+      "native_gate": true,
+      "pair_correct": 54,
+      "prefixes": 64,
+      "reading_gate": false,
+      "role1_correct": 122,
+      "role2_correct": 124,
+      "single_answers_correct": 118,
+      "single_answers_total": 128
+    },
+    "inactive": {
+      "categories": {
+        "correct_bridge": 32
+      },
+      "four_correct_commitments": 15,
+      "late_correct_across_row_move": 32,
+      "native_gate": true,
+      "pair_correct": 32,
+      "prefixes": 32,
+      "reading_gate": false,
+      "role1_correct": 64,
+      "role2_correct": 64,
+      "single_answers_correct": 64,
+      "single_answers_total": 64
+    }
+  },
+  "manifest": "7ab8ecd6fb9b595d5ea505d707eff813a4468a5f7a4a3c229c10ff37cb2eb040",
+  "native_qualified": true,
+  "observations": "cf8ed99677a691781ab2f05149442be98e39f97e6ef2c44a8bcede6100a6c5c3",
+  "per_wiring": {
+    "0-0": {
+      "categories": {
+        "correct_bridge": 22,
+        "other": 1,
+        "repeated_destination": 1
+      },
+      "four_correct_commitments": 8,
+      "late_correct_across_row_move": 24,
+      "native_gate": true,
+      "pair_correct": 22,
+      "prefixes": 24,
+      "reading_gate": false,
+      "role1_correct": 47,
+      "role2_correct": 48,
+      "single_answers_correct": 46,
+      "single_answers_total": 48
+    },
+    "0-1": {
+      "categories": {
+        "correct_bridge": 22,
+        "other": 1,
+        "wrong_bridge": 1
+      },
+      "four_correct_commitments": 14,
+      "late_correct_across_row_move": 23,
+      "native_gate": true,
+      "pair_correct": 22,
+      "prefixes": 24,
+      "reading_gate": false,
+      "role1_correct": 46,
+      "role2_correct": 47,
+      "single_answers_correct": 46,
+      "single_answers_total": 48
+    },
+    "1-0": {
+      "categories": {
+        "correct_bridge": 21,
+        "other": 1,
+        "repeated_destination": 2
+      },
+      "four_correct_commitments": 8,
+      "late_correct_across_row_move": 24,
+      "native_gate": true,
+      "pair_correct": 21,
+      "prefixes": 24,
+      "reading_gate": false,
+      "role1_correct": 47,
+      "role2_correct": 48,
+      "single_answers_correct": 45,
+      "single_answers_total": 48
+    },
+    "1-1": {
+      "categories": {
+        "correct_bridge": 21,
+        "wrong_bridge": 3
+      },
+      "four_correct_commitments": 9,
+      "late_correct_across_row_move": 21,
+      "native_gate": true,
+      "pair_correct": 21,
+      "prefixes": 24,
+      "reading_gate": false,
+      "role1_correct": 46,
+      "role2_correct": 45,
+      "single_answers_correct": 45,
+      "single_answers_total": 48
+    }
+  },
+  "per_world": {
+    "s1_dev_eval_b01_025": {
+      "categories": {
+        "correct_bridge": 12
+      },
+      "four_correct_commitments": 7,
+      "late_correct_across_row_move": 12,
+      "native_gate": true,
+      "pair_correct": 12,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 24,
+      "role2_correct": 24,
+      "single_answers_correct": 24,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b02_021": {
+      "categories": {
+        "correct_bridge": 10,
+        "other": 1,
+        "wrong_bridge": 1
+      },
+      "four_correct_commitments": 4,
+      "late_correct_across_row_move": 11,
+      "native_gate": true,
+      "pair_correct": 10,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 24,
+      "role2_correct": 23,
+      "single_answers_correct": 22,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b02_022": {
+      "categories": {
+        "correct_bridge": 12
+      },
+      "four_correct_commitments": 6,
+      "late_correct_across_row_move": 12,
+      "native_gate": true,
+      "pair_correct": 12,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 24,
+      "role2_correct": 24,
+      "single_answers_correct": 24,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b03_024": {
+      "categories": {
+        "correct_bridge": 12
+      },
+      "four_correct_commitments": 5,
+      "late_correct_across_row_move": 12,
+      "native_gate": true,
+      "pair_correct": 12,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 23,
+      "role2_correct": 24,
+      "single_answers_correct": 24,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b04_027": {
+      "categories": {
+        "correct_bridge": 10,
+        "other": 2
+      },
+      "four_correct_commitments": 4,
+      "late_correct_across_row_move": 12,
+      "native_gate": true,
+      "pair_correct": 10,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 24,
+      "role2_correct": 24,
+      "single_answers_correct": 22,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b05_026": {
+      "categories": {
+        "correct_bridge": 12
+      },
+      "four_correct_commitments": 9,
+      "late_correct_across_row_move": 12,
+      "native_gate": true,
+      "pair_correct": 12,
+      "prefixes": 12,
+      "reading_gate": true,
+      "role1_correct": 24,
+      "role2_correct": 24,
+      "single_answers_correct": 24,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b06_027": {
+      "categories": {
+        "correct_bridge": 10,
+        "repeated_destination": 1,
+        "wrong_bridge": 1
+      },
+      "four_correct_commitments": 2,
+      "late_correct_across_row_move": 10,
+      "native_gate": true,
+      "pair_correct": 10,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 20,
+      "role2_correct": 22,
+      "single_answers_correct": 22,
+      "single_answers_total": 24
+    },
+    "s1_dev_eval_b07_025": {
+      "categories": {
+        "correct_bridge": 8,
+        "repeated_destination": 2,
+        "wrong_bridge": 2
+      },
+      "four_correct_commitments": 2,
+      "late_correct_across_row_move": 11,
+      "native_gate": false,
+      "pair_correct": 8,
+      "prefixes": 12,
+      "reading_gate": false,
+      "role1_correct": 23,
+      "role2_correct": 23,
+      "single_answers_correct": 20,
+      "single_answers_total": 24
+    }
+  },
+  "reader_qualified": false
+}

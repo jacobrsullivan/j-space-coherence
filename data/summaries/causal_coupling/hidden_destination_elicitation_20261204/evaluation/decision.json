@@ -1,0 +1,60 @@
+{
+  "arms": {
+    "both": {
+      "by_schedule": [
+        0.041666666666666664,
+        0.020833333333333332
+      ],
+      "forced_delta": 0.03125,
+      "paired_95": [
+        0.0,
+        0.07291666666666666
+      ],
+      "pass_absolute": false,
+      "pass_screen": false
+    },
+    "examples": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "forced_delta": 0.0,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "pass_absolute": false,
+      "pass_screen": false
+    },
+    "list": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "forced_delta": 0.0,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "pass_absolute": false,
+      "pass_screen": false
+    },
+    "original": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "forced_delta": 0.0,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "pass_absolute": false,
+      "pass_screen": false
+    }
+  },
+  "baseline_passed": false,
+  "pass_gate": false,
+  "prompts": 2688,
+  "worlds": 32
+}

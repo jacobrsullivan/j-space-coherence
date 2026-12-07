@@ -1,0 +1,22 @@
+{
+  "donor_opposed_flips": {
+    "early_changes": 31,
+    "mean_early_undone_surviving": [
+      13.566350281238556,
+      1.1289058327674866,
+      12.43744444847107
+    ],
+    "reversed": 0,
+    "survived": 31
+  },
+  "flips": {
+    "early_changes": 61,
+    "mean_early_undone_surviving": [
+      13.497993528842926,
+      1.1640627980232239,
+      12.333930730819702
+    ],
+    "reversed": 0,
+    "survived": 61
+  }
+}

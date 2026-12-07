@@ -1,0 +1,13 @@
+visible,challenge,assigned,hits,in_domain
+False,active_source,256,256,256
+False,map0,256,253,256
+False,map1,256,254,256
+False,map2,256,253,256
+False,named_row,256,256,256
+False,sentinel,256,256,256
+True,active_source,256,256,256
+True,map0,256,256,256
+True,map1,256,256,256
+True,map2,256,256,256
+True,named_row,256,256,256
+True,sentinel,256,255,256

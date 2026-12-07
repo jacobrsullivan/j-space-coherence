@@ -1,0 +1,66 @@
+{
+  "by_route_and_flip": {
+    "1/False": {
+      "all_hits": 14,
+      "complete": 14,
+      "n": 16
+    },
+    "1/True": {
+      "all_hits": 12,
+      "complete": 11,
+      "n": 16
+    },
+    "2/False": {
+      "all_hits": 13,
+      "complete": 13,
+      "n": 16
+    },
+    "2/True": {
+      "all_hits": 13,
+      "complete": 13,
+      "n": 16
+    }
+  },
+  "parity": 51,
+  "provenance": {
+    "calibration": "6a437aeaa0fb00f2a3347d974c6388fc58706debd67eb38b306a238d5ddabc85",
+    "code": "cbf1053882fe632e8a56a7fe2f3880b4bd30438f4156cbc097a06197f268735d",
+    "config": "78fbc7bcabae19ec63aad2dc8f3a771ead684a1a667a26df645873021cae27af"
+  },
+  "qualified": true,
+  "routes": {
+    "1": {
+      "all": 26,
+      "clean": 26,
+      "complete": 25,
+      "earlier": 7,
+      "editable": 26,
+      "parity": 25,
+      "random": 0,
+      "random_clean": 26,
+      "ready": 26,
+      "selected": 1,
+      "third": 26,
+      "valid": 26
+    },
+    "2": {
+      "all": 26,
+      "clean": 26,
+      "complete": 26,
+      "earlier": 0,
+      "editable": 26,
+      "parity": 26,
+      "random": 0,
+      "random_clean": 26,
+      "ready": 26,
+      "selected": 26,
+      "third": 26,
+      "valid": 26
+    }
+  },
+  "world_95": [
+    0.59375,
+    0.9375
+  ],
+  "world_gain": 0.78125
+}

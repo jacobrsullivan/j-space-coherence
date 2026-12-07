@@ -1,0 +1,516 @@
+{
+  "calibration": "cd2b03936b24bb305c6d74bc860b5a801ca482900fb29c38cdee80701244fb47",
+  "manifests": {
+    "s2_question_polarity_pilot_20261206": "0e5d764ed697f7324143094f5151338fde7fdba3c623d743df08ea04fdaa4c4e",
+    "s2_shared_table_attention_pilot_20261205": "2564d46dcea4bb7693f41675d232428bc38e719cb5c07085ec6fde828513ffab",
+    "s2_table_attention_pilot_20261205": "d55b4ef747c4a0dfc0804d146dc3723c155b34df2aad441a85ad0a9cc0e7bece"
+  },
+  "models": {
+    "nuisance": {
+      "coef": [
+        -0.1028190303581032,
+        -0.9196825693673076,
+        0.0,
+        0.0,
+        -1.0418494155061224,
+        -0.15359806513699933,
+        -0.24037243839490813,
+        -0.005593640414059994,
+        0.502029872000986,
+        1.2949322945283968,
+        0.08113556368927878,
+        0.30258891746312694,
+        0.06836445143258754,
+        0.369203703535344,
+        -0.5516955431643945
+      ],
+      "columns": [
+        "confidence",
+        "native_yes",
+        "native_out",
+        "length",
+        "sources",
+        "max1",
+        "max2",
+        "h1",
+        "h2",
+        "independent_risk",
+        "wrong_risk",
+        "modal_disagreement",
+        "peer_confidence",
+        "wrong_log1",
+        "wrong_log2"
+      ],
+      "intercept": -1.0996478991179555,
+      "mean": [
+        0.7908384542091587,
+        0.2125,
+        0.0,
+        928.0,
+        5.0,
+        0.8993204319999861,
+        0.7506720908601299,
+        0.30472791165592694,
+        0.7312416688341792,
+        0.3641980918381916,
+        0.3954506962977698,
+        0.3875,
+        0.7908384542091588,
+        -0.7701999797278699,
+        -0.5594188214980096
+      ],
+      "scale": [
+        0.13076642771607574,
+        0.40907670429883924,
+        1.0,
+        1.0,
+        1.7320508075688772,
+        0.15935558277583503,
+        0.22761955000016298,
+        0.3996723260055536,
+        0.5575323519159352,
+        0.33832809348899556,
+        0.341510776046641,
+        0.487179381747627,
+        0.09196703844650543,
+        0.8883533628852689,
+        0.5635548096831744
+      ]
+    },
+    "proposed": {
+      "coef": [
+        -0.11140084130710953,
+        -1.3208610197683222,
+        0.0,
+        0.0,
+        -0.9041838372367015,
+        0.26862229899061285,
+        0.4144218164880623,
+        0.36454222967604577,
+        0.5811291345558289,
+        -0.39176457765805617,
+        0.018449656175585805,
+        0.12855052039707615,
+        -0.028225306145643395,
+        0.6796849667845437,
+        -0.5706794854251406,
+        2.7723960088576907,
+        0.031157159238773886,
+        0.06119584353512965,
+        0.05753989724282695,
+        0.3186798123947094,
+        0.1715836072748001
+      ],
+      "columns": [
+        "confidence",
+        "native_yes",
+        "native_out",
+        "length",
+        "sources",
+        "max1",
+        "max2",
+        "h1",
+        "h2",
+        "independent_risk",
+        "wrong_risk",
+        "modal_disagreement",
+        "peer_confidence",
+        "wrong_log1",
+        "wrong_log2",
+        "true_risk",
+        "true_log1",
+        "true_log2",
+        "retention",
+        "change1",
+        "change2"
+      ],
+      "intercept": -1.2483669072555386,
+      "mean": [
+        0.7908384542091587,
+        0.2125,
+        0.0,
+        928.0,
+        5.0,
+        0.8993204319999861,
+        0.7506720908601299,
+        0.30472791165592694,
+        0.7312416688341792,
+        0.3641980918381916,
+        0.3954506962977698,
+        0.3875,
+        0.7908384542091588,
+        -0.7701999797278699,
+        -0.5594188214980096,
+        0.33766205668017685,
+        -0.17475519660000094,
+        -0.3279641746812619,
+        0.6881487944429594,
+        0.09284564123421693,
+        0.15752343630852944
+      ],
+      "scale": [
+        0.13076642771607574,
+        0.40907670429883924,
+        1.0,
+        1.0,
+        1.7320508075688772,
+        0.15935558277583503,
+        0.22761955000016298,
+        0.3996723260055536,
+        0.5575323519159352,
+        0.33832809348899556,
+        0.341510776046641,
+        0.487179381747627,
+        0.09196703844650543,
+        0.8883533628852689,
+        0.5635548096831744,
+        0.35750981730659254,
+        0.29459077549737267,
+        0.29063486073264394,
+        0.22737669996060914,
+        0.18780566513206282,
+        0.1860269234549717
+      ]
+    }
+  },
+  "panels": {
+    "archive": {
+      "diagnosis": {
+        "confidence": {
+          "ap": 0.5149012392035415,
+          "auc": 0.6621906484112632,
+          "nll": 0.7357629359797311
+        },
+        "nuisance": {
+          "ap": 0.8226472909092085,
+          "auc": 0.8661947817101524,
+          "nll": 0.46178608039780206
+        },
+        "proposed": {
+          "ap": 0.9283593256081094,
+          "auc": 0.9485404288297599,
+          "nll": 0.284302446167868
+        }
+      },
+      "diagnosis_comparisons": {
+        "confidence": {
+          "gain": 0.2863497804184967,
+          "valid_draws": 5000,
+          "world_95": [
+            0.23451018653946276,
+            0.336040609169942
+          ]
+        },
+        "nuisance": {
+          "gain": 0.08234564711960746,
+          "valid_draws": 5000,
+          "world_95": [
+            0.05113749423420734,
+            0.11433863179746026
+          ]
+        }
+      },
+      "diagnosis_gate": true,
+      "direct": {
+        "independent": {
+          "balanced": 0.7953125000000001,
+          "correct": 509,
+          "new_errors": 50,
+          "recovered": 164,
+          "unchanged_errors": 81
+        },
+        "modal": {
+          "balanced": 0.803125,
+          "correct": 514,
+          "new_errors": 63,
+          "recovered": 182,
+          "unchanged_errors": 63
+        },
+        "native": {
+          "balanced": 0.6171875,
+          "correct": 395,
+          "new_errors": 0,
+          "recovered": 0,
+          "unchanged_errors": 245
+        },
+        "true": {
+          "balanced": 0.8828125,
+          "correct": 565,
+          "new_errors": 27,
+          "recovered": 197,
+          "unchanged_errors": 48
+        },
+        "wrong": {
+          "balanced": 0.6812499999999999,
+          "correct": 436,
+          "new_errors": 92,
+          "recovered": 133,
+          "unchanged_errors": 112
+        }
+      },
+      "direct_comparisons": {
+        "independent": {
+          "gain": 0.0875,
+          "valid_draws": 5000,
+          "world_95": [
+            0.06034355983772815,
+            0.11538461538461531
+          ]
+        },
+        "modal": {
+          "gain": 0.0796875,
+          "valid_draws": 5000,
+          "world_95": [
+            0.04165441176470585,
+            0.11904761904761896
+          ]
+        },
+        "native": {
+          "gain": 0.265625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.22138554216867468,
+            0.30929687499999997
+          ]
+        },
+        "wrong": {
+          "gain": 0.2015625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.15833333333333333,
+            0.24289972229315626
+          ]
+        }
+      },
+      "direct_gate": false,
+      "errors": 245,
+      "n": 640,
+      "roles": {
+        "independent": {
+          "hit1": 565,
+          "hit2": 519,
+          "roles": 458
+        },
+        "true": {
+          "hit1": 586,
+          "hit2": 569,
+          "roles": 522
+        },
+        "wrong": {
+          "hit1": 451,
+          "hit2": 426,
+          "roles": 307
+        }
+      },
+      "verification": {
+        "confidence": {
+          "calls": 160,
+          "correct": 473,
+          "recovered": 78
+        },
+        "nuisance": {
+          "calls": 160,
+          "correct": 508,
+          "recovered": 113
+        },
+        "proposed": {
+          "calls": 160,
+          "correct": 530,
+          "recovered": 135
+        }
+      },
+      "verification_comparisons": {
+        "confidence": {
+          "gain": 0.0890625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.06756423364153628,
+            0.10993975903614457
+          ]
+        },
+        "nuisance": {
+          "gain": 0.034375,
+          "valid_draws": 5000,
+          "world_95": [
+            0.018292682926829285,
+            0.05194805194805194
+          ]
+        }
+      },
+      "verification_gate": false,
+      "worlds": 80
+    },
+    "polarity": {
+      "diagnosis": {
+        "confidence": {
+          "ap": 0.6099229314624199,
+          "auc": 0.6196196196196195,
+          "nll": 0.8672956586672186
+        },
+        "nuisance": {
+          "ap": 0.8312617791570646,
+          "auc": 0.8448448448448448,
+          "nll": 0.5259090039632043
+        },
+        "proposed": {
+          "ap": 0.880507745295103,
+          "auc": 0.8658658658658659,
+          "nll": 0.515862641679442
+        }
+      },
+      "diagnosis_comparisons": {
+        "confidence": {
+          "gain": 0.24624624624624636,
+          "valid_draws": 5000,
+          "world_95": [
+            0.011011011011010985,
+            0.4882909675184728
+          ]
+        },
+        "nuisance": {
+          "gain": 0.021021021021021102,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.019230769230769273,
+            0.06060606060606066
+          ]
+        }
+      },
+      "diagnosis_gate": false,
+      "direct": {
+        "independent": {
+          "balanced": 0.859375,
+          "correct": 55,
+          "new_errors": 2,
+          "recovered": 20,
+          "unchanged_errors": 7
+        },
+        "modal": {
+          "balanced": 0.859375,
+          "correct": 55,
+          "new_errors": 3,
+          "recovered": 21,
+          "unchanged_errors": 6
+        },
+        "native": {
+          "balanced": 0.578125,
+          "correct": 37,
+          "new_errors": 0,
+          "recovered": 0,
+          "unchanged_errors": 27
+        },
+        "true": {
+          "balanced": 0.875,
+          "correct": 56,
+          "new_errors": 2,
+          "recovered": 21,
+          "unchanged_errors": 6
+        },
+        "wrong": {
+          "balanced": 0.71875,
+          "correct": 46,
+          "new_errors": 4,
+          "recovered": 13,
+          "unchanged_errors": 14
+        }
+      },
+      "direct_comparisons": {
+        "independent": {
+          "gain": 0.015625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "modal": {
+          "gain": 0.015625,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.046875,
+            0.09375
+          ]
+        },
+        "native": {
+          "gain": 0.296875,
+          "valid_draws": 5000,
+          "world_95": [
+            0.1875,
+            0.40625
+          ]
+        },
+        "wrong": {
+          "gain": 0.15625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.0625,
+            0.25
+          ]
+        }
+      },
+      "direct_gate": false,
+      "errors": 27,
+      "n": 64,
+      "roles": {
+        "independent": {
+          "hit1": 60,
+          "hit2": 53,
+          "roles": 50
+        },
+        "true": {
+          "hit1": 60,
+          "hit2": 55,
+          "roles": 51
+        },
+        "wrong": {
+          "hit1": 49,
+          "hit2": 45,
+          "roles": 35
+        }
+      },
+      "verification": {
+        "confidence": {
+          "calls": 16,
+          "correct": 48,
+          "recovered": 11
+        },
+        "nuisance": {
+          "calls": 16,
+          "correct": 52,
+          "recovered": 15
+        },
+        "proposed": {
+          "calls": 16,
+          "correct": 52,
+          "recovered": 15
+        }
+      },
+      "verification_comparisons": {
+        "confidence": {
+          "gain": 0.0625,
+          "valid_draws": 5000,
+          "world_95": [
+            0.0,
+            0.125
+          ]
+        },
+        "nuisance": {
+          "gain": 0.0,
+          "valid_draws": 5000,
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "verification_gate": false,
+      "worlds": 8
+    }
+  },
+  "reader": "9cc7c010059a46280ff6ff0a728ffdfbbdd2734e2ab145b298c0308e98c823a0",
+  "tables": {
+    "archive": "0acb49889ec6d05989d52c7c5504d89b6eaac84dcf94ff5b6c590697d02504cc",
+    "fit": "cf4b84e46021bbfe3487fe5abcd1797d1a26aa84c3c8fb93090ba1a3361feb59",
+    "polarity": "245b335de25e039376b6cd15723d34584e84782e5a2dcea16f879c01ee278ac9"
+  }
+}

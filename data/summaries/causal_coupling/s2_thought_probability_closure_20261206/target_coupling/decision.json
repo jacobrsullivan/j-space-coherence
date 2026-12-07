@@ -1,0 +1,178 @@
+{
+  "all_minus": {
+    "joint": {
+      "assigned": [
+        0.18351105381343513,
+        0.9699609932312032
+      ],
+      "lower_world_95": [
+        0.5262537925247214,
+        0.6263852649816543
+      ],
+      "measured": [
+        0.5780147384179135,
+        0.9599479909749377
+      ],
+      "positive_worlds": 12
+    },
+    "selected": {
+      "assigned": [
+        -0.10126766511219995,
+        0.9699609932312032
+      ],
+      "lower_world_95": [
+        0.09968032647147111,
+        0.270780790202188
+      ],
+      "measured": [
+        0.19830977985040008,
+        0.9599479909749377
+      ],
+      "positive_worlds": 11
+    },
+    "sham": {
+      "assigned": [
+        0.1858195604064532,
+        0.9699609932312032
+      ],
+      "lower_world_95": [
+        0.5296144415181158,
+        0.629567377092455
+      ],
+      "measured": [
+        0.5810927472086043,
+        0.9599479909749377
+      ],
+      "positive_worlds": 12
+    }
+  },
+  "arms": {
+    "all": {
+      "alternate": {
+        "mean_range": [
+          0.6063320114102546,
+          0.9599479909749377
+        ],
+        "strictly_positive": 12
+      },
+      "alternate_minus_original": {
+        "mean_range": [
+          0.6063320114102547,
+          0.9599479909749377
+        ],
+        "strictly_positive": 12
+      },
+      "original": {
+        "mean_range": [
+          0.0,
+          0.0502180346988099
+        ],
+        "strictly_positive": 0
+      },
+      "partner": {
+        "mean_range": [
+          0.8411141774187377,
+          0.9728339161302895
+        ],
+        "strictly_positive": 12
+      }
+    },
+    "joint": {
+      "alternate": {
+        "mean_range": [
+          0.0,
+          0.02831727299234134
+        ],
+        "strictly_positive": 0
+      },
+      "alternate_minus_original": {
+        "mean_range": [
+          -0.9648917843332835,
+          -0.6780666557716883
+        ],
+        "strictly_positive": 0
+      },
+      "original": {
+        "mean_range": [
+          0.6780666557716882,
+          0.9648917843332835
+        ],
+        "strictly_positive": 12
+      },
+      "partner": {
+        "mean_range": [
+          0.8569126482613111,
+          0.965894205433602
+        ],
+        "strictly_positive": 12
+      }
+    },
+    "selected": {
+      "alternate": {
+        "mean_range": [
+          0.0,
+          0.40802223155985473
+        ],
+        "strictly_positive": 0
+      },
+      "alternate_minus_original": {
+        "mean_range": [
+          -0.29068617917558714,
+          0.3342933911761358
+        ],
+        "strictly_positive": 0
+      },
+      "original": {
+        "mean_range": [
+          0.0,
+          0.36751769646727067
+        ],
+        "strictly_positive": 0
+      },
+      "partner": {
+        "mean_range": [
+          0.7321141769606326,
+          0.8646384148822199
+        ],
+        "strictly_positive": 12
+      }
+    },
+    "sham": {
+      "alternate": {
+        "mean_range": [
+          0.0,
+          0.025239264201650503
+        ],
+        "strictly_positive": 0
+      },
+      "alternate_minus_original": {
+        "mean_range": [
+          -0.9751144517654858,
+          -0.7202175817717079
+        ],
+        "strictly_positive": 0
+      },
+      "original": {
+        "mean_range": [
+          0.7202175817717077,
+          0.9751144517654858
+        ],
+        "strictly_positive": 12
+      },
+      "partner": {
+        "mean_range": [
+          0.8585115810058442,
+          0.9752958549013285
+        ],
+        "strictly_positive": 12
+      }
+    }
+  },
+  "assigned": 16,
+  "cases_sha256": "99b0c51d4c3e8d469f185a296b5c6215c2a8ea89a6fca70a42496a2c6ffa1b4a",
+  "design": "1bb05fdfbff6bdda782da0c83b5645beb9a145ccf8aeb51def4dd965e59b6534",
+  "manifest": "a8747dc3666f49f23aaa512d94f8c5e1db6c641a07934cf5e803d1fff60a1b5b",
+  "max_lp_gap": 3.885780586188048e-16,
+  "measured": 12,
+  "parent_cases": "29f48f24469836944dfee762c6e154cf890c235466e947b7894fd8a1e05c6ff5"
+}

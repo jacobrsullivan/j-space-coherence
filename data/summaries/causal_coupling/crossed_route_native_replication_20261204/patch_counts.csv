@@ -1,0 +1,13 @@
+factor,arm,challenge,assigned,target_hits,recipient_hits,recipient_token_parity,in_domain
+source_only,random,active_source,32,0,32,32,32
+source_only,random,sentinel,32,32,32,32,32
+source_only,sham,active_source,32,0,32,32,32
+source_only,sham,sentinel,32,32,32,32,32
+source_only,target,active_source,32,32,0,0,32
+source_only,target,sentinel,32,32,32,32,32
+table_only,random,active_source,32,32,32,32,32
+table_only,random,sentinel,32,0,32,32,32
+table_only,sham,active_source,32,32,32,32,32
+table_only,sham,sentinel,32,0,32,32,32
+table_only,target,active_source,32,32,32,32,32
+table_only,target,sentinel,32,32,0,0,32

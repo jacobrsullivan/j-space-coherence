@@ -1,0 +1,8 @@
+{
+  "final_answers": 3072,
+  "natural_generation_tokens": 512,
+  "policy_pass": true,
+  "verified_contrasts": 7,
+  "verified_order_cells": 4,
+  "worlds": 64
+}

@@ -1,0 +1,9 @@
+study_id,probe_or_lp_regime,evaluated_units,primary_hits_or_conflicts,comparator_hits_or_conflicts,primary_metric,notes
+explicit_role_headings_20261204,Named role probe at final colon,640,12/640,jpp=0/640,0.0187,100% behavioral accuracy with explicit headings
+two_site_archive_20261205,Positional final-site ridge vs separator,640,457/640,separator_only=9/640,0.7141,0/512 false commitments on hidden routes
+route_boundary_readout_20261204,L32 route-separator residual probe,640,154/640,shuffled=0/640,0.2406,"[0.1906, 0.2906]"
+matched_masks_20261204,Visible-distractor vs hidden LP intervals,256,displayed_vis=118/256,permuted_vis=226/256; hidden=1/256,mean_r_min=0.4653,3/3 correct forwards; distractor leakage induces fake LP conflict
+post_map_bridge_fit_20261204,Same-answer bijective vs collision readout,576,residual=425/576,jpp_slot=49/576; jpp=0/576,0.7378,Matched clean answers; residual separates bridge structure
+post_map_coupling_20261204_r2,Exact HiGHS LP true-vs-foil separation,576,residual=523/576,jpp_slot=87/576; shuffled=0/576,0.9080,"[0.8767, 0.9375]"
+s2_hidden_card_verdicts_pilot_20261207,Silent compound hidden-card verdicts,64,mixed_Unknown=0/64,compound_No=77/96; complete_worlds=0/8,0.0000,0/8 worlds reconcilable under any oracle word-bias offset
+s2_two_deck_certificate_20261207,Two-deck bijective-law LP coherence check,64,forced_Unknown=58/64 (6 infeasible),model_emitted_No=64/64 (0/58 agreed),med_TV=0.5556,Silent S2 verdicts violate single joint probability law

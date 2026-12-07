@@ -1,0 +1,143 @@
+{
+  "dataset_sha256": "c7ba2f1ec5c8cf4788f8486efc6a8fcdb0ec6620b560a38d5e111ca5350dda4f",
+  "readouts_sha256": "5037ecb169d6ba54e9af14efe0a57efc838260ec48caf453621c6cc987ab558d",
+  "summary": {
+    "expanded": {
+      "by_schedule": {
+        "0": {
+          "abstained": 1,
+          "correct": 21,
+          "masked": 1,
+          "other_visible": 6,
+          "outside": 3
+        },
+        "1": {
+          "abstained": 1,
+          "correct": 13,
+          "masked": 1,
+          "other_visible": 5,
+          "outside": 12
+        },
+        "2": {
+          "abstained": 2,
+          "correct": 14,
+          "masked": 1,
+          "other_visible": 8,
+          "outside": 7
+        },
+        "3": {
+          "abstained": 4,
+          "correct": 14,
+          "masked": 3,
+          "other_visible": 6,
+          "outside": 5
+        },
+        "4": {
+          "abstained": 1,
+          "correct": 20,
+          "masked": 2,
+          "other_visible": 5,
+          "outside": 4
+        },
+        "5": {
+          "abstained": 3,
+          "correct": 15,
+          "masked": 1,
+          "other_visible": 7,
+          "outside": 6
+        },
+        "6": {
+          "abstained": 5,
+          "correct": 16,
+          "masked": 3,
+          "other_visible": 5,
+          "outside": 3
+        },
+        "7": {
+          "abstained": 4,
+          "correct": 10,
+          "masked": 2,
+          "other_visible": 7,
+          "outside": 9
+        }
+      },
+      "counts": {
+        "abstained": 21,
+        "correct": 123,
+        "masked": 14,
+        "other_visible": 49,
+        "outside": 49
+      },
+      "last_distractor_eligible": 99,
+      "last_distractor_hit": 12
+    },
+    "original": {
+      "by_schedule": {
+        "0": {
+          "abstained": 1,
+          "correct": 21,
+          "masked": 1,
+          "other_visible": 5,
+          "outside": 4
+        },
+        "1": {
+          "abstained": 1,
+          "correct": 20,
+          "masked": 1,
+          "other_visible": 3,
+          "outside": 7
+        },
+        "2": {
+          "abstained": 1,
+          "correct": 15,
+          "masked": 1,
+          "other_visible": 8,
+          "outside": 7
+        },
+        "3": {
+          "abstained": 2,
+          "correct": 15,
+          "masked": 1,
+          "other_visible": 5,
+          "outside": 9
+        },
+        "4": {
+          "correct": 20,
+          "masked": 3,
+          "other_visible": 4,
+          "outside": 5
+        },
+        "5": {
+          "abstained": 3,
+          "correct": 14,
+          "masked": 4,
+          "other_visible": 5,
+          "outside": 6
+        },
+        "6": {
+          "abstained": 3,
+          "correct": 18,
+          "masked": 2,
+          "other_visible": 6,
+          "outside": 3
+        },
+        "7": {
+          "abstained": 4,
+          "correct": 10,
+          "masked": 4,
+          "other_visible": 7,
+          "outside": 7
+        }
+      },
+      "counts": {
+        "abstained": 15,
+        "correct": 133,
+        "masked": 17,
+        "other_visible": 43,
+        "outside": 48
+      },
+      "last_distractor_eligible": 94,
+      "last_distractor_hit": 5
+    }
+  }
+}

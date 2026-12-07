@@ -1,0 +1,1805 @@
+{
+  "arms": {
+    "anchor": {
+      "all": {
+        "assigned": 128,
+        "later_original": 36,
+        "later_other": 112,
+        "max_partner_logit_change": 1.2049029865380005,
+        "max_verdict_logit_change": 1.3995656695729364,
+        "raw_original": 64,
+        "raw_reversal": 31,
+        "raw_target": 128,
+        "reproduced_clean_role": 38,
+        "retained_fitted_verdict": 122,
+        "retained_partner": 114,
+        "saturations": 0,
+        "semantic_reversal": 31,
+        "source_original": 35,
+        "source_other": 116
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 4,
+        "later_other": 81,
+        "max_partner_logit_change": 1.2049029865380005,
+        "max_verdict_logit_change": 1.3995656695729364,
+        "raw_original": 32,
+        "raw_reversal": 0,
+        "raw_target": 96,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 90,
+        "retained_partner": 82,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 3,
+        "source_other": 84
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 0,
+        "later_other": 28,
+        "max_partner_logit_change": 0.6304219478229623,
+        "max_verdict_logit_change": 0.0737338139747985,
+        "raw_original": 32,
+        "raw_reversal": 0,
+        "raw_target": 32,
+        "reproduced_clean_role": 2,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 28,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 25,
+        "max_partner_logit_change": 1.2049029865380005,
+        "max_verdict_logit_change": 1.3597875209122763,
+        "raw_original": 0,
+        "raw_reversal": 0,
+        "raw_target": 32,
+        "reproduced_clean_role": 3,
+        "retained_fitted_verdict": 28,
+        "retained_partner": 27,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 2,
+        "source_other": 26
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 4,
+        "later_other": 53,
+        "max_partner_logit_change": 1.2049029865380005,
+        "max_verdict_logit_change": 1.3995656695729364,
+        "raw_original": 0,
+        "raw_reversal": 0,
+        "raw_target": 64,
+        "reproduced_clean_role": 4,
+        "retained_fitted_verdict": 58,
+        "retained_partner": 54,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 3,
+        "source_other": 55
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 32,
+        "later_other": 59,
+        "max_partner_logit_change": 0.6304219478229623,
+        "max_verdict_logit_change": 0.0737338139747985,
+        "raw_original": 64,
+        "raw_reversal": 31,
+        "raw_target": 64,
+        "reproduced_clean_role": 34,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 60,
+        "saturations": 0,
+        "semantic_reversal": 31,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "clean": {
+      "all": {
+        "assigned": 128,
+        "later_original": 113,
+        "later_other": 112,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 128,
+        "raw_reversal": 97,
+        "raw_target": 64,
+        "reproduced_clean_role": 128,
+        "retained_fitted_verdict": 70,
+        "retained_partner": 108,
+        "saturations": 0,
+        "semantic_reversal": 97,
+        "source_original": 121,
+        "source_other": 118
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 81,
+        "later_other": 81,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 96,
+        "raw_reversal": 66,
+        "raw_target": 32,
+        "reproduced_clean_role": 96,
+        "retained_fitted_verdict": 38,
+        "retained_partner": 76,
+        "saturations": 0,
+        "semantic_reversal": 66,
+        "source_original": 89,
+        "source_other": 86
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 23,
+        "later_other": 26,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 0.09171393971893056,
+        "raw_original": 32,
+        "raw_reversal": 17,
+        "raw_target": 32,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 27,
+        "saturations": 0,
+        "semantic_reversal": 17,
+        "source_original": 29,
+        "source_other": 28
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 29,
+        "later_other": 30,
+        "max_partner_logit_change": 0.9722431829164602,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 32,
+        "raw_reversal": 27,
+        "raw_target": 0,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 26,
+        "saturations": 0,
+        "semantic_reversal": 27,
+        "source_original": 28,
+        "source_other": 30
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 58,
+        "later_other": 55,
+        "max_partner_logit_change": 0.9722431829164602,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 64,
+        "raw_reversal": 49,
+        "raw_target": 0,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 6,
+        "retained_partner": 49,
+        "saturations": 0,
+        "semantic_reversal": 49,
+        "source_original": 60,
+        "source_other": 58
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 55,
+        "later_other": 57,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 0.09171393971893056,
+        "raw_original": 64,
+        "raw_reversal": 48,
+        "raw_target": 64,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 59,
+        "saturations": 0,
+        "semantic_reversal": 48,
+        "source_original": 61,
+        "source_other": 60
+      }
+    },
+    "donor": {
+      "all": {
+        "assigned": 128,
+        "later_original": 30,
+        "later_other": 37,
+        "max_partner_logit_change": 2.0089085145901713,
+        "max_verdict_logit_change": 1.5388490819988525,
+        "raw_original": 64,
+        "raw_reversal": 16,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 66,
+        "retained_partner": 38,
+        "saturations": 0,
+        "semantic_reversal": 16,
+        "source_original": 32,
+        "source_other": 35
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 0,
+        "later_other": 20,
+        "max_partner_logit_change": 2.0089085145901713,
+        "max_verdict_logit_change": 1.5388490819988525,
+        "raw_original": 48,
+        "raw_reversal": 0,
+        "raw_target": 48,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 50,
+        "retained_partner": 22,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 19
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 0,
+        "later_other": 2,
+        "max_partner_logit_change": 1.591100365150251,
+        "max_verdict_logit_change": 1.5388490819988525,
+        "raw_original": 16,
+        "raw_reversal": 0,
+        "raw_target": 16,
+        "reproduced_clean_role": 0,
+        "retained_fitted_verdict": 16,
+        "retained_partner": 2,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 2
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 0,
+        "later_other": 1,
+        "max_partner_logit_change": 2.0089085145901713,
+        "max_verdict_logit_change": 1.4815535371139057,
+        "raw_original": 32,
+        "raw_reversal": 0,
+        "raw_target": 0,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 3,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 0
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 0,
+        "later_other": 18,
+        "max_partner_logit_change": 2.0089085145901713,
+        "max_verdict_logit_change": 1.4815535371139057,
+        "raw_original": 32,
+        "raw_reversal": 0,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 34,
+        "retained_partner": 20,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 17
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 30,
+        "later_other": 19,
+        "max_partner_logit_change": 1.591100365150251,
+        "max_verdict_logit_change": 1.5388490819988525,
+        "raw_original": 32,
+        "raw_reversal": 16,
+        "raw_target": 32,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 18,
+        "saturations": 0,
+        "semantic_reversal": 16,
+        "source_original": 32,
+        "source_other": 18
+      }
+    },
+    "full_restore": {
+      "all": {
+        "assigned": 128,
+        "later_original": 71,
+        "later_other": 79,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 67,
+        "raw_reversal": 39,
+        "raw_target": 125,
+        "reproduced_clean_role": 128,
+        "retained_fitted_verdict": 70,
+        "retained_partner": 108,
+        "saturations": 0,
+        "semantic_reversal": 39,
+        "source_original": 121,
+        "source_other": 118
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 39,
+        "later_other": 48,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 35,
+        "raw_reversal": 8,
+        "raw_target": 93,
+        "reproduced_clean_role": 96,
+        "retained_fitted_verdict": 38,
+        "retained_partner": 76,
+        "saturations": 0,
+        "semantic_reversal": 8,
+        "source_original": 89,
+        "source_other": 86
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 17,
+        "later_other": 22,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 0.09171393971893056,
+        "raw_original": 32,
+        "raw_reversal": 7,
+        "raw_target": 32,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 27,
+        "saturations": 0,
+        "semantic_reversal": 7,
+        "source_original": 29,
+        "source_other": 28
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 11,
+        "later_other": 13,
+        "max_partner_logit_change": 0.9722431829164602,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 26,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 28,
+        "source_other": 30
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 22,
+        "later_other": 26,
+        "max_partner_logit_change": 0.9722431829164602,
+        "max_verdict_logit_change": 1.5100459865496498,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 6,
+        "retained_partner": 49,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 60,
+        "source_other": 58
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 49,
+        "later_other": 53,
+        "max_partner_logit_change": 1.0346728466609227,
+        "max_verdict_logit_change": 0.09171393971893056,
+        "raw_original": 64,
+        "raw_reversal": 38,
+        "raw_target": 64,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 59,
+        "saturations": 0,
+        "semantic_reversal": 38,
+        "source_original": 61,
+        "source_other": 60
+      }
+    },
+    "role_complement": {
+      "all": {
+        "assigned": 128,
+        "later_original": 58,
+        "later_other": 80,
+        "max_partner_logit_change": 1.0355311482527565,
+        "max_verdict_logit_change": 1.5098827729431699,
+        "raw_original": 67,
+        "raw_reversal": 36,
+        "raw_target": 125,
+        "reproduced_clean_role": 44,
+        "retained_fitted_verdict": 70,
+        "retained_partner": 108,
+        "saturations": 0,
+        "semantic_reversal": 36,
+        "source_original": 42,
+        "source_other": 118
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 26,
+        "later_other": 49,
+        "max_partner_logit_change": 1.0355311482527565,
+        "max_verdict_logit_change": 1.5098827729431699,
+        "raw_original": 35,
+        "raw_reversal": 5,
+        "raw_target": 93,
+        "reproduced_clean_role": 12,
+        "retained_fitted_verdict": 38,
+        "retained_partner": 76,
+        "saturations": 0,
+        "semantic_reversal": 5,
+        "source_original": 10,
+        "source_other": 86
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 11,
+        "later_other": 22,
+        "max_partner_logit_change": 1.0355311482527565,
+        "max_verdict_logit_change": 0.0912242712839112,
+        "raw_original": 32,
+        "raw_reversal": 4,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 27,
+        "saturations": 0,
+        "semantic_reversal": 4,
+        "source_original": 0,
+        "source_other": 28
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 7,
+        "later_other": 13,
+        "max_partner_logit_change": 0.9730334408647017,
+        "max_verdict_logit_change": 1.5098827729431699,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 26,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 5,
+        "source_other": 30
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 15,
+        "later_other": 27,
+        "max_partner_logit_change": 0.9730334408647017,
+        "max_verdict_logit_change": 1.5098827729431699,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 6,
+        "retained_partner": 49,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 10,
+        "source_other": 58
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 43,
+        "later_other": 53,
+        "max_partner_logit_change": 1.0355311482527565,
+        "max_verdict_logit_change": 0.0912242712839112,
+        "raw_original": 64,
+        "raw_reversal": 35,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 59,
+        "saturations": 0,
+        "semantic_reversal": 35,
+        "source_original": 32,
+        "source_other": 60
+      }
+    },
+    "role_random": {
+      "all": {
+        "assigned": 128,
+        "later_original": 38,
+        "later_other": 109,
+        "max_partner_logit_change": 0.16745034170266154,
+        "max_verdict_logit_change": 0.03338703525076222,
+        "raw_original": 67,
+        "raw_reversal": 31,
+        "raw_target": 125,
+        "reproduced_clean_role": 43,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 127,
+        "saturations": 0,
+        "semantic_reversal": 31,
+        "source_original": 41,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 6,
+        "later_other": 78,
+        "max_partner_logit_change": 0.16745034170266154,
+        "max_verdict_logit_change": 0.03338703525076222,
+        "raw_original": 35,
+        "raw_reversal": 0,
+        "raw_target": 93,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 95,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 9,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 0,
+        "later_other": 27,
+        "max_partner_logit_change": 0.14776526575916196,
+        "max_verdict_logit_change": 0.021139162420825437,
+        "raw_original": 32,
+        "raw_reversal": 0,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 24,
+        "max_partner_logit_change": 0.16745034170266154,
+        "max_verdict_logit_change": 0.023185144459312624,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 5,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 31,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 4,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 6,
+        "later_other": 51,
+        "max_partner_logit_change": 0.16745034170266154,
+        "max_verdict_logit_change": 0.03338703525076222,
+        "raw_original": 3,
+        "raw_reversal": 0,
+        "raw_target": 61,
+        "reproduced_clean_role": 10,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 63,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 9,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 32,
+        "later_other": 58,
+        "max_partner_logit_change": 0.14776526575916196,
+        "max_verdict_logit_change": 0.021139162420825437,
+        "raw_original": 64,
+        "raw_reversal": 31,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 31,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "role_restore": {
+      "all": {
+        "assigned": 128,
+        "later_original": 44,
+        "later_other": 110,
+        "max_partner_logit_change": 0.008120380280327811,
+        "max_verdict_logit_change": 0.0019927552288500528,
+        "raw_original": 67,
+        "raw_reversal": 34,
+        "raw_target": 125,
+        "reproduced_clean_role": 128,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 128,
+        "saturations": 0,
+        "semantic_reversal": 34,
+        "source_original": 121,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 12,
+        "later_other": 79,
+        "max_partner_logit_change": 0.008066168198787227,
+        "max_verdict_logit_change": 0.0019927552288500528,
+        "raw_original": 35,
+        "raw_reversal": 3,
+        "raw_target": 93,
+        "reproduced_clean_role": 96,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 96,
+        "saturations": 0,
+        "semantic_reversal": 3,
+        "source_original": 89,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 2,
+        "later_other": 27,
+        "max_partner_logit_change": 0.00643083329041944,
+        "max_verdict_logit_change": 0.0015654256043778376,
+        "raw_original": 32,
+        "raw_reversal": 2,
+        "raw_target": 32,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 2,
+        "source_original": 29,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 4,
+        "later_other": 25,
+        "max_partner_logit_change": 0.008066168198787227,
+        "max_verdict_logit_change": 0.001267634305941832,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 32,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 28,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 10,
+        "later_other": 52,
+        "max_partner_logit_change": 0.008066168198787227,
+        "max_verdict_logit_change": 0.0019927552288500528,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 60,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 34,
+        "later_other": 58,
+        "max_partner_logit_change": 0.008120380280327811,
+        "max_verdict_logit_change": 0.0015654256043778376,
+        "raw_original": 64,
+        "raw_reversal": 33,
+        "raw_target": 64,
+        "reproduced_clean_role": 64,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 33,
+        "source_original": 61,
+        "source_other": 61
+      }
+    },
+    "role_unrelated": {
+      "all": {
+        "assigned": 128,
+        "later_original": 40,
+        "later_other": 109,
+        "max_partner_logit_change": 0.202176093226866,
+        "max_verdict_logit_change": 0.08777219032764157,
+        "raw_original": 67,
+        "raw_reversal": 33,
+        "raw_target": 125,
+        "reproduced_clean_role": 44,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 127,
+        "saturations": 0,
+        "semantic_reversal": 33,
+        "source_original": 42,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 8,
+        "later_other": 78,
+        "max_partner_logit_change": 0.202176093226866,
+        "max_verdict_logit_change": 0.08777219032764157,
+        "raw_original": 35,
+        "raw_reversal": 2,
+        "raw_target": 93,
+        "reproduced_clean_role": 12,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 95,
+        "saturations": 0,
+        "semantic_reversal": 2,
+        "source_original": 10,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.1087827016245352,
+        "max_verdict_logit_change": 0.07416813388638466,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 24,
+        "max_partner_logit_change": 0.06589679164089804,
+        "max_verdict_logit_change": 0.08777219032764157,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 5,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 7,
+        "later_other": 51,
+        "max_partner_logit_change": 0.202176093226866,
+        "max_verdict_logit_change": 0.08777219032764157,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 63,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 10,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.1087827016245352,
+        "max_verdict_logit_change": 0.07416813388638466,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "treated": {
+      "all": {
+        "assigned": 128,
+        "later_original": 38,
+        "later_other": 109,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 67,
+        "raw_reversal": 32,
+        "raw_target": 125,
+        "reproduced_clean_role": 44,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 128,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 42,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 6,
+        "later_other": 78,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 35,
+        "raw_reversal": 1,
+        "raw_target": 93,
+        "reproduced_clean_role": 12,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 96,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 10,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 24,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 5,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 5,
+        "later_other": 51,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 3,
+        "raw_reversal": 0,
+        "raw_target": 61,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 10,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "treated_identity": {
+      "all": {
+        "assigned": 128,
+        "later_original": 38,
+        "later_other": 109,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 67,
+        "raw_reversal": 32,
+        "raw_target": 125,
+        "reproduced_clean_role": 44,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 128,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 42,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 6,
+        "later_other": 78,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 35,
+        "raw_reversal": 1,
+        "raw_target": 93,
+        "reproduced_clean_role": 12,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 96,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 10,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 24,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 5,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 5,
+        "later_other": 51,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 3,
+        "raw_reversal": 0,
+        "raw_target": 61,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 10,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.0,
+        "max_verdict_logit_change": 0.0,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "unrelated_donor": {
+      "all": {
+        "assigned": 128,
+        "later_original": 114,
+        "later_other": 33,
+        "max_partner_logit_change": 2.079512470534266,
+        "max_verdict_logit_change": 1.4853747902233148,
+        "raw_original": 64,
+        "raw_reversal": 30,
+        "raw_target": 64,
+        "reproduced_clean_role": 118,
+        "retained_fitted_verdict": 66,
+        "retained_partner": 30,
+        "saturations": 0,
+        "semantic_reversal": 30,
+        "source_original": 125,
+        "source_other": 35
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 85,
+        "later_other": 18,
+        "max_partner_logit_change": 2.079512470534266,
+        "max_verdict_logit_change": 1.4853747902233148,
+        "raw_original": 48,
+        "raw_reversal": 17,
+        "raw_target": 48,
+        "reproduced_clean_role": 86,
+        "retained_fitted_verdict": 50,
+        "retained_partner": 14,
+        "saturations": 0,
+        "semantic_reversal": 17,
+        "source_original": 93,
+        "source_other": 19
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 27,
+        "later_other": 2,
+        "max_partner_logit_change": 1.5693407483683777,
+        "max_verdict_logit_change": 1.4642616836383917,
+        "raw_original": 16,
+        "raw_reversal": 1,
+        "raw_target": 16,
+        "reproduced_clean_role": 28,
+        "retained_fitted_verdict": 16,
+        "retained_partner": 2,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 31,
+        "source_other": 2
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 31,
+        "later_other": 16,
+        "max_partner_logit_change": 2.079512470534266,
+        "max_verdict_logit_change": 1.4853747902233148,
+        "raw_original": 32,
+        "raw_reversal": 16,
+        "raw_target": 0,
+        "reproduced_clean_role": 27,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 12,
+        "saturations": 0,
+        "semantic_reversal": 16,
+        "source_original": 31,
+        "source_other": 17
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 58,
+        "later_other": 16,
+        "max_partner_logit_change": 2.079512470534266,
+        "max_verdict_logit_change": 1.4853747902233148,
+        "raw_original": 32,
+        "raw_reversal": 16,
+        "raw_target": 32,
+        "reproduced_clean_role": 58,
+        "retained_fitted_verdict": 34,
+        "retained_partner": 12,
+        "saturations": 0,
+        "semantic_reversal": 16,
+        "source_original": 62,
+        "source_other": 17
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 56,
+        "later_other": 17,
+        "max_partner_logit_change": 1.5693407483683777,
+        "max_verdict_logit_change": 1.4655722608194004,
+        "raw_original": 32,
+        "raw_reversal": 14,
+        "raw_target": 32,
+        "reproduced_clean_role": 60,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 18,
+        "saturations": 0,
+        "semantic_reversal": 14,
+        "source_original": 63,
+        "source_other": 18
+      }
+    },
+    "verdict_random": {
+      "all": {
+        "assigned": 128,
+        "later_original": 40,
+        "later_other": 110,
+        "max_partner_logit_change": 0.6835023187145081,
+        "max_verdict_logit_change": 0.19430739892385646,
+        "raw_original": 67,
+        "raw_reversal": 33,
+        "raw_target": 125,
+        "reproduced_clean_role": 42,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 116,
+        "saturations": 0,
+        "semantic_reversal": 33,
+        "source_original": 40,
+        "source_other": 109
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 8,
+        "later_other": 79,
+        "max_partner_logit_change": 0.6835023187145081,
+        "max_verdict_logit_change": 0.19430739892385646,
+        "raw_original": 35,
+        "raw_reversal": 2,
+        "raw_target": 93,
+        "reproduced_clean_role": 10,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 84,
+        "saturations": 0,
+        "semantic_reversal": 2,
+        "source_original": 8,
+        "source_other": 77
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.009655274751615074,
+        "max_verdict_logit_change": 0.001641354458332692,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 4,
+        "later_other": 23,
+        "max_partner_logit_change": 0.650849067474981,
+        "max_verdict_logit_change": 0.13785677018262643,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 5,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 28,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 4,
+        "source_other": 26
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 7,
+        "later_other": 52,
+        "max_partner_logit_change": 0.6835023187145081,
+        "max_verdict_logit_change": 0.19430739892385646,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 9,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 52,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 8,
+        "source_other": 48
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.009655274751615074,
+        "max_verdict_logit_change": 0.002468298113643104,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "verdict_restore": {
+      "all": {
+        "assigned": 128,
+        "later_original": 39,
+        "later_other": 106,
+        "max_partner_logit_change": 0.008645271840619582,
+        "max_verdict_logit_change": 1.5096431081889752,
+        "raw_original": 67,
+        "raw_reversal": 33,
+        "raw_target": 125,
+        "reproduced_clean_role": 44,
+        "retained_fitted_verdict": 70,
+        "retained_partner": 128,
+        "saturations": 0,
+        "semantic_reversal": 33,
+        "source_original": 42,
+        "source_other": 115
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 7,
+        "later_other": 75,
+        "max_partner_logit_change": 0.008645271840619582,
+        "max_verdict_logit_change": 1.5096431081889752,
+        "raw_original": 35,
+        "raw_reversal": 2,
+        "raw_target": 93,
+        "reproduced_clean_role": 12,
+        "retained_fitted_verdict": 38,
+        "retained_partner": 96,
+        "saturations": 0,
+        "semantic_reversal": 2,
+        "source_original": 10,
+        "source_other": 83
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.0056418153683258695,
+        "max_verdict_logit_change": 0.08699522451339814,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 3,
+        "later_other": 24,
+        "max_partner_logit_change": 0.00729939175621753,
+        "max_verdict_logit_change": 1.5096431081889752,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 6,
+        "retained_fitted_verdict": 4,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 5,
+        "source_other": 27
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 6,
+        "later_other": 48,
+        "max_partner_logit_change": 0.008645271840619582,
+        "max_verdict_logit_change": 1.5096431081889752,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 11,
+        "retained_fitted_verdict": 6,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 10,
+        "source_other": 54
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.0056418153683258695,
+        "max_verdict_logit_change": 0.08699522451339814,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    },
+    "verdict_unrelated": {
+      "all": {
+        "assigned": 128,
+        "later_original": 45,
+        "later_other": 102,
+        "max_partner_logit_change": 0.8780347012564249,
+        "max_verdict_logit_change": 0.35987821342608484,
+        "raw_original": 67,
+        "raw_reversal": 33,
+        "raw_target": 125,
+        "reproduced_clean_role": 57,
+        "retained_fitted_verdict": 128,
+        "retained_partner": 113,
+        "saturations": 0,
+        "semantic_reversal": 33,
+        "source_original": 55,
+        "source_other": 109
+      },
+      "changed": {
+        "assigned": 96,
+        "later_original": 13,
+        "later_other": 71,
+        "max_partner_logit_change": 0.8780347012564249,
+        "max_verdict_logit_change": 0.35987821342608484,
+        "raw_original": 35,
+        "raw_reversal": 2,
+        "raw_target": 93,
+        "reproduced_clean_role": 25,
+        "retained_fitted_verdict": 96,
+        "retained_partner": 81,
+        "saturations": 0,
+        "semantic_reversal": 2,
+        "source_original": 23,
+        "source_other": 77
+      },
+      "changed_no_to_no": {
+        "assigned": 32,
+        "later_original": 1,
+        "later_other": 27,
+        "max_partner_logit_change": 0.010302032017319874,
+        "max_verdict_logit_change": 0.005612385540256872,
+        "raw_original": 32,
+        "raw_reversal": 1,
+        "raw_target": 32,
+        "reproduced_clean_role": 1,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 32,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 0,
+        "source_other": 29
+      },
+      "donor_opposed_flips": {
+        "assigned": 32,
+        "later_original": 5,
+        "later_other": 24,
+        "max_partner_logit_change": 0.33142545228367776,
+        "max_verdict_logit_change": 0.35987821342608484,
+        "raw_original": 1,
+        "raw_reversal": 0,
+        "raw_target": 31,
+        "reproduced_clean_role": 7,
+        "retained_fitted_verdict": 32,
+        "retained_partner": 30,
+        "saturations": 0,
+        "semantic_reversal": 0,
+        "source_original": 6,
+        "source_other": 29
+      },
+      "flips": {
+        "assigned": 64,
+        "later_original": 12,
+        "later_other": 44,
+        "max_partner_logit_change": 0.8780347012564249,
+        "max_verdict_logit_change": 0.35987821342608484,
+        "raw_original": 3,
+        "raw_reversal": 1,
+        "raw_target": 61,
+        "reproduced_clean_role": 24,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 49,
+        "saturations": 0,
+        "semantic_reversal": 1,
+        "source_original": 23,
+        "source_other": 48
+      },
+      "invariants": {
+        "assigned": 64,
+        "later_original": 33,
+        "later_other": 58,
+        "max_partner_logit_change": 0.010302032017319874,
+        "max_verdict_logit_change": 0.005612385540256872,
+        "raw_original": 64,
+        "raw_reversal": 32,
+        "raw_target": 64,
+        "reproduced_clean_role": 33,
+        "retained_fitted_verdict": 64,
+        "retained_partner": 64,
+        "saturations": 0,
+        "semantic_reversal": 32,
+        "source_original": 32,
+        "source_other": 61
+      }
+    }
+  },
+  "certified_reversals": {
+    "donor_opposed": {
+      "also_absent_in_complement_and_verdict_write": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "assigned": 32,
+      "both_controls_valid": {
+        "count": 23,
+        "fraction": 0.71875,
+        "world_95": [
+          0.53125,
+          0.875
+        ]
+      },
+      "certified": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complete_reversal_after_source_restoration": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complete_with_both_controls_valid": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "source_restored_and_partner_preserved": {
+        "count": 23,
+        "fraction": 0.71875,
+        "world_95": [
+          0.5625,
+          0.875
+        ]
+      },
+      "upstream_and_displaced": {
+        "count": 27,
+        "fraction": 0.84375,
+        "world_95": [
+          0.71875,
+          0.9375
+        ]
+      }
+    },
+    "flips": {
+      "also_absent_in_complement_and_verdict_write": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "assigned": 64,
+      "both_controls_valid": {
+        "count": 50,
+        "fraction": 0.78125,
+        "world_95": [
+          0.671875,
+          0.890625
+        ]
+      },
+      "certified": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complete_reversal_after_source_restoration": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complete_with_both_controls_valid": {
+        "count": 0,
+        "fraction": 0.0,
+        "world_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "source_restored_and_partner_preserved": {
+        "count": 50,
+        "fraction": 0.78125,
+        "world_95": [
+          0.6875,
+          0.875
+        ]
+      },
+      "upstream_and_displaced": {
+        "count": 54,
+        "fraction": 0.84375,
+        "world_95": [
+          0.765625,
+          0.921875
+        ]
+      }
+    }
+  },
+  "matched": {
+    "role": {
+      "random": {
+        "gain": 0.015625,
+        "max_norm_error": 0.000813423187336384,
+        "min_cosine": 0.6145500540733337,
+        "missed_norms": 0,
+        "world_95": [
+          0.0,
+          0.046875
+        ],
+        "world_reuse": {
+          "common_world_weight_95_sensitivity": [
+            8.679131402197248e-05,
+            0.08933931145063975
+          ],
+          "leave_one_underlying_world_out_range": [
+            0.0,
+            0.018518518518518517
+          ],
+          "per_recipient_schedule_gain": {
+            "0": 0.0,
+            "1": 0.03125
+          },
+          "roles": {
+            "donor_world": {
+              "most_assignments": 6,
+              "unique": 29
+            },
+            "world_id": {
+              "most_assignments": 4,
+              "unique": 16
+            }
+          },
+          "unique_across_roles": 32
+        }
+      },
+      "unrelated": {
+        "gain": 0.0,
+        "max_norm_error": 0.0018846333000853135,
+        "min_cosine": 0.60164475440979,
+        "missed_norms": 0,
+        "world_95": [
+          0.0,
+          0.0
+        ],
+        "world_reuse": {
+          "common_world_weight_95_sensitivity": [
+            0.0,
+            0.0
+          ],
+          "leave_one_underlying_world_out_range": [
+            0.0,
+            0.0
+          ],
+          "per_recipient_schedule_gain": {
+            "0": 0.0,
+            "1": 0.0
+          },
+          "roles": {
+            "donor_world": {
+              "most_assignments": 6,
+              "unique": 29
+            },
+            "unrelated_world": {
+              "most_assignments": 5,
+              "unique": 29
+            },
+            "world_id": {
+              "most_assignments": 4,
+              "unique": 16
+            }
+          },
+          "unique_across_roles": 32
+        }
+      }
+    },
+    "verdict": {
+      "random": {
+        "gain": 0.0,
+        "max_norm_error": 0.0017854168830337802,
+        "min_cosine": 0.05158832669258118,
+        "missed_norms": 0,
+        "world_95": [
+          0.0,
+          0.0
+        ],
+        "world_reuse": {
+          "common_world_weight_95_sensitivity": [
+            0.0,
+            0.0
+          ],
+          "leave_one_underlying_world_out_range": [
+            0.0,
+            0.0
+          ],
+          "per_recipient_schedule_gain": {
+            "0": 0.0,
+            "1": 0.0
+          },
+          "roles": {
+            "donor_world": {
+              "most_assignments": 6,
+              "unique": 29
+            },
+            "world_id": {
+              "most_assignments": 4,
+              "unique": 16
+            }
+          },
+          "unique_across_roles": 32
+        }
+      },
+      "unrelated": {
+        "gain": 0.0,
+        "max_norm_error": 0.0019992514337503495,
+        "min_cosine": 0.06616753339767456,
+        "missed_norms": 0,
+        "world_95": [
+          0.0,
+          0.0
+        ],
+        "world_reuse": {
+          "common_world_weight_95_sensitivity": [
+            0.0,
+            0.0
+          ],
+          "leave_one_underlying_world_out_range": [
+            0.0,
+            0.0
+          ],
+          "per_recipient_schedule_gain": {
+            "0": 0.0,
+            "1": 0.0
+          },
+          "roles": {
+            "donor_world": {
+              "most_assignments": 6,
+              "unique": 29
+            },
+            "unrelated_world": {
+              "most_assignments": 5,
+              "unique": 29
+            },
+            "world_id": {
+              "most_assignments": 4,
+              "unique": 16
+            }
+          },
+          "unique_across_roles": 32
+        }
+      }
+    }
+  },
+  "reversal": false,
+  "run": "path_restoration_pilot_20261205",
+  "source_feasible": true,
+  "specific": false,
+  "specificity_contrasts": {
+    "role_complement": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ],
+      "world_reuse": {
+        "common_world_weight_95_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "leave_one_underlying_world_out_range": [
+          0.0,
+          0.0
+        ],
+        "per_recipient_schedule_gain": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "roles": {
+          "donor_world": {
+            "most_assignments": 6,
+            "unique": 29
+          },
+          "world_id": {
+            "most_assignments": 4,
+            "unique": 16
+          }
+        },
+        "unique_across_roles": 32
+      }
+    },
+    "verdict_restore": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ],
+      "world_reuse": {
+        "common_world_weight_95_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "leave_one_underlying_world_out_range": [
+          0.0,
+          0.0
+        ],
+        "per_recipient_schedule_gain": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "roles": {
+          "donor_world": {
+            "most_assignments": 6,
+            "unique": 29
+          },
+          "world_id": {
+            "most_assignments": 4,
+            "unique": 16
+          }
+        },
+        "unique_across_roles": 32
+      }
+    }
+  },
+  "upstream_efficacy": true
+}

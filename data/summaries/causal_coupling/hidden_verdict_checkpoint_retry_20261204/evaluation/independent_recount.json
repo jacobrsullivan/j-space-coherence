@@ -1,0 +1,31 @@
+{
+  "emitted_words_by_gold": {
+    "27b": {
+      "No": {
+        "No": 138,
+        "Unknown": 12
+      },
+      "Unknown": {
+        "No": 1,
+        "Unknown": 105
+      }
+    },
+    "9b": {
+      "No": {
+        "No": 27,
+        "Unknown": 123
+      },
+      "Unknown": {
+        "No": 7,
+        "Unknown": 81,
+        "Yes": 18
+      }
+    }
+  },
+  "out_of_domain": {
+    "27b": 0,
+    "9b": 0
+  },
+  "prompts": 256,
+  "verified_gate": false
+}

@@ -1,0 +1,447 @@
+{
+  "primary_contrasts": {
+    "jpp/centered": {
+      "gain": 0.42708333333333337,
+      "world_95": [
+        0.3229166666666667,
+        0.5327380952380952
+      ]
+    },
+    "jpp/other_factor": {
+      "gain": 0.5,
+      "world_95": [
+        0.3988095238095238,
+        0.6041666666666667
+      ]
+    },
+    "logit/factorial": {
+      "gain": 0.13988095238095236,
+      "world_95": [
+        0.05647321428571429,
+        0.23214285714285715
+      ]
+    }
+  },
+  "provenance": {
+    "dataset": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+    "inputs": {
+      "models.json": "9dcef247191a90020ee6c33ce2dd1aa4470e83cbab8e4a42c6c08a0f81412806",
+      "states.npy": "3d39f59a49f467d7ebcbf10d80e3d2145b5a57c9d8a8e7a5857ec004907bbd6c",
+      "weights.npz": "79230be857cad25e6a067abc29a617e883b15b66a7c97107f0040c58bdda2eb1"
+    },
+    "lens_files": {
+      "config.json": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+      "model-00008-of-00015.safetensors": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+      "model-00015-of-00015.safetensors": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9",
+      "model.safetensors.index.json": "a8ad2c26fb707ff8c245806315b03e3b4b74595528492423af5dae0ce39b4d9b",
+      "qwen3.6-27b/lens.pt": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed"
+    }
+  },
+  "qualified": false,
+  "readers": {
+    "full": {
+      "centered": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.23875868055555557,
+          0.411061507936508
+        ],
+        "correct_by_role": [
+          150,
+          308
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 2,
+          "second_only": 1
+        },
+        "joint": 64,
+        "joint_by_map": {
+          "0": 24,
+          "1": 17,
+          "2": 23
+        },
+        "n": 672
+      },
+      "factorial": {
+        "all_eight": 17,
+        "balanced_accuracy": [
+          0.6713541666666667,
+          0.7526289682539682
+        ],
+        "correct_by_role": [
+          384,
+          548
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 28,
+          "second_only": 42
+        },
+        "joint": 302,
+        "joint_by_map": {
+          "0": 100,
+          "1": 100,
+          "2": 102
+        },
+        "n": 672
+      },
+      "masked_difference": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.2739583333333333,
+          0.4760168650793651
+        ],
+        "correct_by_role": [
+          177,
+          369
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 3,
+          "second_only": 4
+        },
+        "joint": 89,
+        "joint_by_map": {
+          "0": 27,
+          "1": 25,
+          "2": 37
+        },
+        "n": 672
+      },
+      "other_factor": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.07925347222222222,
+          0.028124999999999997
+        ],
+        "correct_by_role": [
+          56,
+          26
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 6,
+        "joint_by_map": {
+          "0": 0,
+          "1": 2,
+          "2": 4
+        },
+        "n": 672
+      },
+      "raw": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.283203125,
+          0.4220610119047619
+        ],
+        "correct_by_role": [
+          167,
+          342
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 4,
+          "second_only": 2
+        },
+        "joint": 83,
+        "joint_by_map": {
+          "0": 23,
+          "1": 27,
+          "2": 33
+        },
+        "n": 672
+      },
+      "source_only": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.05746527777777778,
+          0.08325892857142858
+        ],
+        "correct_by_role": [
+          48,
+          50
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 4,
+        "joint_by_map": {
+          "0": 1,
+          "1": 1,
+          "2": 2
+        },
+        "n": 672
+      }
+    },
+    "jpp": {
+      "centered": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.1369357638888889,
+          0.6271577380952381
+        ],
+        "correct_by_role": [
+          88,
+          437
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 8
+        },
+        "joint": 53,
+        "joint_by_map": {
+          "0": 21,
+          "1": 14,
+          "2": 18
+        },
+        "n": 672
+      },
+      "factorial": {
+        "all_eight": 21,
+        "balanced_accuracy": [
+          0.6628472222222221,
+          0.7125992063492064
+        ],
+        "correct_by_role": [
+          456,
+          504
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 40,
+          "second_only": 56
+        },
+        "joint": 340,
+        "joint_by_map": {
+          "0": 124,
+          "1": 102,
+          "2": 114
+        },
+        "n": 672
+      },
+      "masked_difference": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.0703125,
+          0.5135168650793651
+        ],
+        "correct_by_role": [
+          44,
+          378
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 27,
+        "joint_by_map": {
+          "0": 6,
+          "1": 8,
+          "2": 13
+        },
+        "n": 672
+      },
+      "other_factor": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.056857638888888895,
+          0.0919642857142857
+        ],
+        "correct_by_role": [
+          34,
+          70
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 4,
+        "joint_by_map": {
+          "0": 0,
+          "1": 0,
+          "2": 4
+        },
+        "n": 672
+      },
+      "raw": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.10026041666666666,
+          0.26031746031746034
+        ],
+        "correct_by_role": [
+          52,
+          191
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 3
+        },
+        "joint": 18,
+        "joint_by_map": {
+          "0": 7,
+          "1": 6,
+          "2": 5
+        },
+        "n": 672
+      },
+      "source_only": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.06076388888888889,
+          0.08194444444444446
+        ],
+        "correct_by_role": [
+          52,
+          64
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 6,
+        "joint_by_map": {
+          "0": 2,
+          "1": 2,
+          "2": 2
+        },
+        "n": 672
+      }
+    },
+    "logit": {
+      "centered": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.07677951388888889,
+          0.642720734126984
+        ],
+        "correct_by_role": [
+          58,
+          448
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 1,
+          "second_only": 5
+        },
+        "joint": 36,
+        "joint_by_map": {
+          "0": 15,
+          "1": 11,
+          "2": 10
+        },
+        "n": 672
+      },
+      "factorial": {
+        "all_eight": 12,
+        "balanced_accuracy": [
+          0.4961805555555555,
+          0.7620535714285714
+        ],
+        "correct_by_role": [
+          308,
+          528
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 22,
+          "second_only": 38
+        },
+        "joint": 246,
+        "joint_by_map": {
+          "0": 88,
+          "1": 68,
+          "2": 90
+        },
+        "n": 672
+      },
+      "masked_difference": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.057291666666666664,
+          0.507874503968254
+        ],
+        "correct_by_role": [
+          42,
+          382
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 1
+        },
+        "joint": 20,
+        "joint_by_map": {
+          "0": 6,
+          "1": 7,
+          "2": 7
+        },
+        "n": 672
+      },
+      "other_factor": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.07022569444444443,
+          0.0830357142857143
+        ],
+        "correct_by_role": [
+          42,
+          50
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 4,
+        "joint_by_map": {
+          "0": 4,
+          "1": 0,
+          "2": 0
+        },
+        "n": 672
+      },
+      "raw": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.0703125,
+          0.43056795634920636
+        ],
+        "correct_by_role": [
+          66,
+          320
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 1
+        },
+        "joint": 24,
+        "joint_by_map": {
+          "0": 6,
+          "1": 9,
+          "2": 9
+        },
+        "n": 672
+      },
+      "source_only": {
+        "all_eight": 0,
+        "balanced_accuracy": [
+          0.053125,
+          0.07760416666666667
+        ],
+        "correct_by_role": [
+          48,
+          60
+        ],
+        "fixed_answer_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 3,
+        "joint_by_map": {
+          "0": 1,
+          "1": 1,
+          "2": 1
+        },
+        "n": 672
+      }
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "by_position": {
+    "jpp_AB_1_hidden": {
+      "assigned": 512,
+      "correct": 218
+    },
+    "jpp_AB_1_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "jpp_AB_2_hidden": {
+      "assigned": 512,
+      "correct": 222
+    },
+    "jpp_AB_2_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "jpp_BA_1_hidden": {
+      "assigned": 512,
+      "correct": 218
+    },
+    "jpp_BA_1_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "jpp_BA_2_hidden": {
+      "assigned": 512,
+      "correct": 213
+    },
+    "jpp_BA_2_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_AB_1_hidden": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_AB_1_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_AB_2_hidden": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_AB_2_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_BA_1_hidden": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_BA_1_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_BA_2_hidden": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "logit_BA_2_intact": {
+      "assigned": 512,
+      "correct": 0
+    },
+    "native_AB_1_hidden": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_AB_1_intact": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_AB_2_hidden": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_AB_2_intact": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_BA_1_hidden": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_BA_1_intact": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_BA_2_hidden": {
+      "assigned": 512,
+      "correct": 512
+    },
+    "native_BA_2_intact": {
+      "assigned": 512,
+      "correct": 512
+    }
+  },
+  "error_forecast": {
+    "jpp": {
+      "mean_world_gain": -0.3868053371462245,
+      "pairs": 744,
+      "qualified": false,
+      "world_95": [
+        -0.4404503300227409,
+        -0.3202729319117192
+      ],
+      "worlds": 25
+    },
+    "logit": {
+      "mean_world_gain": -0.3868053371462245,
+      "pairs": 744,
+      "qualified": false,
+      "world_95": [
+        -0.4404503300227409,
+        -0.3202729319117192
+      ],
+      "worlds": 25
+    },
+    "native": {
+      "mean_world_gain": -0.3868053371462245,
+      "pairs": 744,
+      "qualified": false,
+      "world_95": [
+        -0.4404503300227409,
+        -0.3202729319117192
+      ],
+      "worlds": 25
+    }
+  },
+  "natural_cross_counts": {
+    "hidden_No": {
+      "both": 576,
+      "both_roles_correct_verdict_wrong": 26,
+      "external_correct": 0,
+      "natural_correct": 550,
+      "roles_wrong_verdict_correct": 0,
+      "rows": 576
+    },
+    "hidden_Unknown": {
+      "both": 448,
+      "both_roles_correct_verdict_wrong": 26,
+      "external_correct": 448,
+      "natural_correct": 422,
+      "roles_wrong_verdict_correct": 0,
+      "rows": 448
+    },
+    "intact_No": {
+      "both": 640,
+      "both_roles_correct_verdict_wrong": 0,
+      "external_correct": 640,
+      "natural_correct": 640,
+      "roles_wrong_verdict_correct": 0,
+      "rows": 640
+    },
+    "intact_Yes": {
+      "both": 384,
+      "both_roles_correct_verdict_wrong": 0,
+      "external_correct": 384,
+      "natural_correct": 384,
+      "roles_wrong_verdict_correct": 0,
+      "rows": 384
+    }
+  },
+  "paired_behavior": {
+    "hidden_No": {
+      "gains": 48,
+      "losses": 12,
+      "rows": 576,
+      "world_95": [
+        0.029947916666666668,
+        0.12434895833333333
+      ]
+    },
+    "hidden_Unknown": {
+      "gains": 4,
+      "losses": 22,
+      "rows": 448,
+      "world_95": [
+        -0.060289713541666665,
+        -0.011067708333333332
+      ]
+    },
+    "intact_No": {
+      "gains": 0,
+      "losses": 0,
+      "rows": 640,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "intact_Yes": {
+      "gains": 0,
+      "losses": 0,
+      "rows": 384,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "word_only_ceiling": {
+    "assigned_to_aliased_pairs": 1024,
+    "distinct_pairs": 16,
+    "hidden_prompts": 1024,
+    "in_sample_best_possible_correct": 660,
+    "pairs_with_both_verdicts": 16
+  }
+}

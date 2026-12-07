@@ -1,0 +1,147 @@
+{
+  "dataset": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+  "final56": {
+    "abs_axis_cosine": {
+      "max": 0.5322257855185664,
+      "median": 0.09116838900444793
+    },
+    "both_maps": 154,
+    "candidate": true,
+    "edits": {
+      "1": {
+        "contrasts": {
+          "other_axis": {
+            "gain": 0.7901785714285714,
+            "world_95": [
+              0.7053571428571429,
+              0.8683035714285714
+            ]
+          },
+          "random": {
+            "gain": 0.7879464285714286,
+            "world_95": [
+              0.703125,
+              0.8660714285714286
+            ]
+          }
+        },
+        "controlled": 353,
+        "counts": {
+          "other_axis": 0,
+          "primary": 354,
+          "random": 1
+        },
+        "max_relative_dose_error": 0.0022474250524667783,
+        "min_direction_cosine": 0.9997491800609803,
+        "primary_median_norm": 19.287087900427103
+      },
+      "2": {
+        "contrasts": {
+          "other_axis": {
+            "gain": 0.8191964285714286,
+            "world_95": [
+              0.7522321428571429,
+              0.8816964285714286
+            ]
+          },
+          "random": {
+            "gain": 0.8125,
+            "world_95": [
+              0.7455357142857143,
+              0.875
+            ]
+          }
+        },
+        "controlled": 364,
+        "counts": {
+          "other_axis": 0,
+          "primary": 367,
+          "random": 3
+        },
+        "max_relative_dose_error": 0.0032330761154422127,
+        "min_direction_cosine": 0.9998381294300376,
+        "primary_median_norm": 25.881885128331724
+      }
+    },
+    "full_cubes": 25,
+    "n": 448,
+    "natural": {
+      "direct": 358,
+      "isotropic": 114,
+      "natural": 369,
+      "other_world": 115
+    }
+  },
+  "source48": {
+    "abs_axis_cosine": {
+      "max": 0.35254480243566744,
+      "median": 0.10498840687227598
+    },
+    "both_maps": 107,
+    "candidate": false,
+    "edits": {
+      "1": {
+        "contrasts": {
+          "other_axis": {
+            "gain": 0.4375,
+            "world_95": [
+              0.3325892857142857,
+              0.5424107142857143
+            ]
+          },
+          "random": {
+            "gain": 0.4375,
+            "world_95": [
+              0.3325892857142857,
+              0.5424107142857143
+            ]
+          }
+        },
+        "controlled": 196,
+        "counts": {
+          "other_axis": 0,
+          "primary": 196,
+          "random": 0
+        },
+        "max_relative_dose_error": 0.040145206959076196,
+        "min_direction_cosine": 0.991159591206701,
+        "primary_median_norm": 4.14456714953446
+      },
+      "2": {
+        "contrasts": {
+          "other_axis": {
+            "gain": 0.25,
+            "world_95": [
+              0.14732142857142858,
+              0.36607142857142855
+            ]
+          },
+          "random": {
+            "gain": 0.24776785714285715,
+            "world_95": [
+              0.14732142857142858,
+              0.36160714285714285
+            ]
+          }
+        },
+        "controlled": 111,
+        "counts": {
+          "other_axis": 0,
+          "primary": 112,
+          "random": 1
+        },
+        "max_relative_dose_error": 0.30031402719308886,
+        "min_direction_cosine": 0.8595672331483735,
+        "primary_median_norm": 1.0669397172087565
+      }
+    },
+    "full_cubes": 3,
+    "n": 448,
+    "natural": {
+      "direct": 224,
+      "isotropic": 108,
+      "natural": 230,
+      "other_world": 109
+    }
+  }
+}

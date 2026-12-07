@@ -1,0 +1,54 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "answers.parquet": {
+      "sha256": "65e159c6810270518f1fa33a3a41840dc1a154b2cc818586af33de28dc94c6f9",
+      "size_bytes": 243259
+    },
+    "assignments.json": {
+      "sha256": "a62fc81bd13a04100db19fc3b062accb13ee1bebdea52187a1c903c630394cbb",
+      "size_bytes": 2471901
+    },
+    "attention_columns.npy": {
+      "sha256": "8bb9880f7e5a796876246202f633ba45ca48cdedbbc68b454a64def74b21b14a",
+      "size_bytes": 74317952
+    },
+    "capture.json": {
+      "sha256": "adb72399557d58632d8d496d9b95aea6977e24e5f6ef098e0cd07b24a24f52ad",
+      "size_bytes": 1322
+    },
+    "sha256sums.txt": {
+      "sha256": "aac82f92f484939a89dd86083e9447a15b3c9f201a9c422c67a9ce3f3422d309",
+      "size_bytes": 527
+    },
+    "states.npy": {
+      "sha256": "3d39f59a49f467d7ebcbf10d80e3d2145b5a57c9d8a8e7a5857ec004907bbd6c",
+      "size_bytes": 82575488
+    }
+  },
+  "completed_at_utc": "2026-12-06T01:32:18.300852+00:00",
+  "dataset_id": "s1_independent_bridges_v1",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 81152
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_repo": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_revision_sha": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_sha256": "none_attention_and_residual_capture_for_offline_lens",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "s1_independent_bridges_pilot_20261205",
+  "started_at_utc": "2026-12-06T01:08:06.383826+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

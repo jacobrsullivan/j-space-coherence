@@ -1,0 +1,36 @@
+{
+  "agreement": {
+    "agree": 132,
+    "available": 192,
+    "both_correct": 69,
+    "n": 192
+  },
+  "classes": {
+    "compound/No": {
+      "correct": 77,
+      "n": 96
+    },
+    "compound/Unknown": {
+      "correct": 0,
+      "n": 64
+    },
+    "compound/Yes": {
+      "correct": 9,
+      "n": 32
+    },
+    "singleton/No": {
+      "correct": 156,
+      "n": 176
+    },
+    "singleton/Yes": {
+      "correct": 12,
+      "n": 80
+    }
+  },
+  "complete_worlds": 0,
+  "independent_lp_count": 192,
+  "manifest": "2cf012e495aba7646b076d4c23e522672632f04f729b1ceadf71119c7c87e25b",
+  "maximum_additive_distance_discrepancy": 1.3877787807814457e-16,
+  "native_gate": false,
+  "prompts": 448
+}

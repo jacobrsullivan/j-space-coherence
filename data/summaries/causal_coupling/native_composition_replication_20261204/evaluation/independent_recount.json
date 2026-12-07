@@ -1,0 +1,8 @@
+{
+  "maximum_relative_norm_difference": 0.00018204129013419654,
+  "natural_answers": 768,
+  "patched_answers": 2304,
+  "per_site_random_norm_checks": 2304,
+  "verified_gate": true,
+  "worlds": 32
+}

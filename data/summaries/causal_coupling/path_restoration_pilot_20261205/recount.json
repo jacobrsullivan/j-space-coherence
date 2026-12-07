@@ -1,0 +1,6 @@
+{
+  "arms": 14,
+  "assigned": 128,
+  "byte_identical_cpu_replays": true,
+  "independently_counted_raw_reversals": true
+}

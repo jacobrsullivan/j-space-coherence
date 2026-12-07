@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{lmr}
+\DeclareFontFamily{T1}{lmr}{}
+\DeclareFontShape{T1}{lmr}{m}{n}{<->ec-lmr10}{}
+\DeclareFontShape{T1}{lmr}{bx}{n}{<->ec-lmbx10}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<->ec-lmri10}{}
+\usepackage{booktabs,amsmath,graphicx,geometry}
+\geometry{margin=0.92in}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2.5em}
+
+\title{Input-Site Causal Recombination, Distributed Cross-Attention Bypass, and Probe Confounds in Multi-Hop Language Model Reasoning}
+\author{Jacob Sullivan \\ {\small Independent Researcher} \\ {\small \texttt{jacobrsullivan@gmail.com}}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a frozen language model solves a multi-hop relational query silently, where are intermediate bindings represented, how do downstream answer positions access them, and when can linear readouts or compatibility bounds diagnose reasoning errors? Following our initial qualification boundary showing zero final-position Jacobian-lens (\texttt{J++}) interchange hits across 95 silent chain and route pairs in Qwen3.6-27B \cite{sullivan2026e0}, we report 49 preregistered causal, readout, linear-programming (LP), and scaling studies across Qwen3.6-27B and Qwen3.5-9B. First, at upstream prompt spans, editing layer-24 source and mapping tokens recombines six downstream route answers in 32/32 worlds across pilot and independent replication ($p = 2.33 \times 10^{-10}$ vs.\ 0/32 random), and printed middle-table swaps steer three-hop chains in 12/16 pilot and 14/16 repeat queries; projecting out the literal \texttt{J++} token subspace preserves 32/32 two-route worlds (480/480 prompt checks) and 11/16 and 13/16 chain queries (including 6/8 and 7/8 donor-opposed targets), whereas \texttt{J++} alone transfers 0/32 and 0/16. Second, downstream answer generation bypasses localized late-layer bottlenecks via distributed cross-attention: resetting the entire layer-40 verdict-colon vector removes only 1.16 of a $+13.50$ log-odds upstream flip ($+12.33$ surviving, 91.4\% retained), swapping perfectly decoded layer-56 empty route slots (160/160 native readout) flips 0/97 and 0/92 verdicts, exchanging block-47 head-23 row addresses shifts attention on 127/128 chains while flipping 0/128 answers, and whole-state layer-56 chain swaps copy donor answers rather than querying recipient maps (115/128 vs.\ 0/128). Third, linear probes exhibit sharp positional-vs.-named binding limits (457/640 vs.\ 12/640) and induce 118/256 fake HiGHS LP conflicts via distractor leakage, while silent compound-deck verdicts violate bijective probability-law coherence on 58/64 withheld decks (0/64 mixed \texttt{Unknown} accuracy; zero oracle word-bias offsets reconcile even 1/8 worlds). Fourth, single-repeat error ranking ($182/192$, $\mathrm{AUC} = 0.8353$) collapses to chance ($94/192$, $\mathrm{AUC} = 0.4878$) under balanced destination multiplicity and flipping layer-48 error scores repairs 0/96 answers, whereas cross-prompt injective constraints lift error AUROC from 0.8662 to 0.9485 (and 0.8819 to 0.9355 prospectively on 480 fresh truth-blind prompts, matched by discrete MAP at 0.9365) within a $+1.72$-point 1-in-4 verifier quota ceiling. Fifth, zero-intermediate direct querying matches optimal overt lookup ordering on both 27B (64/64) and 9B (63/64) at 25\% lower call cost, while truncated \texttt{<think>} traces require editing all repeated destination mentions ($26/26$ vs.\ $1/26$ selected-only, removing 6/12 positive LP violation bounds).
+\end{abstract}
+
+\section{Introduction and experimental architecture}
+Mechanistic accounts of multi-hop reasoning often posit localized intermediate state variables at late token positions that both linear workspace lenses \cite{workspace,jpp} and activation-patching interventions \cite{meng2022,causal} can read and steer. In our companion qualification study (\texttt{E0}) \cite{sullivan2026e0}, Qwen3.6-27B achieved high answer-only competence on multi-hop chains (\texttt{S1}: 0.9911) and entity-pair agreement (\texttt{S3}: 0.9643), yet seven-layer final-position \texttt{J++} swaps produced 0/95 target hits, whereas an exploratory early cue-plus-final edit reached 15/39 route destinations without resolving site specificity or mediation.
+
+Here we resolve the mechanistic and methodological questions left open by \texttt{E0} through 49 preregistered assays with frozen decision gates, norm-matched random and unrelated-donor controls, sham-identity verification, and 10,000-draw world-level bootstrap intervals. All synthetic worlds are drawn strictly from the 200-world development splits (\texttt{dev\_fit} and \texttt{dev\_eval}) or independent seed-disjoint development panels, keeping reserved confirmatory splits sealed. Five findings organize the paper:
+\begin{enumerate}
+\item \textbf{Upstream causal recombination outside literal \texttt{J++} (\S\ref{sec:recomb}):} Layer-24 input-span edits recombine sources and lookup tables across six endpoints (32/32 pilot and 32/32 replication), single-token pre-question branch nouns (61/64 and 60/64), and printed \texttt{S1} middle-table cells (12/16 and 14/16), residing in the orthogonal complement $I - P_{\mathrm{J++}}$ (32/32 on \texttt{S2}; 11/16 and 13/16 on \texttt{S1}) while literal \texttt{J++} transfers 0/32 and 0/16.
+\item \textbf{Distributed cross-attention bypass and donor-copying separation (\S\ref{sec:bypass}):} Early causal edits survive complete layer-40 verdict-colon resets (91.4\% log-odds retained); localized late swaps fail across \texttt{S2} slots (0/97, 0/92), \texttt{S3} receiver maps (0/32), \texttt{S1} residual axes (1/128), and single-head \texttt{L47H23} row addresses (0/128); whole-state \texttt{S1} swaps copy donor answers (115/128 vs.\ 0/128 recipient-map lookup); and position-controlled future maps confirm behavioral bridge tracking (54/64 active, 32/32 inactive) where single-site readers fail qualification (24/64, 15/32).
+\item \textbf{Positional binding, fake LP conflicts, and silent probability-law violations (\S\ref{sec:binding}):} Linear probes bind endpoints by screen order rather than role names (457/640 vs.\ 12/640) and manufacture 118/256 fake LP conflicts from visible distractors, while silent \texttt{S2} compound-card verdicts violate bijective probability-law coherence on 58/64 withheld decks (0/64 mixed \texttt{Unknown}; 0/8 worlds fixable by oracle word-bias offsets).
+\item \textbf{Nuisance-confounded single-pass monitors vs.\ multi-source injective transfer (\S\ref{sec:error}):} Balancing destination frequencies reduces hidden-route residual error ranking from $\mathrm{AUC}=0.8353$ to $0.4878$ and subtracting layer-48 error scores repairs 0/96 errors; conversely, six-source injective constraints raise error AUROC from $0.8662 \to 0.9485$ on archive and $0.8819 \to 0.9355$ prospectively on 480 truth-blind prompts (discrete MAP $0.9365$), bounded by a $+1.72$-point 1-in-4 verifier quota ceiling.
+\item \textbf{Overt lookup interference, \texttt{<think>} LP closure, and 9B/27B scaling (\S\ref{sec:scaling}):} Direct silent querying matches \texttt{Active-Last} on 27B (64/64) and 9B (63/64) at 25\% fewer calls, set formatting rescues table-induced hidden-verdict failures (+0.9533), 27B outperforms 9B by 74.0 points on hidden \texttt{No} verdicts (138/150 vs.\ 27/150), and editing all repeated \texttt{<think>} mentions eliminates the 6/12 positive LP violation bounds induced by single-span edits (26/26 vs.\ 1/26).
+\end{enumerate}
+
+\section{Input-site causal recombination outside literal J++}\label{sec:recomb}
+On balanced crossed-route panels in Qwen3.6-27B, interchanging layer-24 representations on active source spans or table-row spans steered route destinations in 32/32 worlds in both pilot and replication ($p = 2.328 \times 10^{-10}$ vs.\ 0/32 random; Table~\ref{tab:t1}). Simultaneously editing donor source and donor table spans at layer 24 recombined both factors to hit the novel six-question answer profile in 32/32 pilot and 32/32 replication worlds. Projecting each layer-24 token edit onto the rank-15 literal \texttt{J++} subspace $P_{\mathrm{J++}}$ transferred 0/32 worlds, whereas its orthogonal complement $I - P_{\mathrm{J++}}$ preserved 32/32 worlds (480/480 prompt checks). Single-token layer-24 pre-question branch nouns similarly steered 61/64 pilot ($0.9531$ $[0.9062, 1.0000]$) and 60/64 repeat cases ($0.9375$ $[0.8750, 0.9844]$). Crucially, the exact same dissociation replicated on three-hop \texttt{S1} chains at printed middle-table cells (\texttt{s1\_fixed\_\allowbreak middle\_\allowbreak components}): full donor swaps hit 12/16 pilot and 14/16 repeat active targets, rank-40 \texttt{J++} projections hit 0/16 and 0/16, and the orthogonal complement $I - P_{\mathrm{J++}}$ hit 11/16 and 13/16 (including 6/8 and 7/8 targets opposing the donor's own final answer).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Upstream causal recombination and \texttt{J++} vs.\ orthogonal-complement decomposition (\texttt{t1\_input\_recombination.csv}).}\label{tab:t1}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrrll@{}}
+\toprule
+Study & Site \& Condition & Elig. & Target hits & Control & Effect / 95\% CI or $p$ \\
+\midrule
+\texttt{crossed\_route\_native} & L24 source \& table ($\times 2$ runs) & 32 & 32/32, 32/32 & 0/32, 0/32 & $1.0000$ ($p=2.33\mathrm{e}{-10}$) \\
+\texttt{native\_composition} & L24 composed 6-answer ($\times 2$ runs) & 32 & 32/32, 32/32 & 0/32, 0/32 & $1.0000$ ($p=2.33\mathrm{e}{-10}$) \\
+\texttt{native\_token\_subspace} & L24 \texttt{S2} $P_{\mathrm{J++}}$ vs.\ $I - P_{\mathrm{J++}}$ & 32 & \texttt{J++} 0/32; comp.\ 32/32 & Rand.\ 0/32 & $1.0000$ (480/480 checks) \\
+\texttt{s1\_middle\_comp\_pilot} & \texttt{S1} cell rank-40 \texttt{J++} vs.\ $I - P_{\mathrm{J++}}$ & 16 & Full 12; \texttt{J++} 0; comp.\ 11 & Rand.\ 0/16 & Opposed 6/8 $[0.00, 0.19]$ \\
+\texttt{s1\_middle\_comp\_repeat} & \texttt{S1} cell rank-40 \texttt{J++} vs.\ $I - P_{\mathrm{J++}}$ & 16 & Full 14; \texttt{J++} 0; comp.\ 13 & Rand.\ 0/16 & Opposed 7/8 $[0.00, 0.19]$ \\
+\texttt{direct\_branch\_pilot} & L24 pre-question word & 64 & 61/64 & 0/64 & $0.9531$ $[0.9062, 1.0000]$ \\
+\texttt{direct\_branch\_repeat} & L24 pre-question word (rep) & 64 & 60/64 & 0/64 & $0.9375$ $[0.8750, 0.9844]$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Distributed cross-attention bypass and silent mediation boundaries}\label{sec:bypass}
+In \texttt{path\_\allowbreak restoration\_\allowbreak pilot}, pairing an upstream layer-24 flip ($+13.50$ mean verdict log-odds shift) with a full clean-state reset at the layer-40 verdict colon left $+12.33$ log-odds ($[11.7499, 12.8516]$, 91.4\%) intact via direct cross-attention from later layers to earlier prompt tokens (role subspace alone: $0.0078$; Table~\ref{tab:t2}). In \texttt{route\_\allowbreak slots}, empty scaffold slots enabled 160/160 native divergent readout ($\times 2$ runs vs.\ 0/160 \texttt{J++}/logit), yet swapping those layer-56 slot vectors in \texttt{route\_\allowbreak slots\_\allowbreak interchange} flipped 0/97 pilot and 0/92 repeat verdicts (vs.\ 119/128 and 120/128 from upstream input edits). Similarly, layer-48 cross-map swaps hit 0/32 routes, layers 40--52 \texttt{S3} receiver swaps hit 0/32 opposed triples, and in 3-hop \texttt{S1}, layer-55 residual axis swaps hit 1/128 changed-map targets while block-47 head-23 row-address swaps (\texttt{s1\_\allowbreak two\_\allowbreak row\_\allowbreak address\_\allowbreak exchange}) shifted target-row attention on 127/128 trials yet flipped 0/128 answers. When whole-state layer-56 swaps were tested on crossed donors (\texttt{s1\_\allowbreak opposed\_\allowbreak state\_\allowbreak donors}), 115/128 receivers copied both donor answers while 0/128 followed recipient-map lookups ($-0.8984$ $[-0.9609, -0.8203]$). Finally, permuting bridge keys while holding printed destination columns fixed (\texttt{s1\_\allowbreak position\_\allowbreak controlled\_\allowbreak natural}) confirmed that model behavior tracks semantic bridges (54/64 active, 32/32 inactive) even while four-commitment terminal attention readouts fail qualification (24/64 and 15/32).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Downstream mediation boundaries, single-head bypass, and crossed-donor separation (\texttt{t2\_bypass\_and\_mediation.csv}).}\label{tab:t2}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lllll@{}}
+\toprule
+Study & Assay & Readout / Anchor & Downstream result & Statistic / 95\% CI \\
+\midrule
+\texttt{path\_restoration} & L24 flip + L40 reset & $+13.50$ early & $+12.33$ surviving & $0.9138$ $[11.75, 12.85]$ \\
+\texttt{route\_slots} ($\times 2$) & Empty-slot readout & Native 160/160 ($\times 2$) & \texttt{J++}/logit 0/160 & $1.0000$ (exact $\times 2$) \\
+\texttt{route\_slots\_inter.} ($\times 2$) & L56 slot $\to$ verdict & Input 119 \& 120/128 & Late slot 0/97 \& 0/92 & $0.0000$ $[0.00, 0.00]$ \\
+\texttt{cross\_map\_boundary} & L48 cross-map swap & Anchor 32/32 & Cross-map 0/32 & $0.0000$ (0/32 routes) \\
+\texttt{s3\_receiver\_map} & L40--52 \texttt{S3} swap & Anchor 30/32 & Clean/role 0/32 & $0.0000$ (0/32 triples) \\
+\texttt{s1\_indep.\_bridges} & 3-hop attn.\ readout & Attn.\ 542/672 & \texttt{J++} 57/672 & $0.8065$ (cov.\ $0.8259$) \\
+\texttt{s1\_factorial\_axes} & L55 residual axis & Invar.\ 52/64 & Changed-map 1/128 & $0.0156$ $[0.00, 0.05]$ \\
+\texttt{s1\_opposed\_donors} & L56 crossed donors & Donor copy 115/128 & Recip.\ map 0/128 & $-0.8984$ $[-0.96, -0.82]$ \\
+\texttt{s1\_two\_row\_address} & L47H23 row-addr.\ swap & Attn.\ shift 127/128 & Answer flips 0/128 & $0.0000$ (0/64 pairs) \\
+\texttt{s1\_pos\_controlled} & Fixed-row 2-map test & Behav.\ 54/64, 32/32 & Reader 24/64, 15/32 & $0.8438$ vs.\ $0.3750$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Linear binding limits, fake LP conflicts, and silent law violations}\label{sec:binding}
+Linear probes can exploit positional or distractor correlates rather than role bindings \cite{belinkov2022}. Under swapped role headings (\texttt{explicit\_\allowbreak role\_\allowbreak headings}), behavioral accuracy was 100\%, yet named-role final-colon probes decoded only 12/640 divergent pairs (0/640 \texttt{J++}), whereas screen-order ridge probes (\texttt{two\_\allowbreak site\_\allowbreak archive}) decoded 457/640 with 0/512 hidden false commitments (vs.\ 154/640 at the layer-32 separator; Table~\ref{tab:t3}). Feeding probe marginals into exact HiGHS LPs under visible unqueried distractors (\texttt{matched\_\allowbreak masks}) produced 118/256 displayed and 226/256 permuted forced-majority conflicts on 100\%-accurate forwards (vs.\ 1/256 hidden), whereas clean matched-answer residual probes separated bijective from collision bridges in 425/576 point and 523/576 LP pairs ($0.9080$ $[0.8767, 0.9375]$ vs.\ 87/576 \texttt{J++} slot). Crucially, on compound hidden-card decks (\texttt{s2\_\allowbreak hidden\_\allowbreak card\_\allowbreak verdicts}), Qwen3.6-27B itself violated cross-prompt probability-law coherence: it scored 0/64 on logically mixed \texttt{Unknown} decks, and exact bijective-law LPs (\texttt{s2\_\allowbreak two\_\allowbreak deck\_\allowbreak certificate}) proved its two compound responses mathematically forced \texttt{Unknown} on 58/64 withheld independent decks (6 infeasible) where it emitted \texttt{No} on 64/64 (median TV $0.5556$; zero oracle word-bias offsets reconcile even 1/8 worlds).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Positional linear binding, distractor LP confounds, and silent probability-law violations (\texttt{t3\_binding\_and\_lp\_confounds.csv}).}\label{tab:t3}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrlll@{}}
+\toprule
+Study & Regime & Units & Primary outcome & Comparator & Metric / Notes \\
+\midrule
+\texttt{explicit\_headings} & Named final-colon & 640 & 12/640 & \texttt{J++} 0/640 & $0.0187$ (100\% behav.) \\
+\texttt{two\_site\_archive} & Positional final ridge & 640 & 457/640 & Separator 9/640 & $0.7141$ (0/512 false) \\
+\texttt{route\_boundary} & L32 separator probe & 640 & 154/640 & Shuffled 0/640 & $+0.2406$ $[0.19, 0.29]$ \\
+\texttt{matched\_masks} & Visible-distractor LP & 256 & 118/256 conflicts & Hidden 1/256 & $\bar{r}_{\min} = 0.4653$ \\
+\texttt{post\_map\_bridge} & Same-answer readout & 576 & Residual 425/576 & \texttt{J++} slot 49/576 & $0.7378$ (0/576 \texttt{J++}) \\
+\texttt{post\_map\_coupling} & Exact LP separation & 576 & Residual 523/576 & \texttt{J++} slot 87/576 & $0.9080$ $[0.88, 0.94]$ \\
+\texttt{s2\_hidden\_cards} & Compound card verdicts & 64 & Mixed \texttt{Unknown} 0/64 & \texttt{No} 77/96; 0/8 worlds & 0/8 oracle-bias feasible \\
+\texttt{s2\_two\_deck\_cert.} & 2-deck bijective LP & 64 & Forced \texttt{Unknown} 58/64 & Emitted \texttt{No} 64/64 & Med.\ TV $0.5556$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Nuisance-confounded error probes, multi-source transfer, and quota ceilings}\label{sec:error}
+On single-repeat hidden-route tables, a layer-48 residual ranker scored 182/192 pairs ($\mathrm{AUC} = 0.8353$) and transferred across four templates (85/93 to 94/96), but collapsed to chance (94/192, $\mathrm{AUC} = 0.4878$, $[-0.1510, 0.0208]$ vs.\ shuffled) once destination multiplicity was balanced 2--2--2 (\texttt{balanced\_\allowbreak collision\_\allowbreak transfer}; Table~\ref{tab:t4}). Within emitted \texttt{No} tokens (\texttt{within\_\allowbreak verdict\_\allowbreak error\_\allowbreak transfer}), output logit entropy ($\mathrm{AUC} = 0.8701$) beat the layer-48 probe ($0.5403$), and subtracting the layer-48 error direction flipped 464/464 probe scores below zero while repairing 0/96 answers (\texttt{hidden\_\allowbreak error\_\allowbreak score\_\allowbreak repair}). Across multiple queried sources per world, however, enforcing injective distinct-destination constraints (\texttt{s2\_\allowbreak injective\_\allowbreak error\_\allowbreak forecast}) lifted error AUROC from $0.8662 \to 0.9485$ ($+0.0823$ $[0.0510, 0.1140]$) on the 640-prompt archive and generalized prospectively to 480 truth-blind prompts across 40 fresh worlds ($\mathrm{AUC}$ $0.8819 \to 0.9355$ in \texttt{s2\_\allowbreak source\_\allowbreak assignment\_\allowbreak transfer}), where discrete maximum-weight assignment scored $0.9365$. Nonetheless, \texttt{s2\_\allowbreak verification\_\allowbreak ceiling} proved that under a 1-in-4 verifier quota, even an omniscient oracle ranker can gain at most $+0.0172$ ($+1.72$ points) over discrete MAP ($< +0.05$ gate), while zero-call public symbolic parsers achieve 100\% (192/192 and 896/896).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Single-pass error confounds, multi-source injective transfer, and verifier ceilings (\texttt{t4\_error\_forecasts\_and\_repair.csv}).}\label{tab:t4}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrlll@{}}
+\toprule
+Study & Condition / Policy & Units & Primary outcome & Baseline / Control & Metric / 95\% CI or $p$ \\
+\midrule
+\texttt{balanced\_collision} & 1-repeat $\to$ 2--2--2 bal. & 192 & 182/192 $\to$ 94/192 & Shuf.\ 107; solver 192 & $\mathrm{AUC}$ $.8353 \to .4878$ \\
+\texttt{hidden\_dest.\_elic.} & 4-template transfer & 96 & 94/96 (both: 85/93) & Shuffled 46/96 & $\mathrm{AUC}=0.8026$ $[0.25, 0.46]$ \\
+\texttt{hidden\_error\_repair} & L48 score $<0$ edit & 464 & 464/464 flipped & 0/96 repaired & $0.0000$ across 7 cells \\
+\texttt{within\_verdict\_err.} & Emitted-\texttt{No} errors & 99 & Resid.\ $\mathrm{AUC}=.5403$ & Entropy $.8701$ & $-0.2020$ $[-0.39, -0.01]$ \\
+\texttt{s2\_injective\_arch.} & 6-source injective (arch.) & 640 & Injective $\mathrm{AUC}=.9485$ & Nuisance $.8662$ & $+0.0823$ $[0.05, 0.11]$ \\
+\texttt{s2\_source\_transfer} & Prospective 40w transfer & 480 & Injective $\mathrm{AUC}=.9355$ & Nuis.\ $.8819$; MAP $.9365$ & $+0.0536$ (MAP $\ge$ avg.) \\
+\texttt{s2\_verif.\_ceiling} & 1-in-4 quota ceiling & 640 & Proposed acc.\ $.8281$ & MAP acc.\ $.8266$ & Oracle max $+0.0172$ \\
+\texttt{s2\_full\_support} & LP routing ($k=160$) & 640 & 497/640 ($k_{320}$: 558) & Rand.\ 481.0 & $+0.0250$ ($p=0.00155$) \\
+\texttt{s3\_natural\_monitor} & 4-hop \texttt{S3} monitor & 896 & 877/896 (224 calls) & Solver 896/896 & $\mathrm{AUC}=0.9338$ $[0.01, 0.06]$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Overt lookup interference, \texttt{<think>} LP closure, and 9B/27B scaling}\label{sec:scaling}
+Overtly emitting an active table lookup before a sentinel lookup (\texttt{Active-First}) degraded six-question accuracy to 37/64 and 26/64 on 27B and 1/64 on 9B vs.\ 64/64 and 63/64 under \texttt{Active-Last}, yet zero-intermediate \texttt{Direct} silent querying matched \texttt{Active-Last} at 64/64 (27B) and 63/64 (9B) with 25\% fewer calls (384 vs.\ 512; Table~\ref{tab:t5}). Unordered set formatting raised forced hidden-\texttt{No} accuracy on 27B from 3/150 (\texttt{tables/tables}) to 138/150 (\texttt{sets/sets}; $+0.9533$ $[0.9073, 0.9870]$), where 27B outperformed 9B by 74.0 points (138/150 vs.\ 27/150). Inside truncated \texttt{<think>} traces, single-span edits flipped 28/64 targets ($+0.4375$), but Route 1 re-mentions caused 10/12 greedy contradictions and forced strictly positive LP equality-violation lower bounds on 6/12 worlds ($\bar{r}_{\min} = 0.0401$ $[0.0095, 0.0785]$ in \texttt{s2\_\allowbreak thought\_\allowbreak probability\_\allowbreak closure}). Editing all three Route 1 mentions simultaneously (\texttt{s2\_\allowbreak consistent\_\allowbreak thoughts}) lifted flips from 1/26 to 26/26 ($+0.7812$ $[0.5938, 0.9375]$; Route 2: 26/26) and reduced LP violations to 0/12, whereas silent $2^3$ branch comparison (\texttt{s2\_\allowbreak two\_\allowbreak branch\_\allowbreak factorial\_\allowbreak pilot}) closed at 2/8 natural-gate worlds.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Overt lookup order, prompt format, 9B/27B scaling, and \texttt{<think>} LP closure (\texttt{t5\_policies\_thinking\_and\_scaling.csv}).}\label{tab:t5}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llllll@{}}
+\toprule
+Study & Model & Contrast & Primary result & Comparator & Effect / 95\% CI or $p$ \\
+\midrule
+\texttt{gen.\_lookup\_order} & 27B & Lookup order ($\times 2$) & Act.-Last 64/64, 64/64 & Act.-First 37/64, 26/64 & $+27, +38/64$ ($p=7.45\mathrm{e}{-9}$) \\
+\texttt{lookup\_baselines} & 27B & Direct vs.\ Act.-Last & Direct 64/64 ($-25\%$ calls) & Act.-Last 64/64; Sent.\ 53 & $0.0000$ (exact parity) \\
+\texttt{lookup\_order\_9b} & 9B & Order \& Direct policy & Act.-Last 63/64; Direct 63 & Act.-First 1/64; Sent.\ 3 & $+0.9688$ ($p=2.17\mathrm{e}{-19}$) \\
+\texttt{route\_pres.\_fact.} & 27B & $2 \times 2$ sets vs.\ tables & \texttt{sets/sets} 138/150 & \texttt{tables/tables} 3/150 & $+0.9533$ $[0.91, 0.99]$ \\
+\texttt{hidden\_verdict\_cp} & 27B/9B & Set hidden verdicts & 27B: 138/150 \texttt{No}, 105/106 & 9B: 27/150 \texttt{No}, 81/106 & $-0.7400$ $[-0.82, -0.66]$ \\
+\texttt{s2\_thinking\_pilot} & 27B & Single-span \texttt{<think>} & Alternate 28/64 & Sham/rand.\ 0/64 & $+0.4375$ $[0.36, 0.52]$ \\
+\texttt{s2\_consist.\_think} & 27B & All vs.\ 1 \texttt{<think>} span & R1 all 26/26 (R2: 26/26) & R1 selected 1/26 & $+0.7812$ $[0.59, 0.94]$ \\
+\texttt{s2\_thought\_lp} & 27B & \texttt{<think>} Fr\'echet/LP & All-mentions: 0/12 viol. & Selected: 6/12 viol.\ (10/12) & $\bar{r}_{\min}=0.0401$ $[.01, .08]$ \\
+\texttt{s2\_two\_branch} & 27B & Silent $2^3$ natural gate & Support 2/8 worlds & 1st-branch exact 8/8 & $0.2500$ (closed $<5/8$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Discussion and methodological implications}
+Across 49 experiments, silent multi-hop reasoning in Qwen3.6-27B neither funnels through a localized late-layer workspace bottleneck nor aligns its causal upstream representations with literal \texttt{J++} unembedding subspaces. Instead, causal relational state is bound across upstream input and table spans inside $I - P_{\mathrm{J++}}$ and accessed downstream via distributed multi-head cross-attention, while silent multi-route comparison fails to maintain a globally coherent joint probability law unless intermediate states are externalized into consistent \texttt{<think>} tokens. Methodologically, linear readout and LP compatibility benchmarks must control for screen-order binding, visible-distractor leakage, answer-copying donors, label-multiplicity confounds, and quota ceilings before attributing reasoning structure or repair utility to internal model probes.
+
+\paragraph{Data and reproducibility.} Source code, redacted development catalogs (\texttt{e0\_\allowbreak dev\_\allowbreak catalog.json.gz} and \texttt{wave3\_\allowbreak demos\_\allowbreak 2w.json}), sanitized summaries for all 49 studies, and three-tier reproduction scripts (\texttt{reproduce\_\allowbreak tables.py}, \texttt{replay\_\allowbreak archive.py}, and \texttt{run\_\allowbreak gpu.py}) are available under release tag \texttt{v2.0.0-causal-coupling} at \url{https://github.com/jacobrsullivan/j-space-coherence}. Off-repo Parquet/NPZ/JSON bundles (42 Paper~2 SHA-256 manifests totaling 956.2~MB; 52 manifests / 1.41~GB across both papers) are verified via \texttt{data/fetch\_\allowbreak artifacts.py --paper coupling}. Reserved confirmatory splits (\texttt{test\_\allowbreak locked}, \texttt{test\_\allowbreak ood}) and the private master seed remain sealed outside the public repository.
+
+\begin{thebibliography}{9}\small
+\bibitem{sullivan2026e0} J. Sullivan. Qualifying J++ for role-bound readout and intervention in silent multi-hop reasoning. Release \texttt{v1.0.0-e0-qualification}, \url{https://github.com/jacobrsullivan/j-space-coherence} (2026).
+\bibitem{workspace} W. Gurnee, N. Sofroniew, A. Pearce et al. Verbalizable Representations Form a Global Workspace in Language Models. Transformer Circuits Thread (2026).
+\bibitem{jpp} K. Ayonrinde and J. Lindsey. J++ Lens: Jacobian Filtering Enables More Faithful Workspace Lenses. Technical research post (2026).
+\bibitem{causal} A. Geiger, D. Ibeling, A. Zur et al. Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. Journal of Machine Learning Research 26(83), 1--64 (2025).
+\bibitem{meng2022} K. Meng, D. Bau, A. Andonian, and Y. Belinkov. Locating and Editing Factual Associations in GPT. Advances in Neural Information Processing Systems 35, 17359--17372 (2022).
+\bibitem{belinkov2022} Y. Belinkov. Probing Classifiers: Promises, Shortcomings, and Advances. Computational Linguistics 48(1), 207--219 (2022).
+\end{thebibliography}
+
+\end{document}

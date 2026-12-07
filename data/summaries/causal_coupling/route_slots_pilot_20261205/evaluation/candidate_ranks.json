@@ -1,0 +1,71 @@
+{
+  "jpp": {
+    "candidate_mass_mean": 0.023218105910690966,
+    "candidate_mass_median": 0.012136461643740125,
+    "constrained": {
+      "divergent": {
+        "assigned": 160,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "hidden": {
+        "assigned": 256,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "source": {
+        "assigned": 128,
+        "hits": 0,
+        "rate": 0.0
+      }
+    },
+    "declared_slots": 880,
+    "slot_count": 4096
+  },
+  "logit": {
+    "candidate_mass_mean": 0.0007501754806102843,
+    "candidate_mass_median": 0.000620739789165521,
+    "constrained": {
+      "divergent": {
+        "assigned": 160,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "hidden": {
+        "assigned": 256,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "source": {
+        "assigned": 128,
+        "hits": 0,
+        "rate": 0.0
+      }
+    },
+    "declared_slots": 0,
+    "slot_count": 4096
+  },
+  "native": {
+    "candidate_mass_mean": 0.9952194172871411,
+    "candidate_mass_median": 0.9976428436942155,
+    "constrained": {
+      "divergent": {
+        "assigned": 160,
+        "hits": 160,
+        "rate": 1.0
+      },
+      "hidden": {
+        "assigned": 256,
+        "hits": 256,
+        "rate": 1.0
+      },
+      "source": {
+        "assigned": 128,
+        "hits": 128,
+        "rate": 1.0
+      }
+    },
+    "declared_slots": 4096,
+    "slot_count": 4096
+  }
+}

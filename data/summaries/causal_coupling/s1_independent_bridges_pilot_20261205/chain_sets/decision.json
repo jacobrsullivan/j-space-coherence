@@ -1,0 +1,302 @@
+{
+  "arms": {
+    "all": {
+      "clean": {
+        "correct_finals": 636,
+        "correct_pairs": 636,
+        "empty": 36,
+        "n": 672,
+        "unique_finals": 636,
+        "unique_pairs": 636,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "collision": {
+        "correct_finals": 215,
+        "correct_pairs": 215,
+        "empty": 9,
+        "n": 224,
+        "unique_finals": 215,
+        "unique_pairs": 215,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "masked": {
+        "empty": 210,
+        "n": 336,
+        "unique_finals": 122,
+        "unique_pairs": 121
+      },
+      "separated": {
+        "correct_finals": 421,
+        "correct_pairs": 421,
+        "empty": 27,
+        "n": 448,
+        "unique_finals": 421,
+        "unique_pairs": 421,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      }
+    },
+    "both": {
+      "clean": {
+        "correct_finals": 633,
+        "correct_pairs": 633,
+        "empty": 29,
+        "n": 672,
+        "unique_finals": 640,
+        "unique_pairs": 640,
+        "wrong_finals": 7,
+        "wrong_pairs": 7
+      },
+      "collision": {
+        "correct_finals": 213,
+        "correct_pairs": 213,
+        "empty": 7,
+        "n": 224,
+        "unique_finals": 215,
+        "unique_pairs": 215,
+        "wrong_finals": 2,
+        "wrong_pairs": 2
+      },
+      "masked": {
+        "empty": 160,
+        "n": 336,
+        "unique_finals": 165,
+        "unique_pairs": 163
+      },
+      "separated": {
+        "correct_finals": 420,
+        "correct_pairs": 420,
+        "empty": 22,
+        "n": 448,
+        "unique_finals": 425,
+        "unique_pairs": 425,
+        "wrong_finals": 5,
+        "wrong_pairs": 5
+      }
+    },
+    "first_bridge": {
+      "clean": {
+        "correct_finals": 661,
+        "correct_pairs": 661,
+        "empty": 0,
+        "n": 672,
+        "unique_finals": 662,
+        "unique_pairs": 662,
+        "wrong_finals": 1,
+        "wrong_pairs": 1
+      },
+      "collision": {
+        "correct_finals": 220,
+        "correct_pairs": 220,
+        "empty": 0,
+        "n": 224,
+        "unique_finals": 220,
+        "unique_pairs": 220,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "masked": {
+        "empty": 0,
+        "n": 336,
+        "unique_finals": 213,
+        "unique_pairs": 206
+      },
+      "separated": {
+        "correct_finals": 441,
+        "correct_pairs": 441,
+        "empty": 0,
+        "n": 448,
+        "unique_finals": 442,
+        "unique_pairs": 442,
+        "wrong_finals": 1,
+        "wrong_pairs": 1
+      }
+    },
+    "rotated": {
+      "clean": {
+        "correct_finals": 6,
+        "correct_pairs": 0,
+        "empty": 659,
+        "n": 672,
+        "unique_finals": 13,
+        "unique_pairs": 13,
+        "wrong_finals": 7,
+        "wrong_pairs": 13
+      },
+      "collision": {
+        "correct_finals": 2,
+        "correct_pairs": 0,
+        "empty": 220,
+        "n": 224,
+        "unique_finals": 4,
+        "unique_pairs": 4,
+        "wrong_finals": 2,
+        "wrong_pairs": 4
+      },
+      "masked": {
+        "empty": 230,
+        "n": 336,
+        "unique_finals": 98,
+        "unique_pairs": 96
+      },
+      "separated": {
+        "correct_finals": 4,
+        "correct_pairs": 0,
+        "empty": 439,
+        "n": 448,
+        "unique_finals": 9,
+        "unique_pairs": 9,
+        "wrong_finals": 5,
+        "wrong_pairs": 9
+      }
+    },
+    "second_bridge": {
+      "clean": {
+        "correct_finals": 591,
+        "correct_pairs": 582,
+        "empty": 0,
+        "n": 672,
+        "unique_finals": 626,
+        "unique_pairs": 618,
+        "wrong_finals": 35,
+        "wrong_pairs": 36
+      },
+      "collision": {
+        "correct_finals": 198,
+        "correct_pairs": 198,
+        "empty": 0,
+        "n": 224,
+        "unique_finals": 207,
+        "unique_pairs": 207,
+        "wrong_finals": 9,
+        "wrong_pairs": 9
+      },
+      "masked": {
+        "empty": 0,
+        "n": 336,
+        "unique_finals": 168,
+        "unique_pairs": 140
+      },
+      "separated": {
+        "correct_finals": 393,
+        "correct_pairs": 384,
+        "empty": 0,
+        "n": 448,
+        "unique_finals": 419,
+        "unique_pairs": 411,
+        "wrong_finals": 26,
+        "wrong_pairs": 27
+      }
+    },
+    "source_only": {
+      "clean": {
+        "correct_finals": 672,
+        "correct_pairs": 672,
+        "empty": 0,
+        "n": 672,
+        "unique_finals": 672,
+        "unique_pairs": 672,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "collision": {
+        "correct_finals": 224,
+        "correct_pairs": 224,
+        "empty": 0,
+        "n": 224,
+        "unique_finals": 224,
+        "unique_pairs": 224,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "masked": {
+        "empty": 0,
+        "n": 336,
+        "unique_finals": 211,
+        "unique_pairs": 205
+      },
+      "separated": {
+        "correct_finals": 448,
+        "correct_pairs": 448,
+        "empty": 0,
+        "n": 448,
+        "unique_finals": 448,
+        "unique_pairs": 448,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      }
+    },
+    "structure": {
+      "clean": {
+        "correct_finals": 0,
+        "correct_pairs": 0,
+        "empty": 0,
+        "n": 672,
+        "unique_finals": 0,
+        "unique_pairs": 0,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "collision": {
+        "correct_finals": 0,
+        "correct_pairs": 0,
+        "empty": 0,
+        "n": 224,
+        "unique_finals": 0,
+        "unique_pairs": 0,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      },
+      "masked": {
+        "empty": 0,
+        "n": 336,
+        "unique_finals": 0,
+        "unique_pairs": 0
+      },
+      "separated": {
+        "correct_finals": 0,
+        "correct_pairs": 0,
+        "empty": 0,
+        "n": 448,
+        "unique_finals": 0,
+        "unique_pairs": 0,
+        "wrong_finals": 0,
+        "wrong_pairs": 0
+      }
+    }
+  },
+  "candidate": false,
+  "contrasts": {
+    "first_bridge": {
+      "gain": -0.04166666666666667,
+      "world_95": [
+        -0.08485863095238096,
+        -0.008928571428571433
+      ]
+    },
+    "rotated": {
+      "gain": 0.9419642857142857,
+      "world_95": [
+        0.8913690476190476,
+        0.980654761904762
+      ]
+    },
+    "second_bridge": {
+      "gain": 0.07589285714285714,
+      "world_95": [
+        0.03422619047619048,
+        0.12202380952380953
+      ]
+    },
+    "source_only": {
+      "gain": -0.05803571428571429,
+      "world_95": [
+        -0.10863095238095237,
+        -0.019345238095238092
+      ]
+    }
+  },
+  "covered_worlds": 20
+}

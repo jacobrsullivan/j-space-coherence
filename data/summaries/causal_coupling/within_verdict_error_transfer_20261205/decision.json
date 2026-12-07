@@ -1,0 +1,179 @@
+{
+  "cells": {
+    "exchanged/No": {
+      "auc": {
+        "entropy": 0.8632581857219539,
+        "low_margin": 0.8415190552871713,
+        "residual": 0.4135802469135802,
+        "shuffled": 0.26972624798711753
+      },
+      "eligible_worlds": 19,
+      "errors": 27,
+      "pairs": 94,
+      "prompts": 303,
+      "residual_advantage": {
+        "entropy": {
+          "delta": -0.41489361702127664,
+          "paired_95": [
+            -0.6122512755102041,
+            -0.17819275598445905
+          ]
+        },
+        "low_margin": {
+          "delta": -0.39361702127659576,
+          "paired_95": [
+            -0.5922348767737117,
+            -0.16159874608150468
+          ]
+        },
+        "shuffled": {
+          "delta": 0.19148936170212763,
+          "paired_95": [
+            -0.040426997245179064,
+            0.41748659614548617
+          ]
+        }
+      },
+      "valid_bootstrap_draws": 4000,
+      "within_world": {
+        "entropy": 0.8191489361702128,
+        "low_margin": 0.7978723404255319,
+        "residual": 0.40425531914893614,
+        "shuffled": 0.2127659574468085
+      },
+      "worlds_with_errors": 19
+    },
+    "exchanged/Unknown": {
+      "auc": {
+        "entropy": 0.6594202898550724,
+        "low_margin": 0.7246376811594203,
+        "residual": 0.533816425120773,
+        "shuffled": 0.5458937198067633
+      },
+      "eligible_worlds": 2,
+      "errors": 2,
+      "pairs": 6,
+      "prompts": 209,
+      "residual_advantage": {
+        "entropy": {
+          "delta": -0.16666666666666663,
+          "paired_95": [
+            -0.3333333333333333,
+            0.0
+          ]
+        },
+        "low_margin": {
+          "delta": -0.33333333333333337,
+          "paired_95": [
+            -0.6666666666666667,
+            0.0
+          ]
+        },
+        "shuffled": {
+          "delta": 0.0,
+          "paired_95": [
+            -0.6666666666666667,
+            0.6666666666666666
+          ]
+        }
+      },
+      "valid_bootstrap_draws": 3489,
+      "within_world": {
+        "entropy": 0.6666666666666666,
+        "low_margin": 0.8333333333333334,
+        "residual": 0.5,
+        "shuffled": 0.5
+      },
+      "worlds_with_errors": 2
+    },
+    "original/No": {
+      "auc": {
+        "entropy": 0.8701298701298702,
+        "low_margin": 0.8529870129870131,
+        "residual": 0.5402597402597403,
+        "shuffled": 0.30662337662337663
+      },
+      "eligible_worlds": 20,
+      "errors": 28,
+      "pairs": 99,
+      "prompts": 303,
+      "residual_advantage": {
+        "entropy": {
+          "delta": -0.202020202020202,
+          "paired_95": [
+            -0.3855464716006885,
+            -0.008576405290505235
+          ]
+        },
+        "low_margin": {
+          "delta": -0.1515151515151515,
+          "paired_95": [
+            -0.34548484848484845,
+            0.05263157894736836
+          ]
+        },
+        "shuffled": {
+          "delta": 0.44444444444444453,
+          "paired_95": [
+            0.22771152115211518,
+            0.6491447368421054
+          ]
+        }
+      },
+      "valid_bootstrap_draws": 4000,
+      "within_world": {
+        "entropy": 0.8484848484848485,
+        "low_margin": 0.797979797979798,
+        "residual": 0.6464646464646465,
+        "shuffled": 0.20202020202020202
+      },
+      "worlds_with_errors": 20
+    },
+    "original/Unknown": {
+      "auc": {
+        "entropy": 0.9423076923076923,
+        "low_margin": 0.9423076923076923,
+        "residual": 0.6538461538461539,
+        "shuffled": 0.08653846153846156
+      },
+      "eligible_worlds": 1,
+      "errors": 1,
+      "pairs": 3,
+      "prompts": 209,
+      "residual_advantage": {
+        "entropy": {
+          "delta": -0.3333333333333333,
+          "paired_95": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ]
+        },
+        "low_margin": {
+          "delta": -0.3333333333333333,
+          "paired_95": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ]
+        },
+        "shuffled": {
+          "delta": 0.3333333333333333,
+          "paired_95": [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        }
+      },
+      "valid_bootstrap_draws": 2571,
+      "within_world": {
+        "entropy": 0.6666666666666666,
+        "low_margin": 0.6666666666666666,
+        "residual": 0.3333333333333333,
+        "shuffled": 0.0
+      },
+      "worlds_with_errors": 1
+    }
+  },
+  "directional_transfer": false,
+  "source_sha256": "6591d7792aa6373a02f74c0076aef512248a427515e6f6f2546424572d799586",
+  "target_manifest_sha256": "2e005026bb94b548bf0f53b52d7dee177557272310bbe3c284d214e013096dbd"
+}

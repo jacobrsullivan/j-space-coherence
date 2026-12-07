@@ -1,0 +1,22 @@
+assay: lookup_policy_baselines
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A40
+demo_file: data/catalogs/wave3_demos_2w.json
+demo_sha256: 2c2cfd2d855dbbfdf0697212d5f48cabf22966023b88f8d5d4531b499fe9bbdb
+design_digest: c8b81dea14a7fd38de66b0455c3c9e71c04db7cfa64dcfd0c82d8732fac5f357
+max_tokens: 1536
+panels:
+  measurement:
+  - 2026121515
+  - 64
+  - 37c4bd4d7f79d906b9aaaefa49c1f6267c4bd3719343670b2949a91bf5eb7c62
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.5-9B
+  model_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  tokenizer_repo: Qwen/Qwen3.5-9B
+  tokenizer_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+plan: docs/plans/implementation-plan-2026-12-04-v1-cheaper-policy-checkpoint.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-cheaper-policy-checkpoint.md
+reference_order_run: lookup_order_checkpoint_20261204

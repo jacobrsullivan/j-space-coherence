@@ -1,0 +1,18 @@
+assay: hidden_destination_elicitation
+batch_size: 4
+capture_final_layer: 48
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 957a7baa5c7ee258ba82404edc9d64aed2e22240f1b103dd1c590aa3d73515a7
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-hidden-destination-elicitation.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-hidden-destination-elicitation.md
+schedules: 2
+seed: 2026121911

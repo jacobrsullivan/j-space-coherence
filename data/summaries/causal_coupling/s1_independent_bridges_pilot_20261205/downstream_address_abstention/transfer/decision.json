@@ -1,0 +1,111 @@
+{
+  "calibration": "f71aaf43f47ed8b2ea15e374c4aa6d10546ea64bd244c74186d11d1daa0cec77",
+  "cases_sha256": "1bd7839b1776afbb09fe98a5ce12dd11e0f2f22343be07f27c9d212689d8396b",
+  "outcomes": {
+    "clean": {
+      "1": {
+        "conditional_balanced": 0.8461538461538461,
+        "covered": 57,
+        "forced_hit": 92,
+        "hit": 57
+      },
+      "2": {
+        "conditional_balanced": 1.0,
+        "covered": 76,
+        "forced_hit": 94,
+        "hit": 76
+      },
+      "forced_joint": 91,
+      "joint": 48,
+      "n": 96,
+      "unique": 96
+    },
+    "middle_missing": {
+      "1": {
+        "conditional_balanced": 0.6923076923076923,
+        "covered": 35,
+        "forced_hit": 76,
+        "hit": 35
+      },
+      "2": {
+        "conditional_balanced": null,
+        "covered": 12,
+        "forced_hit": 0,
+        "hit": 0
+      },
+      "forced_joint": 0,
+      "joint": 0,
+      "n": 96,
+      "unique": 96
+    },
+    "source_missing": {
+      "1": {
+        "conditional_balanced": null,
+        "covered": 12,
+        "forced_hit": 0,
+        "hit": 0
+      },
+      "2": {
+        "conditional_balanced": null,
+        "covered": 12,
+        "forced_hit": 0,
+        "hit": 0
+      },
+      "forced_joint": 0,
+      "joint": 0,
+      "n": 96,
+      "unique": 48
+    }
+  },
+  "qualified": false,
+  "source_comparison": "a58176a467fc54e2a3384dd3530ad1450ea4923cfd5587296772614752e966b3",
+  "source_manifest": "45082af44599b2c4da34f96a35c60699944194beaad11ce2749d9a827046b62e",
+  "source_propagated": {
+    "candidate": true,
+    "clean": {
+      "joint": 79,
+      "n": 96,
+      "role1": {
+        "conditional_balanced": 1.0,
+        "correct": 79,
+        "declared": 79
+      },
+      "role2": {
+        "conditional_balanced": 0.9333333333333333,
+        "correct": 79,
+        "declared": 79
+      },
+      "unique": 96
+    },
+    "middle_missing": {
+      "joint": 0,
+      "n": 96,
+      "role1": {
+        "conditional_balanced": 1.0,
+        "correct": 84,
+        "declared": 84
+      },
+      "role2": {
+        "conditional_balanced": null,
+        "correct": 0,
+        "declared": 0
+      },
+      "unique": 96
+    },
+    "source_missing": {
+      "joint": 0,
+      "n": 96,
+      "role1": {
+        "conditional_balanced": null,
+        "correct": 0,
+        "declared": 6
+      },
+      "role2": {
+        "conditional_balanced": null,
+        "correct": 0,
+        "declared": 6
+      },
+      "unique": 48
+    }
+  }
+}

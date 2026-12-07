@@ -1,0 +1,7 @@
+{
+  "answers": 2048,
+  "contrasts": 5,
+  "matched_forced": 150,
+  "verified_gate": false,
+  "verified_stratified_draws": 4000
+}

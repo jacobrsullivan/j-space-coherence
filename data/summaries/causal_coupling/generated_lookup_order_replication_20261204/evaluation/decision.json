@@ -1,0 +1,136 @@
+{
+  "all_natural_generation_correct": {
+    "recipient_active": 128,
+    "recipient_sentinel": 128,
+    "source_only_active": 128,
+    "source_only_sentinel": 128
+  },
+  "cell_counts": {
+    "active_first": 0,
+    "active_last": 17,
+    "sentinel_first": 0,
+    "sentinel_last": 4
+  },
+  "checks": {
+    "by_schedule": true,
+    "effect": true,
+    "paired_sign": true,
+    "upstream": true
+  },
+  "common_support": 26,
+  "effects": {
+    "interaction": {
+      "high": 0.2983425113018008,
+      "low": 0.10790748869819923,
+      "mean": 0.203125,
+      "schedule_values": [
+        0.1875,
+        0.125,
+        0.25,
+        0.25
+      ]
+    },
+    "position": {
+      "high": 0.30099646515078143,
+      "low": 0.027128534849218566,
+      "mean": 0.1640625,
+      "schedule_values": [
+        0.21875,
+        0.0625,
+        0.25,
+        0.125
+      ]
+    },
+    "position_for_active": {
+      "high": 0.43547068023725094,
+      "low": 0.09577931976274906,
+      "mean": 0.265625,
+      "schedule_values": [
+        0.3125,
+        0.125,
+        0.375,
+        0.25
+      ]
+    },
+    "position_for_sentinel": {
+      "high": 0.17733663943981742,
+      "low": -0.05233663943981741,
+      "mean": 0.0625,
+      "schedule_values": [
+        0.125,
+        0.0,
+        0.125,
+        0.0
+      ]
+    },
+    "role": {
+      "high": 0.1491712556509004,
+      "low": 0.053953744349099615,
+      "mean": 0.1015625,
+      "schedule_values": [
+        0.09375,
+        0.0625,
+        0.125,
+        0.125
+      ]
+    },
+    "role_at_first": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "role_at_last": {
+      "high": 0.2983425113018008,
+      "low": 0.10790748869819923,
+      "mean": 0.203125,
+      "schedule_values": [
+        0.1875,
+        0.125,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "final_raw_semantic_disagreements": 0,
+  "gains": 38,
+  "generation_raw_semantic_disagreements": 0,
+  "identity_max_abs_diff": {
+    "candidate_logits": 0.0,
+    "entropy": 0.0,
+    "margin": 0.0
+  },
+  "losses": 0,
+  "natural_maps_by_order": {
+    "active_first": 26,
+    "active_last": 64
+  },
+  "natural_support_by_order": {
+    "active_first": 26,
+    "active_last": 64
+  },
+  "paired_sign_p": 3.637978807091713e-12,
+  "pass_policy": true,
+  "policy": {
+    "high": 0.7221412660475326,
+    "low": 0.46535873395246746,
+    "mean": 0.59375,
+    "schedule_values": [
+      0.5,
+      0.6875,
+      0.5625,
+      0.625
+    ]
+  },
+  "six_answers_by_order": {
+    "active_first": 26,
+    "active_last": 64
+  },
+  "upstream_change": 0.0,
+  "worlds": 64
+}

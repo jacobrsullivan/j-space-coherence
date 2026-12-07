@@ -1,0 +1,121 @@
+{
+  "common_radius": [
+    {
+      "assigned": 64,
+      "law": "seven",
+      "median_increment": 0.0,
+      "median_seven": 0.2209951737384733,
+      "median_three": 0.22099517373847335,
+      "three_within_five": 0,
+      "three_within_ten": 0,
+      "unchanged": 61
+    },
+    {
+      "assigned": 64,
+      "law": "sixteen",
+      "median_increment": 0.0,
+      "median_seven": 0.11629863985014746,
+      "median_three": 0.11629863985014749,
+      "three_within_five": 2,
+      "three_within_ten": 24,
+      "unchanged": 63
+    }
+  ],
+  "files": {
+    "predictions": "fd18a75e5e04a62e0f430b4d2f758bc2c1f3c3de016953366e315cd97c72540d",
+    "radii": "409b81a3446b27130579e701c811737f8d39a219c67f08d22e850c1ea0eb89fe"
+  },
+  "fixture_max_error": 4.974354261833014e-13,
+  "four_input_receipt": "4e2c081efb3e08c0fb3672131c9a98631e66a381088069c835ea0cda64be67fe",
+  "manifest": "2cf012e495aba7646b076d4c23e522672632f04f729b1ceadf71119c7c87e25b",
+  "native_max_error": 3.524958103184872e-15,
+  "summary": [
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 58,
+      "correct": 43,
+      "feasible": 58,
+      "law": "seven",
+      "median_minimum_held_tv": 0.5556432455248295,
+      "predictions": {
+        "Infeasible": 6,
+        "Unknown": 58
+      },
+      "subset": "both",
+      "wrong": 15
+    },
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 0,
+      "correct": 0,
+      "feasible": 64,
+      "law": "seven",
+      "median_minimum_held_tv": 0.05657782591170957,
+      "predictions": {
+        "Unresolved": 64
+      },
+      "subset": "opposite",
+      "wrong": 0
+    },
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 38,
+      "correct": 29,
+      "feasible": 64,
+      "law": "seven",
+      "median_minimum_held_tv": 0.24637355477908554,
+      "predictions": {
+        "Unknown": 38,
+        "Unresolved": 26
+      },
+      "subset": "same",
+      "wrong": 9
+    },
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 4,
+      "correct": 2,
+      "feasible": 64,
+      "law": "sixteen",
+      "median_minimum_held_tv": 0.182597279700295,
+      "predictions": {
+        "Unknown": 4,
+        "Unresolved": 60
+      },
+      "subset": "both",
+      "wrong": 2
+    },
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 0,
+      "correct": 0,
+      "feasible": 64,
+      "law": "sixteen",
+      "median_minimum_held_tv": 0.0,
+      "predictions": {
+        "Unresolved": 64
+      },
+      "subset": "opposite",
+      "wrong": 0
+    },
+    {
+      "agrees": 0,
+      "assigned": 64,
+      "committed": 0,
+      "correct": 0,
+      "feasible": 64,
+      "law": "sixteen",
+      "median_minimum_held_tv": 0.18259727970029493,
+      "predictions": {
+        "Unresolved": 64
+      },
+      "subset": "same",
+      "wrong": 0
+    }
+  ]
+}

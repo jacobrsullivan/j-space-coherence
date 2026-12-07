@@ -1,0 +1,388 @@
+{
+  "events": "fe42fe40a8b1cae535e2ced53a0edcf162f049fdd21b1287bf82b90c1333bee8",
+  "parent": "f41a06e328845bdad876723672f4d9a1e891a16bafc64e885927d0cf74a82aa7",
+  "scorer": "a6feac234a006a16860db87878c0b84b085c3ee9f49ddf80f0f52ea7bb4db5bb",
+  "summaries": {
+    "natural": {
+      "correct_native": 2,
+      "interaction_mean": 5.953027248382568,
+      "mean_absolute_errors": {
+        "additive": 5.953027248382568,
+        "clean": 1.93745756149292,
+        "donor": 1.2968440055847168
+      },
+      "raw_nonadditive": 2,
+      "raw_nonadditive_correct": 2,
+      "strict_grouped": 2,
+      "world_95": [
+        5.1405367136001585,
+        6.78154336214065
+      ],
+      "worlds": 8
+    }
+  },
+  "worlds": {
+    "natural": {
+      "s2_dev_eval_b00_021": {
+        "absolute_error": {
+          "additive": 8.124889373779297,
+          "clean": 5.624872207641602,
+          "donor": 2.2499122619628906
+        },
+        "distance_to_additivity": 2.031222343444824,
+        "double": {
+          "margin": -1.1248664855957031,
+          "token": 2233,
+          "word": "No"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 8.124889373779297,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -9.249755859375,
+          "anchors": [
+            {
+              "margin": 4.500005722045898,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -1.9998779296875,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -2.7498722076416016,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": 4.500005722045898,
+          "donor": {
+            "margin": 1.1250457763671875,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": 7179
+        },
+        "raw_additive_impossible": false
+      },
+      "s2_dev_eval_b00_025": {
+        "absolute_error": {
+          "additive": 5.250049591064453,
+          "clean": 0.9999275207519531,
+          "donor": 0.9999675750732422
+        },
+        "distance_to_additivity": 1.3125123977661133,
+        "double": {
+          "margin": 8.392333984375e-05,
+          "token": 2233,
+          "word": "No"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 5.250049591064453,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -5.249965667724609,
+          "anchors": [
+            {
+              "margin": -0.9998435974121094,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -3.124897003173828,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -3.1249122619628906,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": -0.9998435974121094,
+          "donor": {
+            "margin": 1.000051498413086,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": null
+        },
+        "raw_additive_impossible": false
+      },
+      "s2_dev_eval_b00_033": {
+        "absolute_error": {
+          "additive": 6.249814987182617,
+          "clean": 1.3749732971191406,
+          "donor": 0.7499942779541016
+        },
+        "distance_to_additivity": 1.5624537467956543,
+        "double": {
+          "margin": 2.5000171661376953,
+          "token": 7179,
+          "word": "Yes"
+        },
+        "grouped_equality_pattern": true,
+        "interaction": 6.249814987182617,
+        "matched_controls": {},
+        "native_equality_pattern": true,
+        "prediction": {
+          "additive": -3.749797821044922,
+          "anchors": [
+            {
+              "margin": 1.1250438690185547,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -1.2498703002929688,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -1.3748836517333984,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": 1.1250438690185547,
+          "donor": {
+            "margin": 3.250011444091797,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": 7179
+        },
+        "raw_additive_impossible": true
+      },
+      "s2_dev_eval_b00_037": {
+        "absolute_error": {
+          "additive": 5.749919891357422,
+          "clean": 0.4999980926513672,
+          "donor": 0.7499961853027344
+        },
+        "distance_to_additivity": 1.4374799728393555,
+        "double": {
+          "margin": 4.250007629394531,
+          "token": 7179,
+          "word": "Yes"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 5.749919891357422,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -1.4999122619628906,
+          "anchors": [
+            {
+              "margin": 3.750009536743164,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": 0.5000648498535156,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": 1.7500324249267578,
+              "token": 7179,
+              "word": "Yes"
+            }
+          ],
+          "clean": 3.750009536743164,
+          "donor": {
+            "margin": 3.500011444091797,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": null
+        },
+        "raw_additive_impossible": false
+      },
+      "s2_dev_eval_b01_020": {
+        "absolute_error": {
+          "additive": 6.374847412109375,
+          "clean": 2.4999752044677734,
+          "donor": 1.1249828338623047
+        },
+        "distance_to_additivity": 1.5937118530273438,
+        "double": {
+          "margin": 1.5000343322753906,
+          "token": 7179,
+          "word": "Yes"
+        },
+        "grouped_equality_pattern": true,
+        "interaction": 6.374847412109375,
+        "matched_controls": {},
+        "native_equality_pattern": true,
+        "prediction": {
+          "additive": -4.874813079833984,
+          "anchors": [
+            {
+              "margin": 4.000009536743164,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -0.24990272521972656,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -0.6249008178710938,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": 4.000009536743164,
+          "donor": {
+            "margin": 2.6250171661376953,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": 7179
+        },
+        "raw_additive_impossible": true
+      },
+      "s2_dev_eval_b01_029": {
+        "absolute_error": {
+          "additive": 6.999879837036133,
+          "clean": 2.624919891357422,
+          "donor": 3.249910354614258
+        },
+        "distance_to_additivity": 1.7499699592590332,
+        "double": {
+          "margin": -0.24989700317382812,
+          "token": 2233,
+          "word": "No"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 6.999879837036133,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -7.249776840209961,
+          "anchors": [
+            {
+              "margin": 2.3750228881835938,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -3.124887466430664,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": -1.7498664855957031,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": 2.3750228881835938,
+          "donor": {
+            "margin": 3.0000133514404297,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": 7179
+        },
+        "raw_additive_impossible": false
+      },
+      "s2_dev_eval_b01_033": {
+        "absolute_error": {
+          "additive": 4.499889373779297,
+          "clean": 0.375,
+          "donor": 0.24999237060546875
+        },
+        "distance_to_additivity": 1.1249723434448242,
+        "double": {
+          "margin": 2.7500228881835938,
+          "token": 7179,
+          "word": "Yes"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 4.499889373779297,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -1.7498664855957031,
+          "anchors": [
+            {
+              "margin": 2.3750228881835938,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -0.3748950958251953,
+              "token": 2233,
+              "word": "No"
+            },
+            {
+              "margin": 1.000051498413086,
+              "token": 7179,
+              "word": "Yes"
+            }
+          ],
+          "clean": 2.3750228881835938,
+          "donor": {
+            "margin": 3.0000152587890625,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": null
+        },
+        "raw_additive_impossible": false
+      },
+      "s2_dev_eval_b01_036": {
+        "absolute_error": {
+          "additive": 4.374927520751953,
+          "clean": 1.4999942779541016,
+          "donor": 0.9999961853027344
+        },
+        "distance_to_additivity": 1.0937318801879883,
+        "double": {
+          "margin": 3.625009536743164,
+          "token": 7179,
+          "word": "Yes"
+        },
+        "grouped_equality_pattern": false,
+        "interaction": 4.374927520751953,
+        "matched_controls": {},
+        "native_equality_pattern": false,
+        "prediction": {
+          "additive": -0.7499179840087891,
+          "anchors": [
+            {
+              "margin": 5.125003814697266,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": 4.625003814697266,
+              "token": 7179,
+              "word": "Yes"
+            },
+            {
+              "margin": -0.24991798400878906,
+              "token": 2233,
+              "word": "No"
+            }
+          ],
+          "clean": 5.125003814697266,
+          "donor": {
+            "margin": 4.625005722045898,
+            "token": 7179,
+            "word": "Yes"
+          },
+          "excluded_clean_yes_token": null
+        },
+        "raw_additive_impossible": false
+      }
+    }
+  }
+}

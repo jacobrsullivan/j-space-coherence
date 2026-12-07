@@ -1,0 +1,112 @@
+{
+  "arms": {
+    "complement": 32,
+    "full": 32,
+    "jpp": 0,
+    "logit": 0,
+    "random": 0,
+    "sham": 0,
+    "unrelated": 0
+  },
+  "by_factor_given_natural": {
+    "complement": {
+      "composed": 32,
+      "source_only": 32,
+      "table_only": 32
+    },
+    "full": {
+      "composed": 32,
+      "source_only": 32,
+      "table_only": 32
+    },
+    "jpp": {
+      "composed": 0,
+      "source_only": 0,
+      "table_only": 0
+    },
+    "logit": {
+      "composed": 0,
+      "source_only": 0,
+      "table_only": 0
+    },
+    "random": {
+      "composed": 0,
+      "source_only": 0,
+      "table_only": 0
+    },
+    "sham": {
+      "composed": 0,
+      "source_only": 0,
+      "table_only": 0
+    },
+    "unrelated": {
+      "composed": 0,
+      "source_only": 0,
+      "table_only": 0
+    }
+  },
+  "checks": {
+    "full_displaced": true,
+    "geometry": true,
+    "norms": true,
+    "sham": true
+  },
+  "comparisons": {
+    "logit": {
+      "delta": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "met": false,
+      "paired_p": 1.0,
+      "schedules": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "delta": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "met": false,
+      "paired_p": 1.0,
+      "schedules": [
+        0.0,
+        0.0
+      ]
+    },
+    "unrelated": {
+      "delta": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "met": false,
+      "paired_p": 1.0,
+      "schedules": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "full_control_pass": true,
+  "full_minus_complement": {
+    "delta": 0.0,
+    "gains": 0,
+    "losses": 0,
+    "met": false,
+    "paired_p": 1.0,
+    "schedules": [
+      0.0,
+      0.0
+    ]
+  },
+  "median_fraction_by_factor": {
+    "composed": 0.1455056071281433,
+    "source_only": 0.09676752984523773,
+    "table_only": 0.1627599447965622
+  },
+  "natural": 32,
+  "necessary": false,
+  "norm_checks": 4608,
+  "pass_gate": false,
+  "sufficient": false,
+  "worlds": 32
+}

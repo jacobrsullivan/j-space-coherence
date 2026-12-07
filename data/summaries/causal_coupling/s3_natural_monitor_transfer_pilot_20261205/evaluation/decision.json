@@ -1,0 +1,161 @@
+{
+  "comparisons": {
+    "baseline": {
+      "accuracy_95": [
+        0.0,
+        0.010044642857142858
+      ],
+      "accuracy_gain": 0.004464285714285714,
+      "auc_95": [
+        0.008242714607079467,
+        0.05532774693017454
+      ],
+      "auc_delta": 0.0305094786729857,
+      "logloss_95": [
+        0.02237231277609448,
+        0.062416454142467145
+      ],
+      "relative_error_reduction": 0.17391304347826086,
+      "valid_draws": 5000,
+      "world_logloss_gain": 0.04173212057421871
+    },
+    "risk": {
+      "accuracy_95": [
+        0.0,
+        0.012276785714285714
+      ],
+      "accuracy_gain": 0.005580357142857143,
+      "auc_95": [
+        0.010647002204281521,
+        0.11175693822153246
+      ],
+      "auc_delta": 0.06085946044476842,
+      "logloss_95": [
+        0.02972612064908785,
+        0.08033789800808386
+      ],
+      "relative_error_reduction": 0.20833333333333334,
+      "valid_draws": 5000,
+      "world_logloss_gain": 0.05447806186423088
+    },
+    "wrong": {
+      "accuracy_95": [
+        0.0,
+        0.011160714285714286
+      ],
+      "accuracy_gain": 0.005580357142857143,
+      "auc_95": [
+        0.0005377582358832846,
+        0.056827376026421926
+      ],
+      "auc_delta": 0.02870944221655114,
+      "logloss_95": [
+        0.01980946138096886,
+        0.06248940314333766
+      ],
+      "relative_error_reduction": 0.20833333333333334,
+      "valid_draws": 5000,
+      "world_logloss_gain": 0.040567466623398434
+    }
+  },
+  "direct_correct": 844,
+  "enough_errors": true,
+  "error_worlds": 38,
+  "errors": 52,
+  "h3": false,
+  "lens": {
+    "full": {
+      "correct": 342,
+      "declared": 348,
+      "gain": 0.16912774725274726,
+      "world_95": [
+        0.14466780777815932,
+        0.19346668956043955
+      ]
+    },
+    "jpp_centered": {
+      "correct": 190,
+      "declared": 212,
+      "gain": 0.07841474931318682,
+      "world_95": [
+        0.059868378691620885,
+        0.09795699905563186
+      ]
+    },
+    "jpp_minus_ordinary": {
+      "gain": 0.07398265796703297,
+      "world_95": [
+        0.054933786916208795,
+        0.0935571020776099
+      ]
+    },
+    "ordinary_centered": {
+      "correct": 23,
+      "declared": 27,
+      "gain": 0.004432091346153847,
+      "world_95": [
+        -0.0014916723901098898,
+        0.010313197544642855
+      ]
+    }
+  },
+  "n": 896,
+  "public_correct": 896,
+  "public_model_forwards": 0,
+  "repeat": false,
+  "routing": false,
+  "scores": {
+    "augmented": {
+      "auc": 0.9338315712723295,
+      "brier": 0.028480100213111845,
+      "calls": 224,
+      "correct": 877,
+      "errors_repaired": 33,
+      "logloss": 0.108655290505047,
+      "within_cells": 38,
+      "within_world_raw_auc": 0.9342105263157895
+    },
+    "baseline": {
+      "auc": 0.9033220925993438,
+      "brier": 0.04353605395580097,
+      "calls": 224,
+      "correct": 873,
+      "errors_repaired": 29,
+      "logloss": 0.15038741107926573,
+      "within_cells": 38,
+      "within_world_raw_auc": 0.9144736842105263
+    },
+    "fixed_true": {
+      "auc": 0.9039031170251549,
+      "brier": null,
+      "calls": 224,
+      "correct": 877,
+      "errors_repaired": 33,
+      "logloss": null,
+      "within_cells": 38,
+      "within_world_raw_auc": 0.9539473684210527
+    },
+    "risk": {
+      "auc": 0.8729721108275611,
+      "brier": 0.04554090386524225,
+      "calls": 224,
+      "correct": 872,
+      "errors_repaired": 28,
+      "logloss": 0.1631333523692779,
+      "within_cells": 38,
+      "within_world_raw_auc": 0.9210526315789473
+    },
+    "wrong": {
+      "auc": 0.9051221290557784,
+      "brier": 0.043042369875723026,
+      "calls": 224,
+      "correct": 872,
+      "errors_repaired": 28,
+      "logloss": 0.14922275712844543,
+      "within_cells": 38,
+      "within_world_raw_auc": 0.9144736842105263
+    }
+  },
+  "weights_sha256": "8116203a7c40dfcf172889c2687263817adb35cca3a9ee10d29b752361b548cb",
+  "worlds": 224
+}

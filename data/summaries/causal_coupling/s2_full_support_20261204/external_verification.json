@@ -1,0 +1,10 @@
+{
+  "alert_false_positives": 0,
+  "alert_true_positives": 187,
+  "equality_and_conflict_endpoints": 5120,
+  "forecast_probabilities": 1920,
+  "joint_lower_bounds": 2560,
+  "max_absolute_discrepancy": 4.418687638008123e-14,
+  "raw_prefills": 1920,
+  "triplets": 640
+}

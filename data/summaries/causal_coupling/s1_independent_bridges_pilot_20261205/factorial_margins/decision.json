@@ -1,0 +1,1342 @@
+{
+  "design": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+  "ordered_all_three_maps": {
+    "answer_only_oracle": {
+      "both": 0,
+      "early": 0,
+      "late": 0
+    },
+    "attention": {
+      "both": 28,
+      "early": 28,
+      "late": 28
+    },
+    "full": {
+      "both": 6,
+      "early": 8,
+      "late": 25
+    },
+    "jpp": {
+      "both": 6,
+      "early": 7,
+      "late": 26
+    },
+    "logit": {
+      "both": 7,
+      "early": 8,
+      "late": 25
+    },
+    "part_31_final": {
+      "both": 0,
+      "early": 0,
+      "late": 0
+    },
+    "part_31_source": {
+      "both": 0,
+      "early": 0,
+      "late": 0
+    },
+    "part_39_final": {
+      "both": 0,
+      "early": 28,
+      "late": 0
+    },
+    "part_39_source": {
+      "both": 0,
+      "early": 2,
+      "late": 2
+    },
+    "part_47_final": {
+      "both": 26,
+      "early": 28,
+      "late": 26
+    },
+    "part_47_source": {
+      "both": 0,
+      "early": 0,
+      "late": 0
+    },
+    "part_55_final": {
+      "both": 28,
+      "early": 28,
+      "late": 28
+    },
+    "part_55_source": {
+      "both": 0,
+      "early": 14,
+      "late": 0
+    },
+    "public": {
+      "both": 28,
+      "early": 28,
+      "late": 28
+    },
+    "shuffled": {
+      "both": 0,
+      "early": 0,
+      "late": 0
+    }
+  },
+  "summaries": [
+    {
+      "all_signed": 0,
+      "arm": "answer_only_oracle",
+      "average_contrast": 0.0,
+      "average_share": 0.0,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "answer_only_oracle",
+      "average_contrast": 0.0,
+      "average_share": 0.0,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "answer_only_oracle",
+      "average_contrast": 0.0,
+      "average_share": 0.0,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "attention",
+      "average_contrast": 23.4512215498965,
+      "average_share": 0.9711475961712229,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        21.659709846400734,
+        25.29106993171206
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "attention",
+      "average_contrast": 24.75071426050767,
+      "average_share": 0.9733695723868092,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        22.91400185185936,
+        26.552866295154562
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "attention",
+      "average_contrast": 24.985217609449656,
+      "average_share": 0.9707354140567116,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        23.275292976717058,
+        26.729952012570234
+      ]
+    },
+    {
+      "all_signed": 4,
+      "arm": "full",
+      "average_contrast": 0.08677223385967567,
+      "average_share": 0.5501223754565833,
+      "map": 0,
+      "ordered": 11,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.07246021485366258,
+        0.10254944148076635
+      ]
+    },
+    {
+      "all_signed": 3,
+      "arm": "full",
+      "average_contrast": 0.09155587232949484,
+      "average_share": 0.5349801981228277,
+      "map": 1,
+      "ordered": 12,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.0761540322429594,
+        0.10919760016961726
+      ]
+    },
+    {
+      "all_signed": 5,
+      "arm": "full",
+      "average_contrast": 0.0896406799583286,
+      "average_share": 0.5629895389631565,
+      "map": 2,
+      "ordered": 13,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.074669347811647,
+        0.10602943060949668
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "jpp",
+      "average_contrast": 0.3061038396720375,
+      "average_share": 0.3365964624363804,
+      "map": 0,
+      "ordered": 7,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.24924999492775116,
+        0.36715773580861943
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "jpp",
+      "average_contrast": 0.3038326648197004,
+      "average_share": 0.33544323431853734,
+      "map": 1,
+      "ordered": 7,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.24826066910422273,
+        0.3622495542612991
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "jpp",
+      "average_contrast": 0.30916493918214527,
+      "average_share": 0.33901400720942093,
+      "map": 2,
+      "ordered": 7,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.2545110575056502,
+        0.36648207225703766
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "logit",
+      "average_contrast": 0.11079715578151601,
+      "average_share": 0.3537757187679248,
+      "map": 0,
+      "ordered": 9,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.08622357781111663,
+        0.13722944379717641
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "logit",
+      "average_contrast": 0.11267396408532347,
+      "average_share": 0.35796371254834053,
+      "map": 1,
+      "ordered": 8,
+      "positive": 27,
+      "role": 1,
+      "world_95": [
+        0.08839654764825744,
+        0.13749005142599344
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "logit",
+      "average_contrast": 0.11503322435809034,
+      "average_share": 0.3713593415170422,
+      "map": 2,
+      "ordered": 10,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.09182366509921848,
+        0.14012840114799993
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.5852088964537344,
+      "average_share": 0.4227932580647176,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.7149191817384076,
+        -0.4505188028766795
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.5843299758731515,
+      "average_share": 0.4333284271432763,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.7135375618721155,
+        -0.4510843330104855
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.5904847745721481,
+      "average_share": 0.44333888815494743,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.7226524994227559,
+        -0.4538914402620795
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.2799429419401055,
+      "average_share": 0.30826366845892234,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.36291197526092916,
+        -0.19793260614835018
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.279213608859953,
+      "average_share": 0.3021924637324608,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.36115122243163816,
+        -0.19794470947931647
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.2810625337046347,
+      "average_share": 0.3137333470786207,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.36385940707281844,
+        -0.19896928384297233
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "part_39_final",
+      "average_contrast": 4.009904929216892,
+      "average_share": 0.9492337079129947,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        3.5366545911767933,
+        4.445071072965585
+      ]
+    },
+    {
+      "all_signed": 26,
+      "arm": "part_39_final",
+      "average_contrast": 4.029138111114944,
+      "average_share": 0.9488343141329197,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        3.5582358582811997,
+        4.456636402853087
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "part_39_final",
+      "average_contrast": 3.9993780411707016,
+      "average_share": 0.9470566646059293,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        3.5575807071748438,
+        4.411084731213655
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "part_39_source",
+      "average_contrast": 0.4054626281696141,
+      "average_share": 0.3072138919477166,
+      "map": 0,
+      "ordered": 5,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.3366639009070911,
+        0.47643916924927737
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "part_39_source",
+      "average_contrast": 0.4032929243334236,
+      "average_share": 0.33450180787826395,
+      "map": 1,
+      "ordered": 7,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.33637068097807893,
+        0.4707862407705977
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_39_source",
+      "average_contrast": 0.40650546370998786,
+      "average_share": 0.3014509067057109,
+      "map": 2,
+      "ordered": 2,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.34045355933285804,
+        0.47316314486059274
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "part_47_final",
+      "average_contrast": 10.191850280312494,
+      "average_share": 0.9694037946526296,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        9.281843458990615,
+        11.113442473642845
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "part_47_final",
+      "average_contrast": 10.597404854569868,
+      "average_share": 0.970423553819584,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        9.704863834418832,
+        11.498251026686338
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "part_47_final",
+      "average_contrast": 10.633415703272691,
+      "average_share": 0.9693898191985925,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        9.760165058481231,
+        11.504653172387371
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.41072222435901085,
+      "average_share": 0.5410143818041385,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.4985426144123913,
+        -0.320472470744488
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.4118335030516579,
+      "average_share": 0.5207705654215793,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.4999554250862232,
+        -0.3219590933426142
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.4128587568707442,
+      "average_share": 0.5305870266923456,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -0.5009933994496698,
+        -0.3211024202426185
+      ]
+    },
+    {
+      "all_signed": 25,
+      "arm": "part_55_final",
+      "average_contrast": 9.390495233315564,
+      "average_share": 0.9190516417866893,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        8.56454953946701,
+        10.209168216321556
+      ]
+    },
+    {
+      "all_signed": 25,
+      "arm": "part_55_final",
+      "average_contrast": 10.270994545069744,
+      "average_share": 0.9364396583897534,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        9.358216419958755,
+        11.138969798413354
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "part_55_final",
+      "average_contrast": 10.487158623893228,
+      "average_share": 0.934228213762584,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        9.635616268106334,
+        11.358418891902726
+      ]
+    },
+    {
+      "all_signed": 5,
+      "arm": "part_55_source",
+      "average_contrast": 0.7293825416347852,
+      "average_share": 0.6018614082398973,
+      "map": 0,
+      "ordered": 16,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.6379981412394735,
+        0.8298849229576508
+      ]
+    },
+    {
+      "all_signed": 6,
+      "arm": "part_55_source",
+      "average_contrast": 0.7252609132044495,
+      "average_share": 0.6010657625382008,
+      "map": 1,
+      "ordered": 16,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.6282003478104375,
+        0.8299923407540277
+      ]
+    },
+    {
+      "all_signed": 4,
+      "arm": "part_55_source",
+      "average_contrast": 0.7431658425505743,
+      "average_share": 0.61122418880534,
+      "map": 2,
+      "ordered": 17,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        0.6509794527164594,
+        0.8452686136115847
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 1,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -5.591597461646768,
+      "average_share": 0.7499970248621555,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -6.1510488406502795,
+        -5.0500116786921785
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -5.863853008576323,
+      "average_share": 0.7550398685206418,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -6.448670206649305,
+        -5.299949934903459
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -5.906582292311606,
+      "average_share": 0.7634038790723725,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 1,
+      "world_95": [
+        -6.524713666959102,
+        -5.3032587111939264
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "answer_only_oracle",
+      "average_contrast": 0.0,
+      "average_share": 0.0,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "answer_only_oracle",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "answer_only_oracle",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "attention",
+      "average_contrast": 14.655566906035915,
+      "average_share": 0.9488527182123869,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        13.489356812783134,
+        15.779144057820947
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "attention",
+      "average_contrast": 18.244794862269497,
+      "average_share": 0.9646682153977706,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        16.909335921589587,
+        19.63902977363437
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "attention",
+      "average_contrast": 17.986722313296916,
+      "average_share": 0.965393366303119,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        16.659924795285402,
+        19.295370644263684
+      ]
+    },
+    {
+      "all_signed": 13,
+      "arm": "full",
+      "average_contrast": 0.16675293507279149,
+      "average_share": 0.8102015777388267,
+      "map": 0,
+      "ordered": 25,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.13841164945331458,
+        0.19624561611292737
+      ]
+    },
+    {
+      "all_signed": 18,
+      "arm": "full",
+      "average_contrast": 0.18368904708247172,
+      "average_share": 0.824033155604738,
+      "map": 1,
+      "ordered": 25,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.15445270425311786,
+        0.21259915688182787
+      ]
+    },
+    {
+      "all_signed": 15,
+      "arm": "full",
+      "average_contrast": 0.1876992416433466,
+      "average_share": 0.8682051881943986,
+      "map": 2,
+      "ordered": 26,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.16433776452687393,
+        0.21399175138876686
+      ]
+    },
+    {
+      "all_signed": 14,
+      "arm": "jpp",
+      "average_contrast": 2.298838940049921,
+      "average_share": 0.90937904090225,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.9257672135185981,
+        2.708801978507212
+      ]
+    },
+    {
+      "all_signed": 15,
+      "arm": "jpp",
+      "average_contrast": 2.3175072089901994,
+      "average_share": 0.8905375035072967,
+      "map": 1,
+      "ordered": 27,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.8654290869565948,
+        2.794363834735538
+      ]
+    },
+    {
+      "all_signed": 20,
+      "arm": "jpp",
+      "average_contrast": 2.8213826415262053,
+      "average_share": 0.9282121753514817,
+      "map": 2,
+      "ordered": 27,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        2.3501596924183623,
+        3.3178629066063356
+      ]
+    },
+    {
+      "all_signed": 13,
+      "arm": "logit",
+      "average_contrast": 1.6123526213424546,
+      "average_share": 0.9177516664821069,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.3638986735671226,
+        1.8724196006943066
+      ]
+    },
+    {
+      "all_signed": 12,
+      "arm": "logit",
+      "average_contrast": 1.636671366835279,
+      "average_share": 0.8775537010459266,
+      "map": 1,
+      "ordered": 26,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.322599956809011,
+        1.962470421677322
+      ]
+    },
+    {
+      "all_signed": 19,
+      "arm": "logit",
+      "average_contrast": 1.9188821835975562,
+      "average_share": 0.9126021064797591,
+      "map": 2,
+      "ordered": 27,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.63703016962723,
+        2.2108654220322412
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.06637315391320113,
+      "average_share": 0.04362187229957874,
+      "map": 0,
+      "ordered": 0,
+      "positive": 2,
+      "role": 2,
+      "world_95": [
+        -0.09287389966180191,
+        -0.04173911823070622
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.06514436630922651,
+      "average_share": 0.04322245308197418,
+      "map": 1,
+      "ordered": 0,
+      "positive": 4,
+      "role": 2,
+      "world_95": [
+        -0.09139344690781213,
+        -0.04130639546433072
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_final",
+      "average_contrast": -0.06698195307594206,
+      "average_share": 0.055103418597313755,
+      "map": 2,
+      "ordered": 0,
+      "positive": 1,
+      "role": 2,
+      "world_95": [
+        -0.09397616344720909,
+        -0.0420786060788309
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.09049343035769371,
+      "average_share": 0.033234602148681715,
+      "map": 0,
+      "ordered": 0,
+      "positive": 6,
+      "role": 2,
+      "world_95": [
+        -0.138147538377491,
+        -0.04883085228666198
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.09854864804983839,
+      "average_share": 0.04444231056084886,
+      "map": 1,
+      "ordered": 0,
+      "positive": 5,
+      "role": 2,
+      "world_95": [
+        -0.1497825773145597,
+        -0.052979598858858445
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_31_source",
+      "average_contrast": -0.09629472516959939,
+      "average_share": 0.03509314916954524,
+      "map": 2,
+      "ordered": 0,
+      "positive": 8,
+      "role": 2,
+      "world_95": [
+        -0.14580946675232365,
+        -0.05241549471169133
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_39_final",
+      "average_contrast": -0.09820378309161759,
+      "average_share": 0.22824366356766923,
+      "map": 0,
+      "ordered": 2,
+      "positive": 11,
+      "role": 2,
+      "world_95": [
+        -0.17021571316841272,
+        -0.03044789748532967
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_39_final",
+      "average_contrast": -0.3653507242772549,
+      "average_share": 0.3479147329282964,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -0.4589602449492197,
+        -0.2756555252218851
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_39_final",
+      "average_contrast": -0.29009637547505124,
+      "average_share": 0.379059409703042,
+      "map": 2,
+      "ordered": 0,
+      "positive": 5,
+      "role": 2,
+      "world_95": [
+        -0.3882164051047281,
+        -0.1946500794184073
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "part_39_source",
+      "average_contrast": 0.1334318276936577,
+      "average_share": 0.27658443714288555,
+      "map": 0,
+      "ordered": 3,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.09268687591510645,
+        0.17791357848281683
+      ]
+    },
+    {
+      "all_signed": 1,
+      "arm": "part_39_source",
+      "average_contrast": 0.15678094765516895,
+      "average_share": 0.3181253302812646,
+      "map": 1,
+      "ordered": 5,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.110986578412662,
+        0.20717205862956098
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_39_source",
+      "average_contrast": 0.1513019264741407,
+      "average_share": 0.300169278805916,
+      "map": 2,
+      "ordered": 4,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        0.10571101318702861,
+        0.20004346293988512
+      ]
+    },
+    {
+      "all_signed": 19,
+      "arm": "part_47_final",
+      "average_contrast": 7.051681288073834,
+      "average_share": 0.8660693017784429,
+      "map": 0,
+      "ordered": 26,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        6.038509388761687,
+        8.024472373529036
+      ]
+    },
+    {
+      "all_signed": 25,
+      "arm": "part_47_final",
+      "average_contrast": 8.417286323640427,
+      "average_share": 0.8960643309072838,
+      "map": 1,
+      "ordered": 27,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        7.382467343914254,
+        9.41379643182115
+      ]
+    },
+    {
+      "all_signed": 24,
+      "arm": "part_47_final",
+      "average_contrast": 8.20101387132236,
+      "average_share": 0.8898318868122094,
+      "map": 2,
+      "ordered": 26,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        7.191907116366639,
+        9.188733702971986
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.5115048460326685,
+      "average_share": 0.4010376842118868,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -0.6894270247734776,
+        -0.3448869932600199
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.5776136746694566,
+      "average_share": 0.4062528234197597,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -0.7723360411613507,
+        -0.39495502791504156
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_47_source",
+      "average_contrast": -0.5647185898355744,
+      "average_share": 0.3880860559199642,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -0.7536436202188657,
+        -0.38536668296286253
+      ]
+    },
+    {
+      "all_signed": 25,
+      "arm": "part_55_final",
+      "average_contrast": 8.188205759645198,
+      "average_share": 0.9333101508922296,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        7.489732969031471,
+        8.83048514577611
+      ]
+    },
+    {
+      "all_signed": 27,
+      "arm": "part_55_final",
+      "average_contrast": 10.75068410518124,
+      "average_share": 0.9561809757873638,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        9.964829879755342,
+        11.541870233445147
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "part_55_final",
+      "average_contrast": 10.595675874838578,
+      "average_share": 0.9632049912308659,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        9.797530964109985,
+        11.414576390507245
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_55_source",
+      "average_contrast": 0.04882324401840924,
+      "average_share": 0.09312798558469128,
+      "map": 0,
+      "ordered": 0,
+      "positive": 24,
+      "role": 2,
+      "world_95": [
+        0.02441309198837828,
+        0.07250159704161017
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_55_source",
+      "average_contrast": 0.026700899098437387,
+      "average_share": 0.06713037104682854,
+      "map": 1,
+      "ordered": 1,
+      "positive": 19,
+      "role": 2,
+      "world_95": [
+        -0.0006449549782215572,
+        0.056414408394489066
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "part_55_source",
+      "average_contrast": 0.056822284217999876,
+      "average_share": 0.12336338662042985,
+      "map": 2,
+      "ordered": 0,
+      "positive": 22,
+      "role": 2,
+      "world_95": [
+        0.03017614227428208,
+        0.08480344072060053
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 0,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 1,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 28,
+      "arm": "public",
+      "average_contrast": 1.0,
+      "average_share": 1.0,
+      "map": 2,
+      "ordered": 28,
+      "positive": 28,
+      "role": 2,
+      "world_95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -4.506256407833299,
+      "average_share": 0.8732221091671869,
+      "map": 0,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -4.904377509330312,
+        -4.1007947473295445
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -4.535774763132035,
+      "average_share": 0.8806064973301267,
+      "map": 1,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -5.020081724034371,
+        -4.075431103320554
+      ]
+    },
+    {
+      "all_signed": 0,
+      "arm": "shuffled",
+      "average_contrast": -4.5597118500859235,
+      "average_share": 0.8506064108406909,
+      "map": 2,
+      "ordered": 0,
+      "positive": 0,
+      "role": 2,
+      "world_95": [
+        -4.999735818925757,
+        -4.118447646609666
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+assay: slot_interchange
+batch_size: 6
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: fa305e8e2b94e23c389f4cfbdd0d046bd9363cd15aa3fd4a0246fb51840b4ac6
+evidence_layer: 24
+layer: 32
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  lens_filename: qwen3.6-27b/lens.pt
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+  lens_size_bytes: 6606048507
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-05-v1-named-slot-interchange.md
+positive_layer: 56
+random_seed: 2026125020
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-05-v1-route-slots-interchange.md
+representation: explicit_route_sets
+schedules: 2
+seed: 2026125021

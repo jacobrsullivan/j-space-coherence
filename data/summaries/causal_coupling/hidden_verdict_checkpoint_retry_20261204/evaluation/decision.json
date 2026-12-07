@@ -1,0 +1,39 @@
+{
+  "both_hidden_classes_above_floor": false,
+  "hidden": {
+    "No": {
+      "assigned": 150,
+      "correct_27b": 138,
+      "correct_9b": 27,
+      "gain_9b_minus_27b": -0.74,
+      "only_27b": 111,
+      "only_9b": 0,
+      "paired_world_95": [
+        -0.815068493150685,
+        -0.660377358490566
+      ],
+      "schedules": [
+        -0.6883116883116883,
+        -0.7945205479452054
+      ]
+    },
+    "Unknown": {
+      "assigned": 106,
+      "correct_27b": 105,
+      "correct_9b": 81,
+      "gain_9b_minus_27b": -0.22641509433962265,
+      "only_27b": 25,
+      "only_9b": 1,
+      "paired_world_95": [
+        -0.3274336283185841,
+        -0.12745098039215685
+      ],
+      "schedules": [
+        -0.29411764705882354,
+        -0.16363636363636364
+      ]
+    }
+  },
+  "matched_prompts": 256,
+  "worlds": 32
+}

@@ -1,0 +1,10 @@
+study_id,model,regime_or_contrast,primary_result,comparator_result,effect_estimate,ci_95_or_p
+generated_lookup_order_20261204,Qwen3.6-27B,Overt lookup order (pilot + rep),Active-Last: 64/64 & 64/64,Active-First: 37/64 & 26/64,+27/64 & +38/64,p=7.451e-09
+lookup_policy_baselines_20261204,Qwen3.6-27B,Direct (384 calls) vs Active-Last (512) vs Sentinel,Direct: 64/64 (-25% calls),Active-Last: 64/64; Sentinel: 53/64,0.0000,exact 64/64 parity
+lookup_order_checkpoint_20261204,Qwen3.5-9B,Overt lookup order + Direct policy (9B),Active-Last: 63/64; Direct: 63/64,Active-First: 1/64; Sentinel: 3/64,+0.9688,p=2.168e-19
+route_presentation_factorial_20261204,Qwen3.6-27B,2x2 demo x current format (sets vs tables),sets/sets: 138/150; tables/sets: 146/150,sets/tables: 45/150; tables/tables: 3/150,+0.9533,"[0.9073, 0.9870]"
+hidden_verdict_checkpoint_retry_20261204,27B vs 9B,Matched set-format hidden verdicts,"27B No=138/150, Unk=105/106","9B No=27/150, Unk=81/106",-0.7400 (No),"[-0.8151, -0.6604]"
+s2_native_thinking_pilot_20261206_retry1,Qwen3.6-27B,Truncated <think> single-span edit,alternate_target=28/64,sham=0/64; random=0/64,+0.4375,"[0.3594, 0.5156]"
+s2_consistent_thoughts_20261206,Qwen3.6-27B,Route 1 all-mentions vs selected-only <think> edit,R1 all=26/26 (R2 single=26/26),R1 selected_only=1/26; random=0/26,+0.7812,"[0.5938, 0.9375]"
+s2_thought_probability_closure_20261206,Qwen3.6-27B,Exact Frechet/LP triple bounds on <think> edits,all_mentions: 0/12 LP violations (0/12 greedy),selected_only: 6/12 LP violations (10/12 greedy),r_min=0.0401,"[0.0095, 0.0785] violation shift"
+s2_two_branch_factorial_pilot_20261206,Qwen3.6-27B,Silent 2x2x2 value-pair natural gate,natural_support=2/8 worlds,8/8 exact fork invariance on first branch,0.2500,closed at natural gate (<5/8)

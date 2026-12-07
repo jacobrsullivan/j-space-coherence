@@ -1,0 +1,46 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "answers.parquet": {
+      "sha256": "ea40dc5d4d876a6788a00308bfa9380811b84fa3401616f7dbf41759f7077a37",
+      "size_bytes": 32463
+    },
+    "assignments.json": {
+      "sha256": "3a9019502e75ba84fe0ebee05d2195f490532199acc963e7e6cb0d0943043be8",
+      "size_bytes": 123925
+    },
+    "capture.json": {
+      "sha256": "10d8d1c2983c67cefb4457f78cdab860a4ccc0d0671a373c8a8433cadabd596c",
+      "size_bytes": 1680
+    },
+    "sha256sums.txt": {
+      "sha256": "7ad8ce4224b8aed57e8b1682619204e7135edc85c0318be8769e750e2f4492cf",
+      "size_bytes": 365
+    }
+  },
+  "completed_at_utc": "2026-12-05T01:04:48.935497+00:00",
+  "dataset_id": "hidden_verdict_checkpoint_v1",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A40",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 45490
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "none_behavior_only_screen",
+  "lens_repo": "none_behavior_only_screen",
+  "lens_revision_sha": "none_behavior_only_screen",
+  "lens_sha256": "none_behavior_only_screen",
+  "model_repo": "Qwen/Qwen3.5-9B",
+  "model_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "paper": "2026_causal_coupling",
+  "run_id": "hidden_verdict_checkpoint_retry_20261204",
+  "started_at_utc": "2026-12-05T01:02:54.611455+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.5-9B",
+  "tokenizer_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+}

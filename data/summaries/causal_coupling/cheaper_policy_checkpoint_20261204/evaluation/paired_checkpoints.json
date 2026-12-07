@@ -1,0 +1,82 @@
+{
+  "active": {
+    "assigned": 384,
+    "complete_large": 64,
+    "complete_small": 63,
+    "gain_small_minus_large": -0.015625,
+    "same_input": 384,
+    "schedule_95": [
+      -0.06535072352005794,
+      0.034100723520057934
+    ],
+    "schedule_effects": [
+      -0.0625,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "three_maps_large": 64,
+    "three_maps_small": 63,
+    "worlds": 64
+  },
+  "active_last": {
+    "assigned": 384,
+    "complete_large": 64,
+    "complete_small": 63,
+    "gain_small_minus_large": -0.015625,
+    "same_input": 384,
+    "schedule_95": [
+      -0.06535072352005794,
+      0.034100723520057934
+    ],
+    "schedule_effects": [
+      0.0,
+      -0.0625,
+      0.0,
+      0.0
+    ],
+    "three_maps_large": 64,
+    "three_maps_small": 63,
+    "worlds": 64
+  },
+  "direct": {
+    "assigned": 384,
+    "complete_large": 64,
+    "complete_small": 63,
+    "gain_small_minus_large": -0.015625,
+    "same_input": 384,
+    "schedule_95": [
+      -0.06535072352005794,
+      0.034100723520057934
+    ],
+    "schedule_effects": [
+      -0.0625,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "three_maps_large": 64,
+    "three_maps_small": 63,
+    "worlds": 64
+  },
+  "sentinel": {
+    "assigned": 384,
+    "complete_large": 53,
+    "complete_small": 3,
+    "gain_small_minus_large": -0.78125,
+    "same_input": 384,
+    "schedule_95": [
+      -1.0443737963936572,
+      -0.5181262036063428
+    ],
+    "schedule_effects": [
+      -0.875,
+      -0.5625,
+      -0.75,
+      -0.9375
+    ],
+    "three_maps_large": 53,
+    "three_maps_small": 3,
+    "worlds": 64
+  }
+}

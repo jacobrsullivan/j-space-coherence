@@ -1,0 +1,175 @@
+{
+  "assigned": 8,
+  "natural_ceiling": 2,
+  "natural_value_comparison": {
+    "s2_dev_eval_b00_021": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.026086352136660627
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b00_025": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.0410490127351045
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b00_033": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.025149011232693495
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b00_037": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.02724170053316947
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b01_020": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.04187720785374616
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b01_029": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.027776305910665107
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b01_033": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.03537276577466135
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    },
+    "s2_dev_eval_b01_036": {
+      "defined_relative": [
+        8,
+        8
+      ],
+      "first_exact": 8,
+      "identical_across_forks": [
+        8,
+        8
+      ],
+      "median_relative": [
+        0.0,
+        0.04983375776190512
+      ],
+      "second_diff_with_exact_first": 8,
+      "second_exact": 0
+    }
+  },
+  "parity": true,
+  "performed": false,
+  "provenance": {
+    "design": "92e2b83c720923556964a974956e86016b2da5d7f03b8e8611a31d715791b099",
+    "events": "fe42fe40a8b1cae535e2ced53a0edcf162f049fdd21b1287bf82b90c1333bee8",
+    "joint_control": "520e1a6d7b207ce26b02f9b60e03bba8bb13fa7ae418d2ac48b9863cf05f313d",
+    "joint_orientation": "759b26f12bbc717493493c23bd86e73b4c3d70010556f254e00075d86d0b0f68",
+    "mass_recorder": "6cb0ac2ce42fc278f3298717062d135973c66f7d78d5ebcdb44196b8df4a21ed",
+    "prior": "e9dc7c2b8d5073b2d471557a42db96333962834ab3832a96ebec905b3310d50b",
+    "runner": "988020918ff9b560a50666e30fcc24de2168ab0c7c92ee16eee0ac6d24723a28",
+    "source_checkpoints": {
+      "s2_dev_eval_b00_021": "dacdb5ff07a058a1a4b8c73836b389289c912c80e4ca558fc21619d9b034530b",
+      "s2_dev_eval_b00_025": "5fc3f921e1ced693d1f7f44f354f5e3f780de80471bee68c10b3e23ad83e1b8d",
+      "s2_dev_eval_b00_033": "b1b14125e8bd1cab1cb305946f17d87c447cf2329720c18d299dfef4c17b1e8b",
+      "s2_dev_eval_b00_037": "846376a114220c3b059aea88fbca04c04d1059d082452de592fa0f740b53ce18",
+      "s2_dev_eval_b01_020": "24b670c973dcb4843543f9aa4c5ea3a05d70e1536712f4aaff717ee677d26158",
+      "s2_dev_eval_b01_029": "1b0d0de6318d1f2b95ceaa21494c69211995bf337de7d029bb169e54ca13ca58",
+      "s2_dev_eval_b01_033": "d1877f9fb48c695e5b9898b18236f056181f0a4f912ac46de5ce7b05ccfd5609",
+      "s2_dev_eval_b01_036": "c9dcd075d41ad8bad6a798dab109670d6534cbb5376fbfb7b93a700d0cec4f36"
+    },
+    "textual_value_recorder": "609f378243d24e5cf2299e80a95d7c81b7a05b0fa66631d50523515dbb7306cc"
+  },
+  "qualified": false,
+  "support": {
+    "s2_dev_eval_b00_021": false,
+    "s2_dev_eval_b00_025": false,
+    "s2_dev_eval_b00_033": true,
+    "s2_dev_eval_b00_037": false,
+    "s2_dev_eval_b01_020": true,
+    "s2_dev_eval_b01_029": false,
+    "s2_dev_eval_b01_033": false,
+    "s2_dev_eval_b01_036": false
+  }
+}

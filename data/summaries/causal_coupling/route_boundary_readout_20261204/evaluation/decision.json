@@ -1,0 +1,184 @@
+{
+  "identity": {
+    "final_state": 4096,
+    "raw_token": 4096,
+    "semantic_token": 4096
+  },
+  "pass_gate": false,
+  "readers": {
+    "jpp_slot": {
+      "divergent": 640,
+      "divergent_correct": 17,
+      "equal": 14,
+      "hidden": 512,
+      "hidden_correct": 68,
+      "hidden_false_commitments": {
+        "a": 72,
+        "b": 14
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.08614866985089957,
+          "b": 0.5555977060263001
+        },
+        "True": {
+          "a": 0.10392447166189564,
+          "b": 0.5775404301344101
+        }
+      },
+      "over_final_only": {
+        "gain": 0.003125,
+        "schedules": [
+          0.01875,
+          -0.01875,
+          0.0,
+          0.0125
+        ],
+        "world_95": [
+          -0.015625,
+          0.021914062500000147
+        ]
+      },
+      "over_shuffled": {
+        "gain": 0.025,
+        "schedules": [
+          0.04375,
+          0.0125,
+          0.03125,
+          0.0125
+        ],
+        "world_95": [
+          0.009375,
+          0.04222656250000015
+        ]
+      },
+      "pass_gate": false,
+      "printed_controls": {
+        "copy_last_assigned": 2048,
+        "copy_last_correct": 272,
+        "distinct_last_assigned": 1776,
+        "distinct_last_correct": 126,
+        "source_correct": 1,
+        "source_pairs": 256,
+        "wrong_last_copies": 211
+      }
+    },
+    "jpp_slot_shuffled": {
+      "divergent": 640,
+      "divergent_correct": 1,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 10,
+      "hidden_false_commitments": {
+        "a": 72,
+        "b": 21
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.06302622925085383,
+          "b": 0.05643988476013094
+        },
+        "True": {
+          "a": 0.06272835591523022,
+          "b": 0.06688655372653675
+        }
+      },
+      "printed_controls": {
+        "copy_last_assigned": 2048,
+        "copy_last_correct": 272,
+        "distinct_last_assigned": 1776,
+        "distinct_last_correct": 110,
+        "source_correct": 0,
+        "source_pairs": 256,
+        "wrong_last_copies": 37
+      }
+    },
+    "residual": {
+      "divergent": 640,
+      "divergent_correct": 154,
+      "equal": 103,
+      "hidden": 512,
+      "hidden_correct": 291,
+      "hidden_false_commitments": {
+        "a": 5,
+        "b": 0
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.3423314595807895,
+          "b": 0.9464702376673901
+        },
+        "True": {
+          "a": 0.32552506593695235,
+          "b": 0.9576320835036565
+        }
+      },
+      "over_final_only": {
+        "gain": -0.1140625,
+        "schedules": [
+          -0.075,
+          -0.0125,
+          -0.2,
+          -0.16875
+        ],
+        "world_95": [
+          -0.18125000000000002,
+          -0.0515625
+        ]
+      },
+      "over_shuffled": {
+        "gain": 0.240625,
+        "schedules": [
+          0.24375,
+          0.30625,
+          0.24375,
+          0.16875
+        ],
+        "world_95": [
+          0.1905859375,
+          0.290625
+        ]
+      },
+      "pass_gate": false,
+      "printed_controls": {
+        "copy_last_assigned": 2048,
+        "copy_last_correct": 272,
+        "distinct_last_assigned": 1776,
+        "distinct_last_correct": 503,
+        "source_correct": 15,
+        "source_pairs": 256,
+        "wrong_last_copies": 74
+      }
+    },
+    "residual_shuffled": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 8,
+      "hidden_false_commitments": {
+        "a": 6,
+        "b": 0
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.04529224600863374,
+          "b": 0.023563200208197955
+        },
+        "True": {
+          "a": 0.049623251460454584,
+          "b": 0.019948182626143042
+        }
+      },
+      "printed_controls": {
+        "copy_last_assigned": 2048,
+        "copy_last_correct": 272,
+        "distinct_last_assigned": 1776,
+        "distinct_last_correct": 91,
+        "source_correct": 0,
+        "source_pairs": 256,
+        "wrong_last_copies": 148
+      }
+    }
+  }
+}

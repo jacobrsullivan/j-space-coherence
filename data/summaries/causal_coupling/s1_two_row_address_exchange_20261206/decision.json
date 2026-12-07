@@ -1,0 +1,34 @@
+{
+  "both_maps": 0,
+  "cases": 128,
+  "complete": 0,
+  "edges": {
+    "random": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "unrelated": {
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "hits": {
+    "anchor": 1,
+    "invariant": 0,
+    "primary": 0,
+    "random": 0,
+    "sham": 0,
+    "unrelated": 0
+  },
+  "order": 96,
+  "positive": 127,
+  "qualified": false,
+  "support": 120,
+  "valid": 119
+}

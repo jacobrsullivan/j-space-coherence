@@ -1,0 +1,8 @@
+{
+  "assigned_prompts": 4096,
+  "eligible": [],
+  "frozen_heads": 10,
+  "matched_heading_pairs": 2048,
+  "natural_gate": true,
+  "readers": 7
+}

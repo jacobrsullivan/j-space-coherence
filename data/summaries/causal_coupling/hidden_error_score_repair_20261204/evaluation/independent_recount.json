@@ -1,0 +1,10 @@
+{
+  "arms": 6,
+  "assigned_inputs": 672,
+  "identity_rows": 2176,
+  "matched_norms": 2016,
+  "model_observations": 4032,
+  "triggered_below_zero": 464,
+  "triggers": 464,
+  "verified_gate": false
+}

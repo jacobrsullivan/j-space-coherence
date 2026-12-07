@@ -1,0 +1,88 @@
+{
+  "all_six": {
+    "both_roles": 390,
+    "direct": 444,
+    "errors": 160,
+    "gain": 0.13605468749999994,
+    "nuisance": 0.7887500000000001,
+    "proposed": 0.9248046875,
+    "questions": 480,
+    "worlds": 40
+  },
+  "all_two": {
+    "both_roles": 132,
+    "direct": 121,
+    "errors": 85,
+    "gain": 0.00015686274509807419,
+    "nuisance": 0.9932549019607843,
+    "proposed": 0.9934117647058823,
+    "questions": 160,
+    "worlds": 40
+  },
+  "cases_sha256": "6e076d8530a21a19e55c1a8c222eff6bef349de74ec64bb05b3f4ba2e8934760",
+  "eight_world_subsets": {
+    "central95": [
+      0.0020500500500500204,
+      0.08806039136302292
+    ],
+    "draws": 5000,
+    "fraction_at_or_above_floor": 0.3532,
+    "fraction_at_or_below_local": 0.1728,
+    "local_gain": 0.021021021021021102,
+    "median": 0.04135737009544005,
+    "unique_sets": 5000
+  },
+  "parent": "1c1d51d1f0abe45c0af58ab4a65197f0b5e0982e5e0c63ab49493b6e67db4a0b",
+  "selected_four": {
+    "both_roles": 243,
+    "direct": 268,
+    "errors": 137,
+    "gain": 0.042160264847831974,
+    "nuisance": 0.8488692114395119,
+    "proposed": 0.8910294762873439,
+    "questions": 320,
+    "worlds": 40
+  },
+  "selected_six": {
+    "both_roles": 263,
+    "direct": 291,
+    "errors": 137,
+    "gain": 0.09002433090024331,
+    "nuisance": 0.8467552151888637,
+    "proposed": 0.936779546089107,
+    "questions": 320,
+    "worlds": 40
+  },
+  "six_minus_four": {
+    "accuracy": {
+      "point": 0.071875,
+      "world_95": [
+        0.03125,
+        0.11875
+      ]
+    },
+    "auc": {
+      "point": 0.045750069801763105,
+      "valid_draws": 5000,
+      "world_95": [
+        0.01850711944318666,
+        0.07825804040426805
+      ]
+    },
+    "both_roles": {
+      "point": 0.0625,
+      "world_95": [
+        0.021875,
+        0.109375
+      ]
+    },
+    "incremental_auc": {
+      "point": 0.047864066052411336,
+      "valid_draws": 5000,
+      "world_95": [
+        0.015590191392652854,
+        0.0864465799153117
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+assay: s3_receiver_map
+batch_size: 3
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 86d3375c497741ccc880b625eef61be28d738f77b1ab917d3f5013efe7a284d5
+layer: 40
+max_tokens: 1024
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  lens_filename: qwen3.6-27b/lens.pt
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+  lens_size_bytes: 6606048507
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-05-v1-s3-receiver-map-causal-test.md
+random_seed: 2026125181
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-05-v1-s3-receiver-map-pilot.md
+seed: 2026125181
+weights: results/summaries/s3_receiver_map_fit_20261205/weights.npz
+weights_sha256: 0d0efd5b57b674aa109bf7440973f3be8d7c435a6817329cd5fbaf942f681b1b

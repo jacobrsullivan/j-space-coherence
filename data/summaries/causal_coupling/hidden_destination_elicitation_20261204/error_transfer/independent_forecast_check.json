@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "both",
+    "examples",
+    "list",
+    "original"
+  ],
+  "assigned_hidden_rows": 768,
+  "individual_fold_heads": 12,
+  "verified_pair_counts": 16
+}

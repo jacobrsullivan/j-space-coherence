@@ -1,0 +1,86 @@
+{
+  "decomposed_correct": 631,
+  "direct_correct": 431,
+  "policies": [
+    {
+      "probability_upfront_at_least_registered": 1.0,
+      "registered_calls": 640,
+      "registered_correct": 431,
+      "registered_tokens": 593920,
+      "upfront_calls": 640,
+      "upfront_expected_correct": 431.0,
+      "upfront_minus_registered_world_95": [
+        0.0,
+        0.0
+      ],
+      "upfront_one_call": 640,
+      "upfront_randomization_95_correct": [
+        431,
+        431
+      ],
+      "upfront_tokens": 593920,
+      "upfront_two_calls": 0
+    },
+    {
+      "probability_upfront_at_least_registered": 0.9999999967769848,
+      "registered_calls": 960,
+      "registered_correct": 497,
+      "registered_tokens": 876480,
+      "upfront_calls": 960,
+      "upfront_expected_correct": 531.0,
+      "upfront_minus_registered_world_95": [
+        0.0359375,
+        0.07109375
+      ],
+      "upfront_one_call": 320,
+      "upfront_randomization_95_correct": [
+        519,
+        543
+      ],
+      "upfront_tokens": 862080,
+      "upfront_two_calls": 320
+    },
+    {
+      "probability_upfront_at_least_registered": 1.0,
+      "registered_calls": 1280,
+      "registered_correct": 558,
+      "registered_tokens": 1159040,
+      "upfront_calls": 1280,
+      "upfront_expected_correct": 631.0,
+      "upfront_minus_registered_world_95": [
+        0.0921875,
+        0.134375
+      ],
+      "upfront_one_call": 0,
+      "upfront_randomization_95_correct": [
+        631,
+        631
+      ],
+      "upfront_tokens": 1130240,
+      "upfront_two_calls": 640
+    },
+    {
+      "probability_upfront_at_least_registered": 1.0,
+      "registered_calls": 1920,
+      "registered_correct": 631,
+      "registered_tokens": 1724160,
+      "upfront_calls": 1280,
+      "upfront_expected_correct": 631.0,
+      "upfront_minus_registered_world_95": [
+        0.0,
+        0.0
+      ],
+      "upfront_one_call": 0,
+      "upfront_randomization_95_correct": [
+        631,
+        631
+      ],
+      "upfront_tokens": 1130240,
+      "upfront_two_calls": 640
+    }
+  ],
+  "queries": 640,
+  "status": "Post hoc architectural comparator on the prospectively captured panel",
+  "symbolic_correct": 640,
+  "worlds": 160
+}

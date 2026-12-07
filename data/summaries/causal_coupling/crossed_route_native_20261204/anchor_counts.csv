@@ -1,0 +1,5 @@
+factor,challenge,assigned,correct,embedding_equal,donor_parity
+source_only,active_source,32,32,32,32
+source_only,sentinel,32,32,32,32
+table_only,active_source,32,32,32,32
+table_only,sentinel,32,32,32,32

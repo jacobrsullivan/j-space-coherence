@@ -1,0 +1,80 @@
+{
+  "correct_answers": 3063,
+  "expanded_freeze": "c7d60236778c2915ed07f55b7062c6f9f26b300b2b012740231ff7b9e68c7c75",
+  "full_agrees_semantic": 3072,
+  "model_answers": 3072,
+  "original_freeze": "e815e56166951f707f2a3adb766145e44150d342e27a01cb531e99bb97342d80",
+  "panels_sha256": "c7ba2f1ec5c8cf4788f8486efc6a8fcdb0ec6620b560a38d5e111ca5350dda4f",
+  "readouts": {
+    "expanded": {
+      "availability_pair": {
+        "assigned": 256,
+        "correct": 235,
+        "rate": 0.91796875,
+        "schedule_ci": [
+          0.88671875,
+          0.94921875
+        ],
+        "world_ci": [
+          0.8828125,
+          0.94921875
+        ]
+      },
+      "complete_pair": {
+        "assigned": 256,
+        "correct": 119,
+        "rate": 0.46484375,
+        "schedule_ci": [
+          0.3984375,
+          0.53515625
+        ],
+        "world_ci": [
+          0.40234375,
+          0.52734375
+        ]
+      },
+      "hidden_assigned": 256,
+      "hidden_false_commitments": 0,
+      "source_correct": 495,
+      "visible_assigned": 256,
+      "visible_correct": 123,
+      "visible_covered": 235
+    },
+    "original": {
+      "availability_pair": {
+        "assigned": 256,
+        "correct": 241,
+        "rate": 0.94140625,
+        "schedule_ci": [
+          0.9140625,
+          0.96875
+        ],
+        "world_ci": [
+          0.91015625,
+          0.96875
+        ]
+      },
+      "complete_pair": {
+        "assigned": 256,
+        "correct": 126,
+        "rate": 0.4921875,
+        "schedule_ci": [
+          0.421875,
+          0.5546875
+        ],
+        "world_ci": [
+          0.4296875,
+          0.55078125
+        ]
+      },
+      "hidden_assigned": 256,
+      "hidden_false_commitments": 0,
+      "source_correct": 494,
+      "visible_assigned": 256,
+      "visible_correct": 133,
+      "visible_covered": 241
+    }
+  },
+  "run_id": "matched_masks_20261204",
+  "worlds": 128
+}

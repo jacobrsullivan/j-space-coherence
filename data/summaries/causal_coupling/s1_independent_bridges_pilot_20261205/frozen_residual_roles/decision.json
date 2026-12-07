@@ -1,0 +1,342 @@
+{
+  "full": {
+    "arms": {
+      "attention": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 4,
+          "second_only": 2
+        },
+        "joint": 83,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.283203125,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.283203125
+          },
+          "2": {
+            "conditional": 0.4220610119047619,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.4220610119047619
+          }
+        }
+      },
+      "shuffled": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.023871527777777776,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.023871527777777776
+          },
+          "2": {
+            "conditional": 0.01171875,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.01171875
+          }
+        }
+      }
+    },
+    "qualified": false,
+    "shuffled_gain": 0.12351190476190475,
+    "world_95": [
+      0.07589285714285714,
+      0.17410714285714288
+    ]
+  },
+  "jpp": {
+    "arms": {
+      "attention": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 3
+        },
+        "joint": 66,
+        "joint_coverage": 0.9955357142857143,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.14049479166666667,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.14049479166666667
+          },
+          "2": {
+            "conditional": 0.6435051368711326,
+            "coverage": 0.9955357142857143,
+            "masked_coverage": 0.0,
+            "unconditional": 0.6402653769841269
+          }
+        }
+      },
+      "shuffled": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.023871527777777776,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.023871527777777776
+          },
+          "2": {
+            "conditional": 0.01171875,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.01171875
+          }
+        }
+      }
+    },
+    "qualified": false,
+    "shuffled_gain": 0.0982142857142857,
+    "world_95": [
+      0.0625,
+      0.13541666666666669
+    ]
+  },
+  "logit": {
+    "arms": {
+      "attention": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 1,
+          "second_only": 1
+        },
+        "joint": 49,
+        "joint_coverage": 0.9955357142857143,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.09539930555555556,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.09539930555555556
+          },
+          "2": {
+            "conditional": 0.6247055528040698,
+            "coverage": 0.9955357142857143,
+            "masked_coverage": 0.0,
+            "unconditional": 0.6234126984126984
+          }
+        }
+      },
+      "shuffled": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.023871527777777776,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.023871527777777776
+          },
+          "2": {
+            "conditional": 0.01171875,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.01171875
+          }
+        }
+      }
+    },
+    "qualified": false,
+    "shuffled_gain": 0.07291666666666666,
+    "world_95": [
+      0.038690476190476185,
+      0.11160714285714286
+    ]
+  },
+  "prior": {
+    "arms": {
+      "attention": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.0625,
+            "coverage": 1.0,
+            "masked_coverage": 1.0,
+            "unconditional": 0.0625
+          },
+          "2": {
+            "conditional": 0.0625,
+            "coverage": 1.0,
+            "masked_coverage": 1.0,
+            "unconditional": 0.0625
+          }
+        }
+      },
+      "shuffled": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.023871527777777776,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.023871527777777776
+          },
+          "2": {
+            "conditional": 0.01171875,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.01171875
+          }
+        }
+      }
+    },
+    "qualified": false,
+    "shuffled_gain": 0.0,
+    "world_95": [
+      0.0,
+      0.0
+    ]
+  },
+  "random": {
+    "arms": {
+      "attention": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 7,
+        "joint_coverage": 0.9970238095238095,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.136203022875817,
+            "coverage": 0.9970238095238095,
+            "masked_coverage": 0.0,
+            "unconditional": 0.13559027777777777
+          },
+          "2": {
+            "conditional": 0.0951016865079365,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.0951016865079365
+          }
+        }
+      },
+      "shuffled": {
+        "clean": 672,
+        "complete_pairs": {
+          "first_only": 0,
+          "second_only": 0
+        },
+        "joint": 0,
+        "joint_coverage": 1.0,
+        "masked": 336,
+        "native_by_map": [
+          0.9821428571428571,
+          0.9821428571428571,
+          0.9776785714285714
+        ],
+        "roles": {
+          "1": {
+            "conditional": 0.023871527777777776,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.023871527777777776
+          },
+          "2": {
+            "conditional": 0.01171875,
+            "coverage": 1.0,
+            "masked_coverage": 0.0,
+            "unconditional": 0.01171875
+          }
+        }
+      }
+    },
+    "qualified": false,
+    "shuffled_gain": 0.010416666666666668,
+    "world_95": [
+      0.0,
+      0.025297619047619044
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+study_id,assay,readout_or_anchor_control,downstream_interchange_result,key_statistic,ci_95
+path_restoration_pilot_20261205,L24 flip + L40 verdict-colon reset,early=13.50 log-odds,surviving=12.33; role_restore=0.0078,0.9138 retained,"[11.7499, 12.8516]"
+route_slots_pilot_20261205,Scaffold empty-slot divergent readout,native=160/160 (rep 160/160),jpp=0/160; logit=0/160,1.0000,exact 160/160 x2
+route_slots_interchange_20261205,L56 slot swap on verdict flip (pilot + rep),input_edit=119/128 & 120/128,late_slot_verdict=0/97 & 0/92,0.0000,"[0.0000, 0.0000]"
+cross_map_answer_boundary_20261204,L48 cross-map answer-site transfer,anchor_routes=32/32,cross_routes=0/32; own_routes=5/32,0.0000,0/32 cross-map
+s3_receiver_map_pilot_20261205,S3 L40-L52 receiver-map transfer,anchor_opposed=30/32,clean_opposed=0/32; role_opposed=0/32,0.0000,0/32 triple flips
+s1_independent_bridges_pilot_20261205,S1 3-hop attention-address vs J++,attention_joint=542/672,jpp_local_joint=57/672,0.8065,cov=0.8259
+s1_native_factorial_axes_20261206,S1 L55 factorial residual axis swap,map0_invariants=52/64,changed_map_complete=1/128,0.0156,"[0.0000, 0.0469]"
+s1_opposed_state_donors_20261206,S1 L56 whole-state crossed-donor test,donor_answer_copy=115/128,recipient_map_lookup=0/128,-0.8984,"[-0.9609, -0.8203]"
+s1_two_row_address_exchange_20261206,S1 L47H23 two-row attention-address swap,row_attention_shifted=127/128,answer_flips=0/128 (both_maps=0/64),0.0000,"[0.0000, 0.0000]"
+s1_position_controlled_natural_20261207,S1 2-map fixed-row vs semantic-bridge test,"behavior: active=54/64, inact=32/32","4-commit reader: active=24/64, inact=15/32",0.8438 vs 0.3750,behavior pass; reader <0.70

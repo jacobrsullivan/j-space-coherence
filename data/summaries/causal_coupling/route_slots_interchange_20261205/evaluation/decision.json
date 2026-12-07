@@ -1,0 +1,1090 @@
+{
+  "arms": {
+    "clean": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "donor": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 256,
+        "eligible": 256,
+        "eligible_joint": 71,
+        "joint": 71,
+        "other": 71,
+        "slot": 256,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 192,
+        "eligible": 192,
+        "eligible_joint": 39,
+        "joint": 39,
+        "other": 39,
+        "slot": 192,
+        "verdict": 96
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 17,
+        "joint": 17,
+        "other": 17,
+        "slot": 64,
+        "verdict": 32
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 128,
+        "eligible": 128,
+        "eligible_joint": 35,
+        "joint": 35,
+        "other": 35,
+        "slot": 128,
+        "verdict": 64
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 35,
+        "joint": 35,
+        "other": 35,
+        "slot": 64,
+        "verdict": 64
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 64,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 128,
+        "donor_copy": 128,
+        "eligible": 128,
+        "eligible_joint": 35,
+        "joint": 35,
+        "other": 35,
+        "slot": 128,
+        "verdict": 64
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 128,
+        "eligible": 128,
+        "eligible_joint": 36,
+        "joint": 36,
+        "other": 36,
+        "slot": 128,
+        "verdict": 64
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 18,
+        "joint": 18,
+        "other": 18,
+        "slot": 64,
+        "verdict": 32
+      }
+    },
+    "identity": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "input_anchor": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 129,
+        "eligible": 256,
+        "eligible_joint": 255,
+        "joint": 255,
+        "other": 256,
+        "slot": 256,
+        "verdict": 255
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 97,
+        "eligible": 192,
+        "eligible_joint": 191,
+        "joint": 191,
+        "other": 192,
+        "slot": 192,
+        "verdict": 191
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 64,
+        "slot": 64,
+        "verdict": 64
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 128,
+        "joint": 128,
+        "other": 128,
+        "slot": 128,
+        "verdict": 128
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 64,
+        "slot": 64,
+        "verdict": 64
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 64,
+        "slot": 64,
+        "verdict": 64
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 128,
+        "joint": 128,
+        "other": 128,
+        "slot": 128,
+        "verdict": 128
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 65,
+        "eligible": 128,
+        "eligible_joint": 127,
+        "joint": 127,
+        "other": 128,
+        "slot": 128,
+        "verdict": 127
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 64,
+        "slot": 64,
+        "verdict": 64
+      }
+    },
+    "input_edit": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 126,
+        "eligible": 256,
+        "eligible_joint": 246,
+        "joint": 246,
+        "other": 256,
+        "slot": 256,
+        "verdict": 246
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 94,
+        "eligible": 192,
+        "eligible_joint": 182,
+        "joint": 182,
+        "other": 192,
+        "slot": 192,
+        "verdict": 182
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 31,
+        "eligible": 64,
+        "eligible_joint": 59,
+        "joint": 59,
+        "other": 64,
+        "slot": 64,
+        "verdict": 59
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 61,
+        "eligible": 128,
+        "eligible_joint": 119,
+        "joint": 119,
+        "other": 128,
+        "slot": 128,
+        "verdict": 119
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 58,
+        "eligible": 64,
+        "eligible_joint": 58,
+        "joint": 58,
+        "other": 64,
+        "slot": 64,
+        "verdict": 58
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 3,
+        "eligible": 64,
+        "eligible_joint": 61,
+        "joint": 61,
+        "other": 64,
+        "slot": 64,
+        "verdict": 61
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 128,
+        "donor_copy": 61,
+        "eligible": 128,
+        "eligible_joint": 119,
+        "joint": 119,
+        "other": 128,
+        "slot": 128,
+        "verdict": 119
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 65,
+        "eligible": 128,
+        "eligible_joint": 127,
+        "joint": 127,
+        "other": 128,
+        "slot": 128,
+        "verdict": 127
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 30,
+        "eligible": 64,
+        "eligible_joint": 60,
+        "joint": 60,
+        "other": 64,
+        "slot": 64,
+        "verdict": 60
+      }
+    },
+    "input_random": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "late_slot": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 102,
+        "joint": 102,
+        "other": 256,
+        "slot": 199,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 38,
+        "joint": 38,
+        "other": 192,
+        "slot": 135,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 59,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 97,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 50,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 47,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 97,
+        "donor_copy": 47,
+        "eligible": 97,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 97,
+        "slot": 97,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 102,
+        "joint": 102,
+        "other": 128,
+        "slot": 102,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 38,
+        "verdict": 0
+      }
+    },
+    "random": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "target": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "unrelated": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 128,
+        "eligible": 256,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 256,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 96,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 192,
+        "slot": 0,
+        "verdict": 64
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 128,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 0,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 64,
+        "eligible": 128,
+        "eligible_joint": 64,
+        "joint": 64,
+        "other": 128,
+        "slot": 64,
+        "verdict": 128
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 32,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 64,
+        "slot": 0,
+        "verdict": 0
+      }
+    },
+    "unrelated_donor": {
+      "all": {
+        "assigned": 256,
+        "donor_copy": 256,
+        "eligible": 256,
+        "eligible_joint": 32,
+        "joint": 32,
+        "other": 66,
+        "slot": 64,
+        "verdict": 128
+      },
+      "change_word": {
+        "assigned": 192,
+        "donor_copy": 192,
+        "eligible": 192,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 34,
+        "slot": 0,
+        "verdict": 96
+      },
+      "first_flip": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 16,
+        "slot": 0,
+        "verdict": 32
+      },
+      "flip": {
+        "assigned": 128,
+        "donor_copy": 128,
+        "eligible": 128,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 33,
+        "slot": 0,
+        "verdict": 64
+      },
+      "flip_copy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 64
+      },
+      "flip_noncopy": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 33,
+        "slot": 0,
+        "verdict": 0
+      },
+      "flip_with_slot_transfer": {
+        "assigned": 0,
+        "donor_copy": 0,
+        "eligible": 0,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 0,
+        "slot": 0,
+        "verdict": 0
+      },
+      "preserve": {
+        "assigned": 128,
+        "donor_copy": 128,
+        "eligible": 128,
+        "eligible_joint": 32,
+        "joint": 32,
+        "other": 33,
+        "slot": 64,
+        "verdict": 64
+      },
+      "second_flip": {
+        "assigned": 64,
+        "donor_copy": 64,
+        "eligible": 64,
+        "eligible_joint": 0,
+        "joint": 0,
+        "other": 17,
+        "slot": 0,
+        "verdict": 32
+      }
+    }
+  },
+  "case_count": 256,
+  "control_quality": {
+    "input_random": {
+      "outside_tolerance": [],
+      "positions": 372
+    },
+    "random": {
+      "outside_tolerance": [],
+      "positions": 256
+    },
+    "unrelated": {
+      "outside_tolerance": [
+        {
+          "achieved": 3.190706253051758,
+          "case_id": "two_route_2026125021_00_09_3",
+          "intended": 3.2234246730804443,
+          "position_index": 0,
+          "relative_error": 0.010150204626131183
+        },
+        {
+          "achieved": 1.9154598712921143,
+          "case_id": "two_route_2026125021_00_15_7",
+          "intended": 1.8956410884857178,
+          "position_index": 0,
+          "relative_error": 0.0104549236280947
+        }
+      ],
+      "positions": 256
+    }
+  },
+  "donor_complete": 256,
+  "eligible": 256,
+  "natural_complete": 256,
+  "norm_relative_error": {
+    "input_random": 2.1600214661443636e-05,
+    "random": 3.867602067868597e-05,
+    "unrelated": 0.0104549236280947
+  },
+  "paired_effects": {
+    "identity": {
+      "gain": 0.0,
+      "schedules": {
+        "0": 0.0,
+        "1": 0.0
+      },
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "gain": 0.0,
+      "schedules": {
+        "0": 0.0,
+        "1": 0.0
+      },
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "unrelated": {
+      "gain": 0.0,
+      "schedules": {
+        "0": 0.0,
+        "1": 0.0
+      },
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "pass_gate": false
+}

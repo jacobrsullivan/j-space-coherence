@@ -1,0 +1,98 @@
+{
+  "all_case_deltas": {
+    "ambiguous_bijective": 0.0,
+    "ambiguous_collision": 0.0,
+    "clean_bijective": 0.0,
+    "clean_collision": 0.0,
+    "forced": 0.0,
+    "missing": 0.0,
+    "visible": 0.0
+  },
+  "always_concrete_correct": {
+    "ambiguous_bijective": 0,
+    "ambiguous_collision": 0,
+    "clean_bijective": 96,
+    "clean_collision": 96,
+    "forced": 55,
+    "missing": 0,
+    "visible": 96
+  },
+  "forced": {
+    "natural": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "sham": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "shuffled": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "unknown": {
+      "by_schedule": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "geometry": {
+    "below_zero": 464,
+    "cap_saturations": 0,
+    "exact_identity_rows": 2176,
+    "matched_norms": 2016,
+    "maximum_norm_discrepancy": 0.0002428889274597168,
+    "median_after": -3.487865845619954,
+    "median_before": 5.687477123896589,
+    "triggered": 464
+  },
+  "pass_gate": false,
+  "preserved": true,
+  "symbolic_correct": {
+    "ambiguous_bijective": 96,
+    "ambiguous_collision": 96,
+    "clean_bijective": 96,
+    "clean_collision": 96,
+    "forced": 96,
+    "missing": 96,
+    "visible": 96
+  }
+}

@@ -1,0 +1,18 @@
+assay: route_presentation_factorial
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 69021c1119ccf2a9ec8187cfac0f7df45cba38083f694b5a263967792f9b259c
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-route-presentation-factorial.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-route-presentation-factorial.md
+representation: explicit_route_sets
+schedules: 2
+seed: 2026121312

@@ -1,0 +1,21 @@
+assay: s1_independent_bridges
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1
+layers:
+- 31
+- 39
+- 47
+- 55
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-06-v1-s1-independent-bridges.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-06-v1-s1-independent-bridges-pilot.md
+seed: 2026125271

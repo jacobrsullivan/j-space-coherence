@@ -1,0 +1,97 @@
+{
+  "archive_root": "derivatives",
+  "artifacts": {
+    "cases.csv": {
+      "sha256": "d8eda7c72573d5b345e711444b869d1737300ab02977d46590053fd513ff83c7",
+      "size_bytes": 25590
+    },
+    "decision.json": {
+      "sha256": "f1b34fe5fa5c5bc73c342b8a3dc07d59279e4f74fdca2c1a8b269edc2789a951",
+      "size_bytes": 26588
+    },
+    "s1_dev_eval_b00_021-ends.pt": {
+      "sha256": "5c1ea2f88e084ce82936d7fd44705380ab14c85545967864a9d6b10516155122",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b00_021.json": {
+      "sha256": "9c13ff951a9c2614d62314c58a9eb494d5e2955136162c7c1299ce9b538ed4b7",
+      "size_bytes": 79102
+    },
+    "s1_dev_eval_b01_021-ends.pt": {
+      "sha256": "4f8587ca50d3d97e1f3b4e43723c06b30420da8f95d6dd35ee079b847f773d06",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b01_021.json": {
+      "sha256": "1692ddcd98cb879291783b456647de2541f48cf1c78bbfcb5d87ed04f457cf52",
+      "size_bytes": 78878
+    },
+    "s1_dev_eval_b02_021-ends.pt": {
+      "sha256": "39b819c9e4576a00476861b3558af7664f4cdd2b5e0692862b22772f7c07476d",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b02_021.json": {
+      "sha256": "918f3ea9091a7c29c82243a07b55fd3bf72945f9e93c3b79883cfd12318bdfc7",
+      "size_bytes": 78834
+    },
+    "s1_dev_eval_b03_021-ends.pt": {
+      "sha256": "9f1cf37945d5cd16130b0311912455855be3e5b54a3680cd1ef0a7aefb08b4cb",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b03_021.json": {
+      "sha256": "f4a987f47e4610d23b9aa460acc152beba78d4bcc252d5a2852f86f25bfdedad",
+      "size_bytes": 78848
+    },
+    "s1_dev_eval_b04_021-ends.pt": {
+      "sha256": "817e7ab72fc1409d51d326d7444501790b310124eaf42d775ee457fadd4005e0",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b04_021.json": {
+      "sha256": "8b9d98950ab8eaa4922c498ee5206d22b2b41f588a753392972c0bc39fea8b78",
+      "size_bytes": 78807
+    },
+    "s1_dev_eval_b05_021-ends.pt": {
+      "sha256": "10d814dec7c5ca0b921ffb7f724120be4c25edf27c70284c67d7af3b131e560b",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b05_021.json": {
+      "sha256": "28ee590f8ed551a59621181381e71cd1e9bdc287ce8f55d23cb45b6a89ac4f1f",
+      "size_bytes": 78846
+    },
+    "s1_dev_eval_b06_021-ends.pt": {
+      "sha256": "5eee08833312dfc8516f7fc4985472893cadb7ffd1f5d9cd6ed9cdcd3167d69b",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b06_021.json": {
+      "sha256": "5702e899f54bc05208f2d1efd7bf9cd4994f8c061737f1add369e4467f10c5c5",
+      "size_bytes": 78868
+    },
+    "s1_dev_eval_b07_021-ends.pt": {
+      "sha256": "4a9148fc7e3bf59acbabdd3e2d48caa1ca28c136e150dd2b90a970be647ed6dd",
+      "size_bytes": 1518037
+    },
+    "s1_dev_eval_b07_021.json": {
+      "sha256": "702cb736482c65ffff4fed5a58ef09c87f7faf4070ffe8d0379d1f73ebd684ba",
+      "size_bytes": 78372
+    }
+  },
+  "completed_at_utc": "2026-12-07T05:50:00Z",
+  "dataset_id": "s1_native_factorial_axes_20261206",
+  "experiment": "s1_native_factorial_axes",
+  "hardware": {
+    "device": "mps",
+    "platform": "macOS-arm64-Apple-Silicon-BF16"
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.6-27b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "s1_native_factorial_axes_20261206",
+  "started_at_utc": "2026-12-04T00:00:00Z",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

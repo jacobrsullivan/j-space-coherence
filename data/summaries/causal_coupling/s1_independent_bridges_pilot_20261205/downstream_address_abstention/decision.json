@@ -1,0 +1,169 @@
+{
+  "clean_reference": "b105dfe1fb9995df44c7aac6778b8c196effd6ca4078f472bac7f48ff36038ec",
+  "files": {
+    "pairs": "b1fe48b6858f997cf162da11e2d3946bd43f8f0b2b1e67bef59e1fa8c123fb02",
+    "trials": "9e1b1d1332b777de6465d6d209dd8ef40d103652e84d470455c4a3404daa2232"
+  },
+  "reader": "bbdc8a072797b3ed91654abba93c91b8efb247f4aa9166dafd81a13ed65fc03b",
+  "results": {
+    "calibration": {
+      "arms": {
+        "attention": {
+          "clean": 672,
+          "complete_pairs": {
+            "first_only": 39,
+            "second_only": 35
+          },
+          "joint": 345,
+          "joint_coverage": 0.5133928571428571,
+          "masked": 336,
+          "native_by_map": [
+            0.9821428571428571,
+            0.9821428571428571,
+            0.9776785714285714
+          ],
+          "roles": {
+            "1": {
+              "conditional": 1.0,
+              "coverage": 0.6145833333333334,
+              "masked_coverage": 0.11011904761904762,
+              "unconditional": 0.6409722222222223
+            },
+            "2": {
+              "conditional": 1.0,
+              "coverage": 0.7961309523809523,
+              "masked_coverage": 0.14583333333333334,
+              "unconditional": 0.8113591269841269
+            }
+          }
+        },
+        "shuffled": {
+          "clean": 672,
+          "complete_pairs": {
+            "first_only": 0,
+            "second_only": 0
+          },
+          "joint": 0,
+          "joint_coverage": 0.001488095238095238,
+          "masked": 336,
+          "native_by_map": [
+            0.9821428571428571,
+            0.9821428571428571,
+            0.9776785714285714
+          ],
+          "roles": {
+            "1": {
+              "conditional": 0.125,
+              "coverage": 0.05357142857142857,
+              "masked_coverage": 0.08035714285714286,
+              "unconditional": 0.0026041666666666665
+            },
+            "2": {
+              "conditional": 0.0,
+              "coverage": 0.022321428571428572,
+              "masked_coverage": 0.07738095238095238,
+              "unconditional": 0.0
+            }
+          }
+        }
+      },
+      "qualified": false,
+      "shuffled_gain": 0.5133928571428571,
+      "world_95": [
+        0.4270833333333334,
+        0.599702380952381
+      ]
+    },
+    "held_ceiling": {
+      "arms": {
+        "attention": {
+          "clean": 672,
+          "complete_pairs": {
+            "first_only": 28,
+            "second_only": 26
+          },
+          "joint": 279,
+          "joint_coverage": 0.41517857142857145,
+          "masked": 336,
+          "native_by_map": [
+            0.9821428571428571,
+            0.9821428571428571,
+            0.9776785714285714
+          ],
+          "roles": {
+            "1": {
+              "conditional": 1.0,
+              "coverage": 0.5967261904761905,
+              "masked_coverage": 0.09821428571428571,
+              "unconditional": 0.6224392361111111
+            },
+            "2": {
+              "conditional": 1.0,
+              "coverage": 0.6339285714285714,
+              "masked_coverage": 0.09821428571428571,
+              "unconditional": 0.6329365079365079
+            }
+          }
+        },
+        "shuffled": {
+          "clean": 672,
+          "complete_pairs": {
+            "first_only": 0,
+            "second_only": 0
+          },
+          "joint": 0,
+          "joint_coverage": 0.001488095238095238,
+          "masked": 336,
+          "native_by_map": [
+            0.9821428571428571,
+            0.9821428571428571,
+            0.9776785714285714
+          ],
+          "roles": {
+            "1": {
+              "conditional": 0.125,
+              "coverage": 0.06101190476190476,
+              "masked_coverage": 0.09821428571428571,
+              "unconditional": 0.0026041666666666665
+            },
+            "2": {
+              "conditional": 0.0,
+              "coverage": 0.03273809523809524,
+              "masked_coverage": 0.09821428571428571,
+              "unconditional": 0.0
+            }
+          }
+        }
+      },
+      "qualified": false,
+      "shuffled_gain": 0.41517857142857145,
+      "world_95": [
+        0.33035714285714285,
+        0.5044642857142858
+      ]
+    }
+  },
+  "source_manifest": "ed89d5d5a790c43030c3c855974e1ad5b49c2b3972c79e9f095d043e3aebc1c2",
+  "thresholds": {
+    "attention": {
+      "calibration": {
+        "1": 4.991485259918445,
+        "2": 3.536429507999148
+      },
+      "held_ceiling": {
+        "1": 5.197759709576751,
+        "2": 4.892720841346276
+      }
+    },
+    "shuffled": {
+      "calibration": {
+        "1": 1.8834611356866613,
+        "2": 2.3797961623552797
+      },
+      "held_ceiling": {
+        "1": 1.8138782962503666,
+        "2": 2.190131424268855
+      }
+    }
+  }
+}

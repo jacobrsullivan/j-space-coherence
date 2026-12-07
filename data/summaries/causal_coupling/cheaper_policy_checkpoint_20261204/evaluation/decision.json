@@ -1,0 +1,111 @@
+{
+  "assigned_worlds": 64,
+  "dominant_cheaper": [
+    "active",
+    "direct"
+  ],
+  "matched_first_tokens": 128,
+  "pass_gate": false,
+  "policies": {
+    "active": {
+      "active_last_gains": 1,
+      "active_last_losses": 1,
+      "all_maps": 63,
+      "all_six": 63,
+      "calls": 448,
+      "delta": 0.0,
+      "emitted_tokens": 448,
+      "incremental": false,
+      "individual_maps": 191,
+      "input_tokens": 199374,
+      "schedule_95": [
+        -0.08120176647656943,
+        0.08120176647656943
+      ],
+      "schedule_deltas": [
+        0.0625,
+        -0.0625,
+        0.0,
+        0.0
+      ],
+      "upstream_correct": 192,
+      "upstream_delta": 0.0
+    },
+    "active_last": {
+      "active_last_gains": 0,
+      "active_last_losses": 0,
+      "all_maps": 63,
+      "all_six": 63,
+      "calls": 512,
+      "delta": 0.0,
+      "emitted_tokens": 512,
+      "incremental": false,
+      "individual_maps": 191,
+      "input_tokens": 238323,
+      "schedule_95": [
+        0.0,
+        0.0
+      ],
+      "schedule_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream_correct": 192,
+      "upstream_delta": 0.0
+    },
+    "direct": {
+      "active_last_gains": 1,
+      "active_last_losses": 1,
+      "all_maps": 63,
+      "all_six": 63,
+      "calls": 384,
+      "delta": 0.0,
+      "emitted_tokens": 384,
+      "incremental": false,
+      "individual_maps": 191,
+      "input_tokens": 162281,
+      "schedule_95": [
+        -0.08120176647656943,
+        0.08120176647656943
+      ],
+      "schedule_deltas": [
+        0.0625,
+        -0.0625,
+        0.0,
+        0.0
+      ],
+      "upstream_correct": 192,
+      "upstream_delta": 0.0
+    },
+    "sentinel": {
+      "active_last_gains": 60,
+      "active_last_losses": 0,
+      "all_maps": 3,
+      "all_six": 3,
+      "calls": 448,
+      "delta": 0.9375,
+      "emitted_tokens": 448,
+      "incremental": true,
+      "individual_maps": 54,
+      "input_tokens": 199374,
+      "schedule_95": [
+        0.8562982335234306,
+        1.0187017664765694
+      ],
+      "schedule_deltas": [
+        0.9375,
+        0.875,
+        0.9375,
+        1.0
+      ],
+      "upstream_correct": 192,
+      "upstream_delta": 0.0
+    }
+  },
+  "symbolic_solver": {
+    "calls": 0,
+    "correct": 384
+  }
+}

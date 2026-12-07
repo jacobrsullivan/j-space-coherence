@@ -1,0 +1,66 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "anchors.parquet": {
+      "sha256": "f32fbda309318e5f4bf9b90a7c54f69dcef7a97932ffbccc6a361fbc7b0d2f43",
+      "size_bytes": 21916
+    },
+    "assigned_prompts.csv": {
+      "sha256": "b3b645fd03a92cec7dd6f59dc288b3237d46a5d5bac0f2479d6c1b38dcf045f6",
+      "size_bytes": 170186
+    },
+    "assignments.json": {
+      "sha256": "05df2039a80f400c52f2587ef718c48ba2745a2a68acddcad2f869037c38c116",
+      "size_bytes": 97058
+    },
+    "decision.json": {
+      "sha256": "292a01b4ae01df7fa9264b2e2c030389cd3a8ae56c31ebacd357e24ffec9235a",
+      "size_bytes": 2134
+    },
+    "patches.parquet": {
+      "sha256": "d01b1da3fc10948f88de5e4327b2507225bc3bb3b96252af724171cf7658a26f",
+      "size_bytes": 28481
+    },
+    "predictions.parquet": {
+      "sha256": "1e63cc7dc60725a7d49b3fa6af6cb3f702df0a8799073454e9629b8719373621",
+      "size_bytes": 87760
+    },
+    "sha256sums.txt": {
+      "sha256": "bb307b25d105b501cf6d4a6ab5f2931dd5e93290e136d4e6ef2e41fd264d34bc",
+      "size_bytes": 775
+    },
+    "sites.csv": {
+      "sha256": "2a18e5f96bd7f6415c5a9b799ae1a8d5b748276dce8931f4d7c2b96a1ac33c7b",
+      "size_bytes": 24512
+    },
+    "worlds.csv": {
+      "sha256": "2ad08b71892e368937ee13e09d9bfe20654aacb897f9d6dd14a1097ecd0e5e94",
+      "size_bytes": 2855
+    }
+  },
+  "completed_at_utc": "2026-12-04T07:49:17.094153+00:00",
+  "dataset_id": "crossed_route_balanced_v1",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 81152
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "none_residual_patch",
+  "lens_repo": "none_residual_patch",
+  "lens_revision_sha": "none_residual_patch",
+  "lens_sha256": "none_residual_patch",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "crossed_route_native_replication_20261204",
+  "started_at_utc": "2026-12-04T07:38:34.496650+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

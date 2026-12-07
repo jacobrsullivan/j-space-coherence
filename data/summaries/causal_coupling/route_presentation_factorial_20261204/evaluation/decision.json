@@ -1,0 +1,96 @@
+{
+  "cells": {
+    "sets/sets": {
+      "ambiguous_correct": 105,
+      "forced_correct": 138,
+      "input_tokens": 287232,
+      "out_of_domain": 0,
+      "visible_balanced": 1.0
+    },
+    "sets/tables": {
+      "ambiguous_correct": 70,
+      "forced_correct": 45,
+      "input_tokens": 341504,
+      "out_of_domain": 0,
+      "visible_balanced": 0.5895833333333333
+    },
+    "tables/sets": {
+      "ambiguous_correct": 53,
+      "forced_correct": 146,
+      "input_tokens": 398848,
+      "out_of_domain": 0,
+      "visible_balanced": 1.0
+    },
+    "tables/tables": {
+      "ambiguous_correct": 97,
+      "forced_correct": 3,
+      "input_tokens": 453120,
+      "out_of_domain": 0,
+      "visible_balanced": 0.5552083333333333
+    }
+  },
+  "estimates": {
+    "current_sets_demos": {
+      "gain": 0.62,
+      "paired_95": [
+        0.527027027027027,
+        0.7055304944063515
+      ],
+      "schedules": [
+        0.5844155844155844,
+        0.6575342465753424
+      ]
+    },
+    "current_tables_demos": {
+      "gain": 0.9533333333333334,
+      "paired_95": [
+        0.9072734564600387,
+        0.987012987012987
+      ],
+      "schedules": [
+        0.974025974025974,
+        0.9315068493150684
+      ]
+    },
+    "demos_sets_current": {
+      "gain": -0.05333333333333334,
+      "paired_95": [
+        -0.1,
+        -0.0069432471264367765
+      ],
+      "schedules": [
+        -0.1038961038961039,
+        0.0
+      ]
+    },
+    "demos_tables_current": {
+      "gain": 0.28,
+      "paired_95": [
+        0.19310344827586207,
+        0.3684387142352526
+      ],
+      "schedules": [
+        0.2857142857142857,
+        0.273972602739726
+      ]
+    },
+    "interaction": {
+      "gain": -0.3333333333333333,
+      "paired_95": [
+        -0.4195847362514029,
+        -0.25161290322580643
+      ],
+      "schedules": [
+        -0.38961038961038963,
+        -0.273972602739726
+      ]
+    }
+  },
+  "pass_gate": false,
+  "replay": {
+    "all": 512,
+    "full_token": 512,
+    "semantic_token": 512
+  },
+  "worlds": 32
+}

@@ -1,0 +1,121 @@
+{
+  "archived_contradictions": {
+    "all": {
+      "mean_lower": 0.0,
+      "mean_upper": 0.375574336016242,
+      "n": 11,
+      "positive": 0,
+      "raw_admissible": 11,
+      "raw_contradictions": 0
+    },
+    "joint": {
+      "mean_lower": 0.0,
+      "mean_upper": 0.2942910795460162,
+      "n": 11,
+      "positive": 0,
+      "raw_admissible": 11,
+      "raw_contradictions": 0
+    },
+    "selected": {
+      "mean_lower": 0.043767339229920085,
+      "mean_upper": 1.0,
+      "n": 11,
+      "positive": 6,
+      "raw_admissible": 11,
+      "raw_contradictions": 10
+    },
+    "sham": {
+      "mean_lower": 0.0,
+      "mean_upper": 0.25999855717495673,
+      "n": 11,
+      "positive": 0,
+      "raw_admissible": 11,
+      "raw_contradictions": 0
+    }
+  },
+  "arms": {
+    "all": {
+      "assigned_mean_lower_range": [
+        0.0,
+        0.25
+      ],
+      "mean_lower": 0.0,
+      "mean_upper": 0.3936679885897454,
+      "n": 12,
+      "positive": 0,
+      "raw_admissible": 12,
+      "raw_contradictions": 0
+    },
+    "joint": {
+      "assigned_mean_lower_range": [
+        0.0,
+        0.25
+      ],
+      "mean_lower": 0.0,
+      "mean_upper": 0.31398672629767704,
+      "n": 12,
+      "positive": 0,
+      "raw_admissible": 12,
+      "raw_contradictions": 0
+    },
+    "selected": {
+      "assigned_mean_lower_range": [
+        0.030090045720570058,
+        0.28009004572057006
+      ],
+      "mean_lower": 0.040120060960760075,
+      "mean_upper": 1.0,
+      "n": 12,
+      "positive": 6,
+      "raw_admissible": 12,
+      "raw_contradictions": 10
+    },
+    "sham": {
+      "assigned_mean_lower_range": [
+        0.0,
+        0.25
+      ],
+      "mean_lower": 0.0,
+      "mean_upper": 0.27333609024611744,
+      "n": 12,
+      "positive": 0,
+      "raw_admissible": 12,
+      "raw_contradictions": 0
+    }
+  },
+  "assigned": 16,
+  "design": "1bb05fdfbff6bdda782da0c83b5645beb9a145ccf8aeb51def4dd965e59b6534",
+  "manifest": "a8747dc3666f49f23aaa512d94f8c5e1db6c641a07934cf5e803d1fff60a1b5b",
+  "max_lp_error": 7.216449660063518e-16,
+  "measured": 12,
+  "missing": 4,
+  "replay": {
+    "cuda_match": 11,
+    "parent_match": 12
+  },
+  "scorer": "c18adf831327357a51a0e5dfff68936c51053c74fc357c3442e8d19759411118",
+  "selected_minus": {
+    "all": {
+      "assigned_mean_range": [
+        -0.21990995427942994,
+        0.28009004572057006
+      ],
+      "mean": 0.040120060960760075,
+      "world_95": [
+        0.00951032531382783,
+        0.07849788266383712
+      ]
+    },
+    "sham": {
+      "assigned_mean_range": [
+        -0.21990995427942994,
+        0.28009004572057006
+      ],
+      "mean": 0.040120060960760075,
+      "world_95": [
+        0.00951032531382783,
+        0.07849788266383712
+      ]
+    }
+  }
+}

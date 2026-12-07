@@ -1,0 +1,322 @@
+{
+  "contrasts": {
+    "jpp/other_factor": {
+      "gain": 0.265625,
+      "world_95": [
+        0.16071428571428573,
+        0.3794642857142857
+      ]
+    },
+    "jpp/other_world": {
+      "gain": 0.24330357142857142,
+      "world_95": [
+        0.14949776785714286,
+        0.34375
+      ]
+    },
+    "logit/single": {
+      "gain": 0.125,
+      "world_95": [
+        0.03125,
+        0.22991071428571427
+      ]
+    }
+  },
+  "n": 448,
+  "provenance": {
+    "dataset": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+    "inputs": {
+      "models.json": "9dcef247191a90020ee6c33ce2dd1aa4470e83cbab8e4a42c6c08a0f81412806",
+      "states.npy": "3d39f59a49f467d7ebcbf10d80e3d2145b5a57c9d8a8e7a5857ec004907bbd6c",
+      "weights.npz": "79230be857cad25e6a067abc29a617e883b15b66a7c97107f0040c58bdda2eb1"
+    },
+    "lens_files": {
+      "config.json": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+      "model-00008-of-00015.safetensors": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+      "model-00015-of-00015.safetensors": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9",
+      "model.safetensors.index.json": "a8ad2c26fb707ff8c245806315b03e3b4b74595528492423af5dae0ce39b4d9b",
+      "qwen3.6-27b/lens.pt": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed"
+    }
+  },
+  "qualified": false,
+  "readers": {
+    "full": {
+      "name_ceiling": {
+        "balanced_by_role": [
+          0.6182291666666666,
+          0.9040178571428572
+        ],
+        "both_maps": 100,
+        "by_map": {
+          "1": 100,
+          "2": 100
+        },
+        "joint": 200,
+        "sign_correct": null
+      },
+      "oracle_names": {
+        "balanced_by_role": [
+          0.9290364583333334,
+          0.9562313988095238
+        ],
+        "both_maps": 184,
+        "by_map": {
+          "1": 194,
+          "2": 207
+        },
+        "joint": 401,
+        "sign_correct": [
+          415,
+          433
+        ]
+      },
+      "oracle_sign": {
+        "balanced_by_role": [
+          0.6182291666666666,
+          0.9040178571428572
+        ],
+        "both_maps": 100,
+        "by_map": {
+          "1": 100,
+          "2": 100
+        },
+        "joint": 200,
+        "sign_correct": null
+      },
+      "other_factor": {
+        "balanced_by_role": [
+          0.2998046875,
+          0.4834821428571429
+        ],
+        "both_maps": 32,
+        "by_map": {
+          "1": 40,
+          "2": 37
+        },
+        "joint": 77,
+        "sign_correct": [
+          217,
+          245
+        ]
+      },
+      "other_world": {
+        "balanced_by_role": [
+          0.3032552083333333,
+          0.4791852678571429
+        ],
+        "both_maps": 18,
+        "by_map": {
+          "1": 30,
+          "2": 32
+        },
+        "joint": 62,
+        "sign_correct": [
+          224,
+          249
+        ]
+      },
+      "single": {
+        "balanced_by_role": [
+          0.5768880208333333,
+          0.8704799107142858
+        ],
+        "both_maps": 84,
+        "by_map": {
+          "1": 87,
+          "2": 94
+        },
+        "joint": 181,
+        "sign_correct": [
+          415,
+          433
+        ]
+      }
+    },
+    "jpp": {
+      "name_ceiling": {
+        "balanced_by_role": [
+          0.6333333333333333,
+          0.8604166666666666
+        ],
+        "both_maps": 124,
+        "by_map": {
+          "1": 124,
+          "2": 124
+        },
+        "joint": 248,
+        "sign_correct": null
+      },
+      "oracle_names": {
+        "balanced_by_role": [
+          0.7546875,
+          0.934170386904762
+        ],
+        "both_maps": 144,
+        "by_map": {
+          "1": 156,
+          "2": 160
+        },
+        "joint": 316,
+        "sign_correct": [
+          337,
+          426
+        ]
+      },
+      "oracle_sign": {
+        "balanced_by_role": [
+          0.6333333333333333,
+          0.8604166666666666
+        ],
+        "both_maps": 124,
+        "by_map": {
+          "1": 124,
+          "2": 124
+        },
+        "joint": 248,
+        "sign_correct": null
+      },
+      "other_factor": {
+        "balanced_by_role": [
+          0.25611979166666665,
+          0.41767113095238095
+        ],
+        "both_maps": 23,
+        "by_map": {
+          "1": 34,
+          "2": 31
+        },
+        "joint": 65,
+        "sign_correct": [
+          207,
+          242
+        ]
+      },
+      "other_world": {
+        "balanced_by_role": [
+          0.3185546875,
+          0.5296502976190476
+        ],
+        "both_maps": 29,
+        "by_map": {
+          "1": 42,
+          "2": 33
+        },
+        "joint": 75,
+        "sign_correct": [
+          217,
+          273
+        ]
+      },
+      "single": {
+        "balanced_by_role": [
+          0.49713541666666666,
+          0.7945870535714286
+        ],
+        "both_maps": 85,
+        "by_map": {
+          "1": 88,
+          "2": 96
+        },
+        "joint": 184,
+        "sign_correct": [
+          337,
+          426
+        ]
+      }
+    },
+    "logit": {
+      "name_ceiling": {
+        "balanced_by_role": [
+          0.48020833333333335,
+          0.9354166666666667
+        ],
+        "both_maps": 88,
+        "by_map": {
+          "1": 88,
+          "2": 88
+        },
+        "joint": 176,
+        "sign_correct": null
+      },
+      "oracle_names": {
+        "balanced_by_role": [
+          0.7439453125,
+          0.9313802083333333
+        ],
+        "both_maps": 147,
+        "by_map": {
+          "1": 156,
+          "2": 157
+        },
+        "joint": 313,
+        "sign_correct": [
+          329,
+          430
+        ]
+      },
+      "oracle_sign": {
+        "balanced_by_role": [
+          0.48020833333333335,
+          0.9354166666666667
+        ],
+        "both_maps": 88,
+        "by_map": {
+          "1": 88,
+          "2": 88
+        },
+        "joint": 176,
+        "sign_correct": null
+      },
+      "other_factor": {
+        "balanced_by_role": [
+          0.2828125,
+          0.48528645833333334
+        ],
+        "both_maps": 19,
+        "by_map": {
+          "1": 25,
+          "2": 25
+        },
+        "joint": 50,
+        "sign_correct": [
+          219,
+          245
+        ]
+      },
+      "other_world": {
+        "balanced_by_role": [
+          0.23919270833333334,
+          0.5653087797619047
+        ],
+        "both_maps": 20,
+        "by_map": {
+          "1": 34,
+          "2": 21
+        },
+        "joint": 55,
+        "sign_correct": [
+          214,
+          261
+        ]
+      },
+      "single": {
+        "balanced_by_role": [
+          0.3945963541666667,
+          0.8694010416666667
+        ],
+        "both_maps": 58,
+        "by_map": {
+          "1": 62,
+          "2": 66
+        },
+        "joint": 128,
+        "sign_correct": [
+          329,
+          430
+        ]
+      }
+    }
+  }
+}

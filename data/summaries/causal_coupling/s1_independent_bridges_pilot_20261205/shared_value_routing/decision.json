@@ -1,0 +1,112 @@
+{
+  "architecture_sha256": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+  "group_size": 6,
+  "group_start": 18,
+  "manifests": {
+    "s1_independent_bridges_pilot_20261205": "ed89d5d5a790c43030c3c855974e1ad5b49c2b3972c79e9f095d043e3aebc1c2",
+    "s1_native_thinking_pilot_20261206": "45082af44599b2c4da34f96a35c60699944194beaad11ce2749d9a827046b62e"
+  },
+  "middle": {
+    "contrasts": {
+      "0": {
+        "gain": 0.4017857142857143,
+        "world_95": [
+          0.26785714285714285,
+          0.5359374999999967
+        ]
+      },
+      "12": {
+        "gain": 0.41964285714285715,
+        "world_95": [
+          0.29464285714285715,
+          0.5446428571428571
+        ]
+      },
+      "6": {
+        "gain": 0.41964285714285715,
+        "world_95": [
+          0.29464285714285715,
+          0.5535714285714286
+        ]
+      }
+    },
+    "counts": {
+      "anchor": 60,
+      "group_0": 12,
+      "group_12": 10,
+      "group_18": 59,
+      "group_6": 10,
+      "head_18": 50,
+      "head_19": 25,
+      "head_20": 25,
+      "head_21": 52,
+      "head_22": 0,
+      "head_23": 60,
+      "native": 107,
+      "native_shared": 57,
+      "shared": 57,
+      "siblings_only": 5,
+      "with_18": 46,
+      "with_19": 25,
+      "with_20": 24,
+      "with_21": 50,
+      "with_22": 0,
+      "with_23": 60,
+      "with_two": 47
+    },
+    "settings": 112,
+    "worlds": 28
+  },
+  "qualified": false,
+  "selection_sha256": "0a659639d0ac7add2d5c8bb77901df01eb72e854db8fb7e98e9355f7b719d4f2",
+  "settings_sha256": "b976bdf5d206f81acc7f8f70582a9e7b713097f9702663ffb98aa17509eab119",
+  "source": {
+    "contrasts": {
+      "0": {
+        "gain": 0.3125,
+        "world_95": [
+          0.125,
+          0.5625
+        ]
+      },
+      "12": {
+        "gain": 0.3125,
+        "world_95": [
+          0.125,
+          0.5625
+        ]
+      },
+      "6": {
+        "gain": 0.25,
+        "world_95": [
+          0.0625,
+          0.5
+        ]
+      }
+    },
+    "counts": {
+      "anchor": 7,
+      "group_0": 1,
+      "group_12": 1,
+      "group_18": 7,
+      "group_6": 2,
+      "head_18": 6,
+      "head_19": 1,
+      "head_20": 1,
+      "head_21": 6,
+      "head_22": 0,
+      "head_23": 7,
+      "shared": 6,
+      "siblings_only": 1,
+      "with_18": 5,
+      "with_19": 1,
+      "with_20": 1,
+      "with_21": 5,
+      "with_22": 0,
+      "with_23": 7,
+      "with_two": 4
+    },
+    "settings": 16,
+    "worlds": 16
+  }
+}

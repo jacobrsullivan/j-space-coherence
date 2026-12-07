@@ -1,0 +1,21 @@
+assay: generated_lookup_order
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+demo_sha256: 2c2cfd2d855dbbfdf0697212d5f48cabf22966023b88f8d5d4531b499fe9bbdb
+design_digest: 2927983f20be473356393b62d09a4ea4f8a7578176bf35a84df7fb1b5682c9d3
+max_tokens: 1536
+panels:
+  measurement:
+  - 2026121515
+  - 64
+  - 37c4bd4d7f79d906b9aaaefa49c1f6267c4bd3719343670b2949a91bf5eb7c62
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-conditional-lookup-order-replication.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-generated-lookup-order-replication.md

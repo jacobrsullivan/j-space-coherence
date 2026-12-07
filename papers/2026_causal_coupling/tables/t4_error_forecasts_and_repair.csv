@@ -1,0 +1,10 @@
+study_id,condition_or_policy,evaluated_units,primary_outcome,baseline_or_control,metric_value,ci_95_or_p
+balanced_collision_transfer_20261204,1-repeat vs 2-2-2 balanced error probe,192,1-rep=182/192; bal=94/192,shuffled_bal=107/192; solver=192/192,AUC 0.8353 -> 0.4878,"[-0.1510, 0.0208]"
+hidden_destination_elicitation_20261204,Cross-template forcedness transfer (4 arms),96,orig=94/96; both=85/93,shuffled_orig=46/96,AUC=0.8026,"[0.2500, 0.4583]"
+hidden_error_score_repair_20261204,L48 norm-matched error-direction subtraction,464,below_zero=464/464,forced_answer_delta=0.0000,0/96 repaired,0.0000 delta across all 7 cells
+within_verdict_error_transfer_20261205,Within-emitted-'No' error ranking,99,residual_AUC=0.5403,entropy_AUC=0.8701,delta=-0.2020,"[-0.3855, -0.0086]"
+s2_injective_error_forecast_20261207,6-source injective constraint error forecast,640,injective_AUC=0.9485,nuisance_AUC=0.8662,+0.0823,"[0.0510, 0.1140] (archive pass)"
+s2_source_assignment_transfer_20261207,Prospective 40-world 6-source transfer,480,injective_AUC=0.9355,nuisance=0.8819; MAP=0.9365,+0.0536,MAP beats marginal averaging; H4 gates false
+s2_verification_ceiling_20261207,1-in-4 verifier quota mathematical ceiling,640,routed_proposed=0.8281,routed_MAP=0.8266,max_oracle_gain=+0.0172,< +0.0500 H4 gate unattainable
+s2_full_support_20261204,LP support-inconsistency selective routing,640,k=160: 497/640; k=320: 558/640,random_k160=481.0; k320=531.0,+0.0250 (k=160),p=0.00155
+s3_natural_monitor_transfer_pilot_20261205,S3 4-hop monitor vs 0-call public solver,896,augmented=877/896 (224 calls),direct=844/896; public_solver=896/896 (0 calls),AUC=0.9338,"[0.0082, 0.0553]"

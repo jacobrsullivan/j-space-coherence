@@ -1,0 +1,41 @@
+{
+  "covered_inside_token": 0,
+  "equality_correct": 87,
+  "files": {
+    "cases.csv.gz": "02ff28ed4b3665fe9963ecf18f49eb5030292ae02c2a42fa2dcee203f14182de",
+    "worlds.csv": "358749034ddbe7b1d22d39e8894f81b46c22de1e79d14630ed0500aa15c47000"
+  },
+  "gain_count_bounds": [
+    -3,
+    22
+  ],
+  "gain_world_weighted_bounds": [
+    -0.03333333333333333,
+    0.23958333333333331
+  ],
+  "inputs": {
+    "config": "5ce8d9b5f2f8ce11525d0668e5b02acd425f485a97d83f2e9b8265a0f2206e2c",
+    "dataset": "358d8f51a0f3f568e8554e3f7385321b35ecc3b1ed2e58b89e1422ebaa954157",
+    "prior": "3a456b546e292f3197b0b85cbf551a2294ca3ddddd6a60367c60c25350a282eb",
+    "raw": "845039ed051f8edd5850629c14a961793824a6eda8937ed6ed3580b59e5d9994",
+    "traces": "9e0dca045223a7e2204d166752e57058e56e118c13eec1fb26c20832a7dcdd69"
+  },
+  "last_two_agree": 90,
+  "measured_agree": 61,
+  "measured_native_correct": 61,
+  "measured_rule_correct": 61,
+  "measured_worlds": 16,
+  "missing_worlds": 13,
+  "native_correct_bounds": [
+    65,
+    90
+  ],
+  "prompts": 90,
+  "scorer": "bb351b5d547fe5bb736f99908d650ca9b442969388fca3eba737771cb19ccacb",
+  "sources": {
+    "archive": 61,
+    "common_fallback": 4,
+    "missing": 25
+  },
+  "worlds": 16
+}

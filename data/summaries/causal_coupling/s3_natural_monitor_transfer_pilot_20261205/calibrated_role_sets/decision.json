@@ -1,0 +1,229 @@
+{
+  "calibration_sha256": "c9eb4979409a5c938ce124c3482da6c48c6be41ae8bc49792d449f87272f18a9",
+  "case_sha256": "62c9b82b4b1bca9415ea6d6a692c0d54407e7c5ffb4f50e04dc91beb16e64f5d",
+  "confidence": {
+    "calls": 37,
+    "detected": 16,
+    "false_alarm_worlds": 20,
+    "false_alarms": 21,
+    "residual_errors": 36
+  },
+  "confidence_threshold": 0.3488319332561879,
+  "held": 896,
+  "held_errors": 52,
+  "readers": {
+    "full": {
+      "complete_worlds": 200,
+      "covered_prompts": 872,
+      "determinate": 249,
+      "empty": 2,
+      "matched": {
+        "baseline": {
+          "calls": 10,
+          "detected": 7,
+          "extra_detected_per_world_95": [
+            -0.026785714285714284,
+            0.03571428571428571
+          ],
+          "false_alarm_worlds": 3,
+          "false_alarms": 3,
+          "relative_residual_reduction": 0.022222222222222254,
+          "residual_errors": 45
+        },
+        "risk": {
+          "calls": 10,
+          "detected": 7,
+          "extra_detected_per_world_95": [
+            -0.03125,
+            0.04017857142857143
+          ],
+          "false_alarm_worlds": 3,
+          "false_alarms": 3,
+          "relative_residual_reduction": 0.022222222222222254,
+          "residual_errors": 45
+        }
+      },
+      "mean_size": [
+        2.4988839285714284,
+        2.4832589285714284
+      ],
+      "qualified": false,
+      "threshold": 0.9810402475808637,
+      "true": {
+        "calls": 10,
+        "detected": 8,
+        "false_alarm_worlds": 2,
+        "false_alarms": 2,
+        "residual_errors": 44
+      },
+      "worlds": 224,
+      "wrong": {
+        "calls": 139,
+        "detected": 3,
+        "false_alarm_worlds": 98,
+        "false_alarms": 136,
+        "residual_errors": 49
+      }
+    },
+    "jpp_centered": {
+      "complete_worlds": 194,
+      "covered_prompts": 863,
+      "determinate": 45,
+      "empty": 0,
+      "matched": {
+        "baseline": {
+          "calls": 1,
+          "detected": 1,
+          "extra_detected_per_world_95": [
+            -0.013392857142857142,
+            0.013392857142857142
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 51
+        },
+        "risk": {
+          "calls": 1,
+          "detected": 1,
+          "extra_detected_per_world_95": [
+            -0.013392857142857142,
+            0.013392857142857142
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 51
+        }
+      },
+      "mean_size": [
+        4.400669642857143,
+        4.371651785714286
+      ],
+      "qualified": false,
+      "threshold": 0.997571149840951,
+      "true": {
+        "calls": 1,
+        "detected": 1,
+        "false_alarm_worlds": 0,
+        "false_alarms": 0,
+        "residual_errors": 51
+      },
+      "worlds": 224,
+      "wrong": {
+        "calls": 9,
+        "detected": 0,
+        "false_alarm_worlds": 9,
+        "false_alarms": 9,
+        "residual_errors": 52
+      }
+    },
+    "ordinary_centered": {
+      "complete_worlds": 203,
+      "covered_prompts": 874,
+      "determinate": 0,
+      "empty": 0,
+      "matched": {
+        "baseline": {
+          "calls": 0,
+          "detected": 0,
+          "extra_detected_per_world_95": [
+            0.0,
+            0.0
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 52
+        },
+        "risk": {
+          "calls": 0,
+          "detected": 0,
+          "extra_detected_per_world_95": [
+            0.0,
+            0.0
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 52
+        }
+      },
+      "mean_size": [
+        6.40625,
+        6.474330357142857
+      ],
+      "qualified": false,
+      "threshold": 0.9983578566461802,
+      "true": {
+        "calls": 0,
+        "detected": 0,
+        "false_alarm_worlds": 0,
+        "false_alarms": 0,
+        "residual_errors": 52
+      },
+      "worlds": 224,
+      "wrong": {
+        "calls": 0,
+        "detected": 0,
+        "false_alarm_worlds": 0,
+        "false_alarms": 0,
+        "residual_errors": 52
+      }
+    },
+    "random": {
+      "complete_worlds": 209,
+      "covered_prompts": 879,
+      "determinate": 0,
+      "empty": 0,
+      "matched": {
+        "baseline": {
+          "calls": 0,
+          "detected": 0,
+          "extra_detected_per_world_95": [
+            0.0,
+            0.0
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 52
+        },
+        "risk": {
+          "calls": 0,
+          "detected": 0,
+          "extra_detected_per_world_95": [
+            0.0,
+            0.0
+          ],
+          "false_alarm_worlds": 0,
+          "false_alarms": 0,
+          "relative_residual_reduction": 0.0,
+          "residual_errors": 52
+        }
+      },
+      "mean_size": [
+        7.1953125,
+        7.234375
+      ],
+      "qualified": false,
+      "threshold": 0.9983908666763455,
+      "true": {
+        "calls": 0,
+        "detected": 0,
+        "false_alarm_worlds": 0,
+        "false_alarms": 0,
+        "residual_errors": 52
+      },
+      "worlds": 224,
+      "wrong": {
+        "calls": 0,
+        "detected": 0,
+        "false_alarm_worlds": 0,
+        "false_alarms": 0,
+        "residual_errors": 52
+      }
+    }
+  },
+  "source_sha256": "5063f92531bd11b32f07fde60cd1e1d3092dfa3b9a8e75c70ee1c782e1f9095d"
+}

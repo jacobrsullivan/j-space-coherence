@@ -1,0 +1,46 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "assignments.json": {
+      "sha256": "cd61995b2c9e62b4453362b99e3654296adf0d64f7429ac92f551a1cb43e4f28",
+      "size_bytes": 1555705
+    },
+    "capture.json": {
+      "sha256": "538aec674eb80ffe529cf56bb59f068518dbabbcd68be5e926bdf49a622745f5",
+      "size_bytes": 5162
+    },
+    "features.parquet": {
+      "sha256": "1ded2f41cd4538f5c31f624acbc33c5fc49624e0b3278aab335a44b8e338f5a3",
+      "size_bytes": 2226039
+    },
+    "sha256sums.txt": {
+      "sha256": "b9e37dcc4d4b1ea3f0bcc3c8154722cfe7b4ea7ee79c28bea309864cbd6eed5e",
+      "size_bytes": 358
+    }
+  },
+  "completed_at_utc": "2026-12-05T14:29:30.564841+00:00",
+  "dataset_id": "two_route_slots_v1",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 81152
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.6-27b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "route_slots_replication_20261205",
+  "started_at_utc": "2026-12-05T14:09:01.989366+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

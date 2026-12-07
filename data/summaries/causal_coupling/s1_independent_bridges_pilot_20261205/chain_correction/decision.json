@@ -1,0 +1,551 @@
+{
+  "arms": {
+    "direct_all": {
+      "0": {
+        "acted": 3,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 9
+      },
+      "1": {
+        "acted": 3,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 14
+      },
+      "2": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 13
+      },
+      "all": {
+        "acted": 9,
+        "correct": 668,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 9,
+        "unresolved": 36
+      }
+    },
+    "direct_both": {
+      "0": {
+        "acted": 3,
+        "correct": 221,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 1,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 9
+      },
+      "1": {
+        "acted": 6,
+        "correct": 220,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 3,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 10
+      },
+      "2": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 13
+      },
+      "all": {
+        "acted": 12,
+        "correct": 663,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 4,
+        "out": 0,
+        "repaired": 8,
+        "unresolved": 32
+      }
+    },
+    "direct_first_bridge": {
+      "0": {
+        "acted": 2,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 4
+      },
+      "1": {
+        "acted": 4,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 1,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 3
+      },
+      "2": {
+        "acted": 4,
+        "correct": 223,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 4,
+        "unresolved": 3
+      },
+      "all": {
+        "acted": 10,
+        "correct": 667,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 1,
+        "out": 0,
+        "repaired": 9,
+        "unresolved": 10
+      }
+    },
+    "direct_rotated": {
+      "0": {
+        "acted": 3,
+        "correct": 219,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 2,
+        "out": 0,
+        "repaired": 1,
+        "unresolved": 220
+      },
+      "1": {
+        "acted": 3,
+        "correct": 217,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 3,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 220
+      },
+      "2": {
+        "acted": 2,
+        "correct": 217,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 2,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 219
+      },
+      "all": {
+        "acted": 8,
+        "correct": 653,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 7,
+        "out": 0,
+        "repaired": 1,
+        "unresolved": 659
+      }
+    },
+    "direct_second_bridge": {
+      "0": {
+        "acted": 8,
+        "correct": 212,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 8,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 17
+      },
+      "1": {
+        "acted": 14,
+        "correct": 208,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 13,
+        "out": 0,
+        "repaired": 1,
+        "unresolved": 14
+      },
+      "2": {
+        "acted": 10,
+        "correct": 209,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 10,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 15
+      },
+      "all": {
+        "acted": 32,
+        "correct": 629,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 31,
+        "out": 0,
+        "repaired": 1,
+        "unresolved": 46
+      }
+    },
+    "direct_source_only": {
+      "0": {
+        "acted": 4,
+        "correct": 224,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 4,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 4,
+        "correct": 224,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 4,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 5,
+        "correct": 224,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 5,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 13,
+        "correct": 672,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 13,
+        "unresolved": 0
+      }
+    },
+    "direct_structure": {
+      "0": {
+        "acted": 0,
+        "correct": 220,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 224
+      },
+      "1": {
+        "acted": 0,
+        "correct": 220,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 224
+      },
+      "2": {
+        "acted": 0,
+        "correct": 219,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 224
+      },
+      "all": {
+        "acted": 0,
+        "correct": 659,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 0,
+        "unresolved": 672
+      }
+    },
+    "verify_both": {
+      "0": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 6,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 12,
+        "correct": 667,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 8,
+        "unresolved": 0
+      }
+    },
+    "verify_confidence": {
+      "0": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 6,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 3,
+        "correct": 221,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 12,
+        "correct": 666,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 7,
+        "unresolved": 0
+      }
+    },
+    "verify_first_bridge": {
+      "0": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 6,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 12,
+        "correct": 667,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 8,
+        "unresolved": 0
+      }
+    },
+    "verify_second_bridge": {
+      "0": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 6,
+        "correct": 223,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 3,
+        "correct": 221,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 12,
+        "correct": 666,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 7,
+        "unresolved": 0
+      }
+    },
+    "verify_source_only": {
+      "0": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 2,
+        "unresolved": 0
+      },
+      "1": {
+        "acted": 6,
+        "correct": 224,
+        "errors": 4,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 4,
+        "unresolved": 0
+      },
+      "2": {
+        "acted": 3,
+        "correct": 222,
+        "errors": 5,
+        "n": 224,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 3,
+        "unresolved": 0
+      },
+      "all": {
+        "acted": 12,
+        "correct": 668,
+        "errors": 13,
+        "n": 672,
+        "new_errors": 0,
+        "out": 0,
+        "repaired": 9,
+        "unresolved": 0
+      }
+    }
+  },
+  "candidate": false,
+  "contrasts": {
+    "direct_first_bridge": {
+      "gain": -0.005952380952380952,
+      "world_95": [
+        -0.01491815476190475,
+        0.0
+      ]
+    },
+    "direct_second_bridge": {
+      "gain": 0.05059523809523809,
+      "world_95": [
+        0.01636904761904762,
+        0.09523809523809525
+      ]
+    },
+    "direct_source_only": {
+      "gain": -0.013392857142857142,
+      "world_95": [
+        -0.03571428571428571,
+        0.0
+      ]
+    },
+    "verify_confidence": {
+      "gain": 0.001488095238095238,
+      "world_95": [
+        0.0,
+        0.004464285714285714
+      ]
+    },
+    "verify_source_only": {
+      "gain": -0.001488095238095238,
+      "world_95": [
+        -0.004464285714285714,
+        0.0
+      ]
+    }
+  },
+  "error_worlds": 3,
+  "errors": 13,
+  "n": 672,
+  "public_correct": 672,
+  "worlds": 28
+}

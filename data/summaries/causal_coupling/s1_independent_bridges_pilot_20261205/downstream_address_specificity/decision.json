@@ -1,0 +1,113 @@
+{
+  "manifest": "ed89d5d5a790c43030c3c855974e1ad5b49c2b3972c79e9f095d043e3aebc1c2",
+  "natural": {
+    "attention": {
+      "maps": {
+        "0": {
+          "both": 210,
+          "early": 215,
+          "early_pair_n": 112,
+          "early_pairs": 103,
+          "late": 215,
+          "late_pair_n": 112,
+          "late_pairs": 104,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        },
+        "1": {
+          "both": 214,
+          "early": 215,
+          "early_pair_n": 112,
+          "early_pairs": 103,
+          "late": 220,
+          "late_pair_n": 112,
+          "late_pairs": 108,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        },
+        "2": {
+          "both": 215,
+          "early": 217,
+          "early_pair_n": 112,
+          "early_pairs": 105,
+          "late": 221,
+          "late_pair_n": 112,
+          "late_pairs": 109,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        }
+      },
+      "qualified": true,
+      "total": {
+        "both": 639,
+        "early": 647,
+        "early_pair_n": 336,
+        "early_pairs": 311,
+        "late": 656,
+        "late_pair_n": 336,
+        "late_pairs": 321,
+        "n": 672,
+        "ties": 0,
+        "worlds": 28
+      }
+    },
+    "shuffled": {
+      "maps": {
+        "0": {
+          "both": 0,
+          "early": 26,
+          "early_pair_n": 112,
+          "early_pairs": 0,
+          "late": 1,
+          "late_pair_n": 112,
+          "late_pairs": 0,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        },
+        "1": {
+          "both": 0,
+          "early": 26,
+          "early_pair_n": 112,
+          "early_pairs": 0,
+          "late": 2,
+          "late_pair_n": 112,
+          "late_pairs": 0,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        },
+        "2": {
+          "both": 2,
+          "early": 28,
+          "early_pair_n": 112,
+          "early_pairs": 0,
+          "late": 7,
+          "late_pair_n": 112,
+          "late_pairs": 0,
+          "n": 224,
+          "ties": 0,
+          "worlds": 28
+        }
+      },
+      "qualified": false,
+      "total": {
+        "both": 2,
+        "early": 80,
+        "early_pair_n": 336,
+        "early_pairs": 0,
+        "late": 10,
+        "late_pair_n": 336,
+        "late_pairs": 0,
+        "n": 672,
+        "ties": 0,
+        "worlds": 28
+      }
+    }
+  },
+  "natural_sha256": "b105dfe1fb9995df44c7aac6778b8c196effd6ca4078f472bac7f48ff36038ec",
+  "reader": "bbdc8a072797b3ed91654abba93c91b8efb247f4aa9166dafd81a13ed65fc03b"
+}

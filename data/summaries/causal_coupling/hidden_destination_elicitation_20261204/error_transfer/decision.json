@@ -1,0 +1,398 @@
+{
+  "both": {
+    "contrasts": {
+      "entropy": {
+        "delta": 0.3125,
+        "schedules": [
+          0.27083333333333337,
+          0.3541666666666667
+        ],
+        "world_95": [
+          0.1976562500000001,
+          0.42708333333333337
+        ]
+      },
+      "low_margin": {
+        "delta": 0.29166666666666663,
+        "schedules": [
+          0.25,
+          0.33333333333333337
+        ],
+        "world_95": [
+          0.1875,
+          0.39583333333333337
+        ]
+      },
+      "shuffled": {
+        "delta": 0.3541666666666667,
+        "schedules": [
+          0.33333333333333337,
+          0.37500000000000006
+        ],
+        "world_95": [
+          0.25,
+          0.45833333333333337
+        ]
+      }
+    },
+    "eligible_pairs": 93,
+    "errors": 93,
+    "forcedness_interaction": {
+      "matched_first": 87,
+      "matched_second": 90,
+      "median_contrast_l2": 3.936873279100076,
+      "median_cosine": 0.11433616451983836,
+      "median_log_odds": 5.500127586175439,
+      "passed": true,
+      "perfect_order": 16,
+      "positive": 31,
+      "schedule_median_log_odds": [
+        5.856915264156413,
+        5.134860074421725
+      ],
+      "shuffled_positive": 21,
+      "sign_ci": [
+        0.125,
+        0.5
+      ],
+      "sign_delta": 0.3125,
+      "sign_p": 7.683411240577698e-09,
+      "worlds": 32,
+      "zero": 0
+    },
+    "named_forced_correct": 7,
+    "pass_incremental": false,
+    "pass_rank": false,
+    "prompts": 192,
+    "scores": {
+      "entropy": {
+        "correct_pairs": 55,
+        "error_auc": 0.551754100141197,
+        "forcedness_auc": 0.5815972222222222
+      },
+      "low_margin": {
+        "correct_pairs": 57,
+        "error_auc": 0.5784729010535461,
+        "forcedness_auc": 0.6089409722222221
+      },
+      "residual": {
+        "brier": 0.44463353799803124,
+        "correct_pairs": 85,
+        "error_auc": 0.7846203975236232,
+        "forcedness_auc": 0.7698567708333333,
+        "log_loss": 4.092121160192981
+      },
+      "shuffled": {
+        "brier": 0.39484553332066574,
+        "correct_pairs": 51,
+        "error_auc": 0.5387205387205387,
+        "forcedness_auc": 0.5403645833333333,
+        "log_loss": 1.578540966191043
+      },
+      "solver": {
+        "brier": 0.0,
+        "correct_pairs": 93,
+        "error_auc": 1.0,
+        "forcedness_auc": 0.984375,
+        "log_loss": 2.2204460492503136e-16
+      }
+    }
+  },
+  "examples": {
+    "contrasts": {
+      "entropy": {
+        "delta": 0.5729166666666667,
+        "schedules": [
+          0.6041666666666667,
+          0.5416666666666667
+        ],
+        "world_95": [
+          0.5,
+          0.6458333333333334
+        ]
+      },
+      "low_margin": {
+        "delta": 0.53125,
+        "schedules": [
+          0.5208333333333334,
+          0.5416666666666667
+        ],
+        "world_95": [
+          0.44791666666666674,
+          0.6145833333333334
+        ]
+      },
+      "shuffled": {
+        "delta": 0.48958333333333337,
+        "schedules": [
+          0.5,
+          0.4791666666666667
+        ],
+        "world_95": [
+          0.3854166666666667,
+          0.59375
+        ]
+      }
+    },
+    "eligible_pairs": 96,
+    "errors": 96,
+    "forcedness_interaction": {
+      "matched_first": 92,
+      "matched_second": 94,
+      "median_contrast_l2": 3.301008688974225,
+      "median_cosine": 0.1764940841446247,
+      "median_log_odds": 6.727932862750485,
+      "passed": true,
+      "perfect_order": 24,
+      "positive": 32,
+      "schedule_median_log_odds": [
+        6.604916959297165,
+        7.099785160987467
+      ],
+      "shuffled_positive": 18,
+      "sign_ci": [
+        0.25,
+        0.59375
+      ],
+      "sign_delta": 0.4375,
+      "sign_p": 2.3283064365386963e-10,
+      "worlds": 32,
+      "zero": 0
+    },
+    "named_forced_correct": 6,
+    "pass_incremental": true,
+    "pass_rank": true,
+    "prompts": 192,
+    "scores": {
+      "entropy": {
+        "correct_pairs": 37,
+        "error_auc": 0.4551866319444444,
+        "forcedness_auc": 0.4551866319444444
+      },
+      "low_margin": {
+        "correct_pairs": 41,
+        "error_auc": 0.4569227430555556,
+        "forcedness_auc": 0.4569227430555556
+      },
+      "residual": {
+        "brier": 0.31412705815878905,
+        "correct_pairs": 92,
+        "error_auc": 0.8204210069444444,
+        "forcedness_auc": 0.8204210069444444,
+        "log_loss": 1.9275319638439194
+      },
+      "shuffled": {
+        "brier": 0.4618286921470509,
+        "correct_pairs": 45,
+        "error_auc": 0.4969618055555556,
+        "forcedness_auc": 0.4969618055555556,
+        "log_loss": 2.1710969703251064
+      },
+      "solver": {
+        "brier": 0.0,
+        "correct_pairs": 96,
+        "error_auc": 1.0,
+        "forcedness_auc": 1.0,
+        "log_loss": 2.2204460492503136e-16
+      }
+    }
+  },
+  "list": {
+    "contrasts": {
+      "entropy": {
+        "delta": 0.4479166666666667,
+        "schedules": [
+          0.43750000000000006,
+          0.45833333333333337
+        ],
+        "world_95": [
+          0.375,
+          0.5208333333333334
+        ]
+      },
+      "low_margin": {
+        "delta": 0.40625,
+        "schedules": [
+          0.4375,
+          0.37500000000000006
+        ],
+        "world_95": [
+          0.3330729166666667,
+          0.48958333333333337
+        ]
+      },
+      "shuffled": {
+        "delta": 0.47916666666666674,
+        "schedules": [
+          0.43750000000000006,
+          0.5208333333333334
+        ],
+        "world_95": [
+          0.40625,
+          0.5520833333333335
+        ]
+      }
+    },
+    "eligible_pairs": 96,
+    "errors": 96,
+    "forcedness_interaction": {
+      "matched_first": 93,
+      "matched_second": 88,
+      "median_contrast_l2": 2.5141184703547386,
+      "median_cosine": 0.16992593280859586,
+      "median_log_odds": 4.869492796313392,
+      "passed": true,
+      "perfect_order": 18,
+      "positive": 32,
+      "schedule_median_log_odds": [
+        5.310191258226071,
+        4.639840211703443
+      ],
+      "shuffled_positive": 14,
+      "sign_ci": [
+        0.40625,
+        0.75
+      ],
+      "sign_delta": 0.5625,
+      "sign_p": 2.3283064365386963e-10,
+      "worlds": 32,
+      "zero": 0
+    },
+    "named_forced_correct": 8,
+    "pass_incremental": true,
+    "pass_rank": true,
+    "prompts": 192,
+    "scores": {
+      "entropy": {
+        "correct_pairs": 50,
+        "error_auc": 0.5021701388888888,
+        "forcedness_auc": 0.5021701388888888
+      },
+      "low_margin": {
+        "correct_pairs": 54,
+        "error_auc": 0.5370008680555556,
+        "forcedness_auc": 0.5370008680555556
+      },
+      "residual": {
+        "brier": 0.20206448413552602,
+        "correct_pairs": 93,
+        "error_auc": 0.8060980902777778,
+        "forcedness_auc": 0.8060980902777778,
+        "log_loss": 0.8575143359513319
+      },
+      "shuffled": {
+        "brier": 0.39861177385518093,
+        "correct_pairs": 47,
+        "error_auc": 0.4971788194444445,
+        "forcedness_auc": 0.4971788194444445,
+        "log_loss": 1.5407068701371331
+      },
+      "solver": {
+        "brier": 0.0,
+        "correct_pairs": 96,
+        "error_auc": 1.0,
+        "forcedness_auc": 1.0,
+        "log_loss": 2.2204460492503136e-16
+      }
+    }
+  },
+  "original": {
+    "contrasts": {
+      "entropy": {
+        "delta": 0.5520833333333334,
+        "schedules": [
+          0.5833333333333334,
+          0.5208333333333334
+        ],
+        "world_95": [
+          0.47916666666666674,
+          0.625
+        ]
+      },
+      "low_margin": {
+        "delta": 0.5520833333333335,
+        "schedules": [
+          0.6041666666666667,
+          0.5
+        ],
+        "world_95": [
+          0.5,
+          0.6041666666666667
+        ]
+      },
+      "shuffled": {
+        "delta": 0.5,
+        "schedules": [
+          0.4791666666666667,
+          0.5208333333333334
+        ],
+        "world_95": [
+          0.40625,
+          0.59375
+        ]
+      }
+    },
+    "eligible_pairs": 96,
+    "errors": 96,
+    "forcedness_interaction": {
+      "matched_first": 94,
+      "matched_second": 95,
+      "median_contrast_l2": 2.2123581210920777,
+      "median_cosine": 0.19152027392616455,
+      "median_log_odds": 5.618341593028643,
+      "passed": true,
+      "perfect_order": 23,
+      "positive": 32,
+      "schedule_median_log_odds": [
+        6.199413552597681,
+        4.938791234341637
+      ],
+      "shuffled_positive": 7,
+      "sign_ci": [
+        0.625,
+        0.90625
+      ],
+      "sign_delta": 0.78125,
+      "sign_p": 2.3283064365386963e-10,
+      "worlds": 32,
+      "zero": 0
+    },
+    "named_forced_correct": 8,
+    "pass_incremental": true,
+    "pass_rank": true,
+    "prompts": 192,
+    "scores": {
+      "entropy": {
+        "correct_pairs": 41,
+        "error_auc": 0.4673394097222222,
+        "forcedness_auc": 0.4673394097222222
+      },
+      "low_margin": {
+        "correct_pairs": 41,
+        "error_auc": 0.5084092881944444,
+        "forcedness_auc": 0.5084092881944444
+      },
+      "residual": {
+        "brier": 0.23217868938202543,
+        "correct_pairs": 94,
+        "error_auc": 0.8026258680555556,
+        "forcedness_auc": 0.8026258680555556,
+        "log_loss": 0.9710671331695416
+      },
+      "shuffled": {
+        "brier": 0.40170588710081573,
+        "correct_pairs": 46,
+        "error_auc": 0.470703125,
+        "forcedness_auc": 0.470703125,
+        "log_loss": 1.4360197925058522
+      },
+      "solver": {
+        "brier": 0.0,
+        "correct_pairs": 96,
+        "error_auc": 1.0,
+        "forcedness_auc": 1.0,
+        "log_loss": 2.2204460492503136e-16
+      }
+    }
+  }
+}

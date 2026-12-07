@@ -1,0 +1,20 @@
+dataset_source: post_map_bridge_fit_20261204
+inputs:
+  post_map_bridge_fit_20261204:
+  - assignments.json
+  - features.parquet
+  - residuals.npy
+  - answers.parquet
+  - capture.json
+partitions:
+- fit
+plan: docs/plans/implementation-plan-2026-12-04-v1-post-map-coupling.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-post-map-coupling.md
+required_outputs:
+- trials.csv
+- pairs.csv
+- worlds.csv
+- decision.json
+- verification.json
+run_id: post_map_coupling_20261204_r2
+seed: 2026122207

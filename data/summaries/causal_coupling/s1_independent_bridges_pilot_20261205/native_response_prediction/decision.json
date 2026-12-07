@@ -1,0 +1,166 @@
+{
+  "dataset": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+  "domain": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Port",
+    "Peak",
+    "Ridge",
+    "Glen",
+    "Vale",
+    "Cove",
+    "Bay",
+    "Cape",
+    "Ford",
+    "Reef",
+    "Cliff",
+    "Arch"
+  ],
+  "files": {
+    "config.json": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+    "model-00008-of-00015.safetensors": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+    "model-00015-of-00015.safetensors": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9",
+    "model.safetensors.index.json": "a8ad2c26fb707ff8c245806315b03e3b4b74595528492423af5dae0ce39b4d9b",
+    "qwen3.6-27b/lens.pt": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed"
+  },
+  "groups": {
+    "middle_table": {
+      "collision": {
+        "gains": {
+          "ordinary": {
+            "mse": {
+              "gain": 0.10620802487297995,
+              "world_95": [
+                0.03249711922582126,
+                0.19387502258832218
+              ]
+            }
+          },
+          "zero": {
+            "mse": {
+              "gain": 0.6865158406428256,
+              "world_95": [
+                0.36919440664064873,
+                1.0944463710448271
+              ]
+            }
+          }
+        },
+        "n": 112,
+        "scores": {
+          "jpp": {
+            "cosine": 0.7020300909347037,
+            "native_rms": 1.188473123407599,
+            "rmse": 0.8520284762960616,
+            "scale": 0.894840131950264
+          },
+          "ordinary": {
+            "cosine": 0.6463956940258336,
+            "native_rms": 1.188473123407599,
+            "rmse": 0.9122283427368217,
+            "scale": 1.1484445181422502
+          },
+          "zero": {
+            "cosine": null,
+            "native_rms": 1.188473123407599,
+            "rmse": 1.188473123407599,
+            "scale": null
+          }
+        },
+        "worlds": 28
+      },
+      "separated": {
+        "gains": {
+          "ordinary": {
+            "margin_error": {
+              "gain": 2.623076551194702,
+              "world_95": [
+                1.8455241389705666,
+                3.3620597366243596
+              ]
+            },
+            "mse": {
+              "gain": 0.9497439778996685,
+              "world_95": [
+                0.6541209287539429,
+                1.2613070403759217
+              ]
+            }
+          },
+          "zero": {
+            "margin_error": {
+              "gain": 11.75827803622399,
+              "world_95": [
+                10.902588261504258,
+                12.631280693092517
+              ]
+            },
+            "mse": {
+              "gain": 7.443505496413273,
+              "world_95": [
+                6.6758776355065415,
+                8.182041210951263
+              ]
+            }
+          }
+        },
+        "n": 224,
+        "scores": {
+          "jpp": {
+            "both_maps_agree": 112,
+            "both_maps_oriented": 112,
+            "cosine": 0.9062235585025815,
+            "mae": 2.8550908538912023,
+            "map_pairs": 112,
+            "n_large": 224,
+            "native_both_maps_oriented": 112,
+            "native_rms": 3.01165541971918,
+            "observed_margin": 14.613368890115193,
+            "predicted_margin": 13.687074743743453,
+            "rmse": 1.2753677394032816,
+            "scale": 0.9742396874113773,
+            "sign_matches_large": 224
+          },
+          "ordinary": {
+            "both_maps_agree": 112,
+            "both_maps_oriented": 112,
+            "cosine": 0.8751422575430013,
+            "mae": 5.478167405085904,
+            "map_pairs": 112,
+            "n_large": 224,
+            "native_both_maps_oriented": 112,
+            "native_rms": 3.01165541971918,
+            "observed_margin": 14.613368890115193,
+            "predicted_margin": 9.278964162937232,
+            "rmse": 1.6050878009038339,
+            "scale": 1.3428257895322857,
+            "sign_matches_large": 224
+          },
+          "zero": {
+            "both_maps_agree": 0,
+            "both_maps_oriented": 0,
+            "cosine": null,
+            "mae": 14.613368890115193,
+            "map_pairs": 112,
+            "n_large": 224,
+            "native_both_maps_oriented": 112,
+            "native_rms": 3.01165541971918,
+            "observed_margin": 14.613368890115193,
+            "predicted_margin": 0.0,
+            "rmse": 3.01165541971918,
+            "scale": null,
+            "sign_matches_large": 0
+          }
+        },
+        "worlds": 28
+      }
+    }
+  },
+  "mode": "natural",
+  "qualified": true,
+  "run": "s1_independent_bridges_pilot_20261205"
+}

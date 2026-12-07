@@ -1,0 +1,129 @@
+{
+  "dataset_sha256": "4cc1a08c572e2f3287134e0c6945a6a15de60a9bca8de03d4f165d9be9bf73ce",
+  "design_sha256": "2927983f20be473356393b62d09a4ea4f8a7578176bf35a84df7fb1b5682c9d3",
+  "earlier": {
+    "all_natural_generation_correct": {
+      "recipient_active": 128,
+      "recipient_sentinel": 128,
+      "source_only_active": 128,
+      "source_only_sentinel": 128
+    },
+    "cell_counts": {
+      "active_first": 0,
+      "active_last": 0,
+      "sentinel_first": 0,
+      "sentinel_last": 0
+    },
+    "detail": {
+      "active_printed_first": {
+        "both_lookup_words_correct": 64,
+        "correct_first_generated_word": 64,
+        "correct_map_answers": 28,
+        "upstream_hits": 192,
+        "wrong_destination_counts": {
+          "original_sentinel": 163,
+          "other": 1
+        },
+        "wrong_maps_after_lookup_error": 0,
+        "wrong_maps_after_two_correct_words": 164
+      },
+      "sentinel_printed_first": {
+        "both_lookup_words_correct": 64,
+        "correct_first_generated_word": 64,
+        "correct_map_answers": 191,
+        "upstream_hits": 192,
+        "wrong_destination_counts": {
+          "original_sentinel": 1
+        },
+        "wrong_maps_after_lookup_error": 0,
+        "wrong_maps_after_two_correct_words": 1
+      }
+    },
+    "model": "Qwen/Qwen3.5-9B",
+    "natural_maps_by_order": {
+      "active_first": 1,
+      "active_last": 63
+    },
+    "pass_policy": true,
+    "policy": {
+      "high": 1.0261683197199087,
+      "low": 0.9113316802800913,
+      "mean": 0.96875,
+      "schedule_values": [
+        1.0,
+        0.9375,
+        0.9375,
+        1.0
+      ]
+    },
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "effect_difference": {
+    "interval": [
+      -0.5374035329531388,
+      -0.21259646704686114
+    ],
+    "mean": -0.375,
+    "paired_schedules": [
+      -0.5,
+      -0.25,
+      -0.375,
+      -0.375
+    ]
+  },
+  "larger": {
+    "all_natural_generation_correct": {
+      "recipient_active": 128,
+      "recipient_sentinel": 128,
+      "source_only_active": 128,
+      "source_only_sentinel": 128
+    },
+    "cell_counts": {
+      "active_first": 0,
+      "active_last": 17,
+      "sentinel_first": 0,
+      "sentinel_last": 4
+    },
+    "detail": {
+      "active_printed_first": {
+        "both_lookup_words_correct": 64,
+        "correct_first_generated_word": 64,
+        "correct_map_answers": 137,
+        "upstream_hits": 192,
+        "wrong_destination_counts": {
+          "original_sentinel": 55
+        },
+        "wrong_maps_after_lookup_error": 0,
+        "wrong_maps_after_two_correct_words": 55
+      },
+      "sentinel_printed_first": {
+        "both_lookup_words_correct": 64,
+        "correct_first_generated_word": 64,
+        "correct_map_answers": 192,
+        "upstream_hits": 192,
+        "wrong_destination_counts": {},
+        "wrong_maps_after_lookup_error": 0,
+        "wrong_maps_after_two_correct_words": 0
+      }
+    },
+    "model": "Qwen/Qwen3.6-27B",
+    "natural_maps_by_order": {
+      "active_first": 26,
+      "active_last": 64
+    },
+    "pass_policy": true,
+    "policy": {
+      "high": 0.7221412660475326,
+      "low": 0.46535873395246746,
+      "mean": 0.59375,
+      "schedule_values": [
+        0.5,
+        0.6875,
+        0.5625,
+        0.625
+      ]
+    },
+    "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+  },
+  "worlds": 64
+}

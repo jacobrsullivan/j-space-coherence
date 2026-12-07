@@ -1,0 +1,24 @@
+assay: hidden_error_score_repair
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 77d622211844e42da106dcd7d9fad0d2fc9483ee8e9d716e2c7e592f8c544a74
+layer: 48
+max_tokens: 1536
+norm_cap: 4.93489780877576
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-hidden-error-score-intervention.md
+random_seed: 2026122813
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-hidden-error-score-repair.md
+schedules: 2
+score_target: -3.500124839600704
+seed: 2026122811
+weight_norm: 11.944023893403473
+weights: results/summaries/hidden_error_score_intervention_design_20261204/error_directions.npz
+weights_sha256: 099b2616de9bade083b2d75a66eca9b811a85d1971948d090ff63f253f3860d2

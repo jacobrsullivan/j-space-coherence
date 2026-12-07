@@ -1,0 +1,273 @@
+{
+  "heads": {
+    "jpp_slot_a.npz": {
+      "choices": [
+        {
+          "C": 1.0,
+          "schedule": 0,
+          "tau": 0.827114999294281
+        },
+        {
+          "C": 1.0,
+          "schedule": 1,
+          "tau": 0.8712117969989777
+        },
+        {
+          "C": 10.0,
+          "schedule": 2,
+          "tau": 0.8714041709899902
+        },
+        {
+          "C": 1.0,
+          "schedule": 3,
+          "tau": 0.8761605620384216
+        }
+      ],
+      "sha256": "7ba4b3b7ab8e7b10e8b4f542ed9b3615f7fcb99a030c007ddc084c119b886f74"
+    },
+    "jpp_slot_b.npz": {
+      "choices": [
+        {
+          "C": 10.0,
+          "schedule": 0,
+          "tau": 0.8547247052192688
+        },
+        {
+          "C": 1.0,
+          "schedule": 1,
+          "tau": 0.8963573575019836
+        },
+        {
+          "C": 1.0,
+          "schedule": 2,
+          "tau": 0.901462584733963
+        },
+        {
+          "C": 10.0,
+          "schedule": 3,
+          "tau": 0.881257563829422
+        }
+      ],
+      "sha256": "b71e0819b5bb136965a3972f6fc025696ccd81a9b6a42af991f000a419b10396"
+    },
+    "jpp_slot_shuffled_a.npz": {
+      "choices": [
+        {
+          "C": 1.0,
+          "schedule": 0,
+          "tau": 0.822719007730484
+        },
+        {
+          "C": 0.01,
+          "schedule": 1,
+          "tau": 0.7756770253181458
+        },
+        {
+          "C": 0.01,
+          "schedule": 2,
+          "tau": 0.7544229626655579
+        },
+        {
+          "C": 0.01,
+          "schedule": 3,
+          "tau": 0.7692159712314606
+        }
+      ],
+      "sha256": "23877b22fde397be177a4898765e29cff6591c4b02ae693eff8be54ccf7de373"
+    },
+    "jpp_slot_shuffled_b.npz": {
+      "choices": [
+        {
+          "C": 0.1,
+          "schedule": 0,
+          "tau": 0.7786150574684143
+        },
+        {
+          "C": 0.01,
+          "schedule": 1,
+          "tau": 0.8006197810173035
+        },
+        {
+          "C": 0.1,
+          "schedule": 2,
+          "tau": 0.7896251976490021
+        },
+        {
+          "C": 0.01,
+          "schedule": 3,
+          "tau": 0.831644594669342
+        }
+      ],
+      "sha256": "c7316bfc790d0142846c91728367da988a316b3fc79fde8e4978c549d5c76438"
+    },
+    "random_subspace_a.npz": {
+      "choices": [
+        {
+          "C": 1.0,
+          "schedule": 0,
+          "tau": 0.8794355988502502
+        },
+        {
+          "C": 1.0,
+          "schedule": 1,
+          "tau": 0.8334427177906036
+        },
+        {
+          "C": 10.0,
+          "schedule": 2,
+          "tau": 0.8962199687957764
+        },
+        {
+          "C": 10.0,
+          "schedule": 3,
+          "tau": 0.8491884469985962
+        }
+      ],
+      "sha256": "d14e63444e2b919e54b58b3312bec3f8dc577506f57ea716983ad61ee719c38c"
+    },
+    "random_subspace_b.npz": {
+      "choices": [
+        {
+          "C": 10.0,
+          "schedule": 0,
+          "tau": 0.8871497511863708
+        },
+        {
+          "C": 10.0,
+          "schedule": 1,
+          "tau": 0.9020169079303741
+        },
+        {
+          "C": 1.0,
+          "schedule": 2,
+          "tau": 0.829025536775589
+        },
+        {
+          "C": 1.0,
+          "schedule": 3,
+          "tau": 0.8503621816635132
+        }
+      ],
+      "sha256": "69645d32735228a5d0e39014d02835f883275d08cef53a140704564c6a31940f"
+    },
+    "residual_a.npz": {
+      "choices": [
+        {
+          "C": 0.1,
+          "schedule": 0,
+          "tau": 0.29883258044719696
+        },
+        {
+          "C": 0.1,
+          "schedule": 1,
+          "tau": 0.5308091938495636
+        },
+        {
+          "C": 0.1,
+          "schedule": 2,
+          "tau": 0.5520041882991791
+        },
+        {
+          "C": 0.1,
+          "schedule": 3,
+          "tau": 0.4323250949382782
+        }
+      ],
+      "sha256": "fdde70c068145c62a28ab35d222a6b4651c59615d5081f90cf57827db169bfb9"
+    },
+    "residual_b.npz": {
+      "choices": [
+        {
+          "C": 0.01,
+          "schedule": 0,
+          "tau": 0.4248555153608322
+        },
+        {
+          "C": 0.01,
+          "schedule": 1,
+          "tau": 0.5315871238708496
+        },
+        {
+          "C": 0.01,
+          "schedule": 2,
+          "tau": 0.40288785099983215
+        },
+        {
+          "C": 0.01,
+          "schedule": 3,
+          "tau": 0.4138961434364319
+        }
+      ],
+      "sha256": "4f5d5dbfd58fb332553cd213d8c18c300f42b6649fff63e4a14a80661da810c3"
+    },
+    "residual_shuffled_a.npz": {
+      "choices": [
+        {
+          "C": 0.1,
+          "schedule": 0,
+          "tau": 0.4924752861261368
+        },
+        {
+          "C": 0.1,
+          "schedule": 1,
+          "tau": 0.4181147366762161
+        },
+        {
+          "C": 0.1,
+          "schedule": 2,
+          "tau": 0.4277586042881012
+        },
+        {
+          "C": 10.0,
+          "schedule": 3,
+          "tau": 0.7956758141517639
+        }
+      ],
+      "sha256": "27967e5ee6231c2ece59f4e36e73742733d4b8f528c4495ea3d00f6493df2b9e"
+    },
+    "residual_shuffled_b.npz": {
+      "choices": [
+        {
+          "C": 0.01,
+          "schedule": 0,
+          "tau": 0.5467334687709808
+        },
+        {
+          "C": 0.01,
+          "schedule": 1,
+          "tau": 0.3941337913274765
+        },
+        {
+          "C": 1.0,
+          "schedule": 2,
+          "tau": 0.6161750555038452
+        },
+        {
+          "C": 0.01,
+          "schedule": 3,
+          "tau": 0.48463021218776703
+        }
+      ],
+      "sha256": "728358786b4a853369b28ba53a8aae92b273f3fc60d33c129fc1217e21e582fa"
+    }
+  },
+  "labels": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Port",
+    "Peak",
+    "Ridge",
+    "Glen",
+    "Vale",
+    "Cove",
+    "Bay",
+    "Cape",
+    "Ford",
+    "Reef",
+    "Cliff",
+    "Arch"
+  ],
+  "settings_sha256": "3dcac37290cbcfaaa82ddd1d03f491710ccdf215e9981e24153e950afa8e55e7"
+}

@@ -1,0 +1,7 @@
+{
+  "observed_arms": 11,
+  "raw_observations": 2816,
+  "verified_arm_subsets": 99,
+  "verified_cases": 256,
+  "verified_fields_per_subset": 5
+}

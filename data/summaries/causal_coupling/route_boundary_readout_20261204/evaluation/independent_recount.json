@@ -1,0 +1,9 @@
+{
+  "assigned": 4096,
+  "gates": {
+    "jpp_slot": false,
+    "residual": false
+  },
+  "reader_rows": 16384,
+  "verified_gate": false
+}

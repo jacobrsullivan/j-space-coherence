@@ -1,0 +1,181 @@
+{
+  "assigned": {
+    "lost_at": {
+      "anywhere": 0,
+      "before_verdict": 0,
+      "blind_correct": 14,
+      "editable": 0,
+      "under_own_labels": 0
+    },
+    "n": 96,
+    "remaining": {
+      "anywhere": 96,
+      "before_verdict": 96,
+      "blind_correct": 82,
+      "editable": 82,
+      "under_own_labels": 96
+    }
+  },
+  "hashes": {
+    "assignments.json": "fdb51a9f4f8e7e92e8dee3e9df9474b32ac18f91d6251bd1885d0a66f3f74255",
+    "cases.csv.gz": "7fb6539abd234e0a0300d31a7b8899608c1e6e825a273c48503f572fe2702ba1",
+    "traces.json": "9e0dca045223a7e2204d166752e57058e56e118c13eec1fb26c20832a7dcdd69"
+  },
+  "strata": {
+    "equal": {
+      "False": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 12,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 64,
+        "remaining": {
+          "anywhere": 64,
+          "before_verdict": 64,
+          "blind_correct": 52,
+          "editable": 52,
+          "under_own_labels": 64
+        }
+      },
+      "True": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 2,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 32,
+        "remaining": {
+          "anywhere": 32,
+          "before_verdict": 32,
+          "blind_correct": 30,
+          "editable": 30,
+          "under_own_labels": 32
+        }
+      }
+    },
+    "flip": {
+      "False": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 5,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 32,
+        "remaining": {
+          "anywhere": 32,
+          "before_verdict": 32,
+          "blind_correct": 27,
+          "editable": 27,
+          "under_own_labels": 32
+        }
+      },
+      "True": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 9,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 64,
+        "remaining": {
+          "anywhere": 64,
+          "before_verdict": 64,
+          "blind_correct": 55,
+          "editable": 55,
+          "under_own_labels": 64
+        }
+      }
+    },
+    "route": {
+      "0": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 6,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 48,
+        "remaining": {
+          "anywhere": 48,
+          "before_verdict": 48,
+          "blind_correct": 42,
+          "editable": 42,
+          "under_own_labels": 48
+        }
+      },
+      "1": {
+        "lost_at": {
+          "anywhere": 0,
+          "before_verdict": 0,
+          "blind_correct": 8,
+          "editable": 0,
+          "under_own_labels": 0
+        },
+        "n": 48,
+        "remaining": {
+          "anywhere": 48,
+          "before_verdict": 48,
+          "blind_correct": 40,
+          "editable": 40,
+          "under_own_labels": 48
+        }
+      }
+    }
+  },
+  "unique_by_equal": {
+    "False": {
+      "lost_at": {
+        "anywhere": 0,
+        "before_verdict": 0,
+        "blind_correct": 7,
+        "under_own_labels": 0
+      },
+      "n": 43,
+      "remaining": {
+        "anywhere": 43,
+        "before_verdict": 43,
+        "blind_correct": 36,
+        "under_own_labels": 43
+      }
+    },
+    "True": {
+      "lost_at": {
+        "anywhere": 0,
+        "before_verdict": 0,
+        "blind_correct": 2,
+        "under_own_labels": 0
+      },
+      "n": 27,
+      "remaining": {
+        "anywhere": 27,
+        "before_verdict": 27,
+        "blind_correct": 25,
+        "under_own_labels": 27
+      }
+    }
+  },
+  "unique_receivers": {
+    "lost_at": {
+      "anywhere": 0,
+      "before_verdict": 0,
+      "blind_correct": 9,
+      "under_own_labels": 0
+    },
+    "n": 70,
+    "remaining": {
+      "anywhere": 70,
+      "before_verdict": 70,
+      "blind_correct": 61,
+      "under_own_labels": 70
+    }
+  }
+}

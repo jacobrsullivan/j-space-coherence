@@ -1,0 +1,74 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "cases.json": {
+      "sha256": "5d4031cd4fdffeef14a8b246af115136f30cc7aee7b7cb454634dfa28cd4c8a9",
+      "size_bytes": 364599
+    },
+    "decision.json": {
+      "sha256": "1545349e96b1c3206e975dc0195e76d07c8690837f4a2da4ae04a93a53943841",
+      "size_bytes": 782
+    },
+    "s1_dev_eval_b00_021.json": {
+      "sha256": "faab521c6736ace6c3fa8c49c8366efc7322a983c77f6d3a105ba158e453c782",
+      "size_bytes": 52038
+    },
+    "s1_dev_eval_b01_021.json": {
+      "sha256": "d358919b3b7a864b0c07d9436b40275a877f4256a9c3ffcb68d9f895f15c5604",
+      "size_bytes": 51927
+    },
+    "s1_dev_eval_b02_021.json": {
+      "sha256": "c6851b6585e936b8ff71c8e70938e8a675ab04c21fc26978c8c4bdf54eb843bb",
+      "size_bytes": 51814
+    },
+    "s1_dev_eval_b03_021.json": {
+      "sha256": "4c02a6df265813717848504d9215e86c6f9405b88d3711ba0bc4d2440bd44baa",
+      "size_bytes": 51801
+    },
+    "s1_dev_eval_b04_021.json": {
+      "sha256": "8d0c9cefe9a96744e12af96aea534743bb1d85c9a9ac196d2fbfed337c90e66f",
+      "size_bytes": 51907
+    },
+    "s1_dev_eval_b05_021.json": {
+      "sha256": "996fd56c77efabbd9e3dd6d5d97ebca4854e9b97277d8b3d1b104b02a1672d83",
+      "size_bytes": 51815
+    },
+    "s1_dev_eval_b06_021.json": {
+      "sha256": "ab99788f34afccdd3c7d28199cb64ade1ac21f32c33214691ff06ee3b7482fba",
+      "size_bytes": 51877
+    },
+    "s1_dev_eval_b07_021.json": {
+      "sha256": "bde77e390ccc4534b9c45e61a6bb7c40dedda30aec5fa55324167797d39fe258",
+      "size_bytes": 51681
+    },
+    "sha256sums.txt": {
+      "sha256": "aa63dfa3231ecb50ac591b8addeb3a21aa819a9a1f217ba7da6ac085356352f1",
+      "size_bytes": 1077
+    }
+  },
+  "completed_at_utc": "2026-12-06T13:40:50.073103+00:00",
+  "dataset_id": "s1_silent_final_query_pilot",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "none",
+    "driver_version": "26.7.2",
+    "gpu_name": "Apple M4 Pro",
+    "platform": "darwin-arm64",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.14.1",
+    "vram_mib": 0
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_repo": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_revision_sha": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_sha256": "none_attention_and_residual_capture_for_offline_lens",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "s1_opposed_state_donors_20261206",
+  "started_at_utc": "2026-12-06T13:30:31.148554+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

@@ -1,0 +1,72 @@
+{
+  "files": {
+    "config.json": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+    "model-00008-of-00015.safetensors": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+    "model-00015-of-00015.safetensors": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9",
+    "model.safetensors.index.json": "a8ad2c26fb707ff8c245806315b03e3b4b74595528492423af5dae0ce39b4d9b",
+    "qwen3.6-27b/lens.pt": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed"
+  },
+  "fit": {
+    "ordinary": {
+      "cv_mse": {
+        "0.001": 2.0703323720374587,
+        "0.01": 2.050546401743561,
+        "0.1": 1.9010692016263857,
+        "1": 1.5889368877544956,
+        "10": 1.7957257788516015,
+        "100": 2.310864558324499
+      },
+      "multiplier": 1
+    },
+    "residual": {
+      "cv_mse": {
+        "0.001": 1.3113685947245073,
+        "0.01": 1.3116947013807254,
+        "0.1": 1.4425921353322952,
+        "1": 2.048111850520308,
+        "10": 4.514858906566061,
+        "100": 8.124441900568454
+      },
+      "multiplier": 0.001
+    }
+  },
+  "ordinary_gain": 1.3331321876169577,
+  "public_gain": 7.623020399894033,
+  "train": {
+    "dataset": "58885e990097b29696e7e6ab48c28452b70c0788d985c5af72f0b464a6b5a5d1",
+    "run": "s1_independent_bridges_pilot_20261205"
+  },
+  "weights_sha256": "fa7259fac836ca1e9fcc9126632b8ea7969ffcd73789edc60570775440f22eac",
+  "world_ids": [
+    "s1_dev_eval_b00_021",
+    "s1_dev_eval_b00_022",
+    "s1_dev_eval_b00_023",
+    "s1_dev_eval_b00_024",
+    "s1_dev_eval_b00_025",
+    "s1_dev_eval_b00_026",
+    "s1_dev_eval_b00_027",
+    "s1_dev_eval_b01_021",
+    "s1_dev_eval_b01_022",
+    "s1_dev_eval_b01_023",
+    "s1_dev_eval_b01_024",
+    "s1_dev_eval_b01_025",
+    "s1_dev_eval_b01_026",
+    "s1_dev_eval_b01_027",
+    "s1_dev_eval_b02_021",
+    "s1_dev_eval_b02_022",
+    "s1_dev_eval_b02_023",
+    "s1_dev_eval_b02_024",
+    "s1_dev_eval_b02_025",
+    "s1_dev_eval_b02_026",
+    "s1_dev_eval_b02_027",
+    "s1_dev_eval_b03_021",
+    "s1_dev_eval_b03_022",
+    "s1_dev_eval_b03_023",
+    "s1_dev_eval_b03_024",
+    "s1_dev_eval_b03_025",
+    "s1_dev_eval_b03_026",
+    "s1_dev_eval_b03_027"
+  ]
+}

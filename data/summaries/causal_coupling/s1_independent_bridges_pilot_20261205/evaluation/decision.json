@@ -1,0 +1,255 @@
+{
+  "arms": {
+    "attention": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 80,
+        "second_only": 80
+      },
+      "joint": 542,
+      "joint_coverage": 0.8258928571428571,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "0": {
+          "conditional": 1.0,
+          "coverage": 0.9285714285714286,
+          "masked_coverage": 0.03571428571428571,
+          "unconditional": 0.908296130952381
+        },
+        "1": {
+          "conditional": 1.0,
+          "coverage": 0.9449404761904762,
+          "masked_coverage": 0.15773809523809523,
+          "unconditional": 0.9573784722222222
+        },
+        "2": {
+          "conditional": 0.9612453102898011,
+          "coverage": 0.8616071428571429,
+          "masked_coverage": 0.08035714285714286,
+          "unconditional": 0.8205853174603175
+        }
+      }
+    },
+    "jpp_local": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 1,
+        "second_only": 6
+      },
+      "joint": 57,
+      "joint_coverage": 1.0,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 0.1484375,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.1484375
+        },
+        "2": {
+          "conditional": 0.7549355158730158,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.7549355158730158
+        }
+      }
+    },
+    "jpp_raw": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 0,
+        "second_only": 3
+      },
+      "joint": 18,
+      "joint_coverage": 1.0,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 0.10026041666666666,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.10026041666666666
+        },
+        "2": {
+          "conditional": 0.26031746031746034,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.26031746031746034
+        }
+      }
+    },
+    "logit_local": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 3,
+        "second_only": 2
+      },
+      "joint": 53,
+      "joint_coverage": 1.0,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 0.17604166666666665,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.17604166666666665
+        },
+        "2": {
+          "conditional": 0.6574404761904762,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.6574404761904762
+        }
+      }
+    },
+    "logit_raw": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 0,
+        "second_only": 1
+      },
+      "joint": 36,
+      "joint_coverage": 1.0,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 0.11783854166666666,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.11783854166666666
+        },
+        "2": {
+          "conditional": 0.43056795634920636,
+          "coverage": 1.0,
+          "masked_coverage": 1.0,
+          "unconditional": 0.43056795634920636
+        }
+      }
+    },
+    "public_solver": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 112,
+        "second_only": 112
+      },
+      "joint": 672,
+      "joint_coverage": 1.0,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 1.0,
+          "coverage": 1.0,
+          "masked_coverage": 0.0,
+          "unconditional": 1.0
+        },
+        "2": {
+          "conditional": 1.0,
+          "coverage": 1.0,
+          "masked_coverage": 0.0,
+          "unconditional": 1.0
+        }
+      }
+    },
+    "shuffled": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 0,
+        "second_only": 0
+      },
+      "joint": 0,
+      "joint_coverage": 0.13988095238095238,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "0": {
+          "conditional": 0.0,
+          "coverage": 0.8169642857142857,
+          "masked_coverage": 0.8869047619047619,
+          "unconditional": 0.0
+        },
+        "1": {
+          "conditional": 0.0,
+          "coverage": 0.3482142857142857,
+          "masked_coverage": 0.3601190476190476,
+          "unconditional": 0.0
+        },
+        "2": {
+          "conditional": 0.004464285714285714,
+          "coverage": 0.40029761904761907,
+          "masked_coverage": 0.36607142857142855,
+          "unconditional": 0.0013020833333333333
+        }
+      }
+    },
+    "source_propagated": {
+      "clean": 672,
+      "complete_pairs": {
+        "first_only": 101,
+        "second_only": 103
+      },
+      "joint": 624,
+      "joint_coverage": 0.9285714285714286,
+      "masked": 336,
+      "native_by_map": [
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9776785714285714
+      ],
+      "roles": {
+        "1": {
+          "conditional": 1.0,
+          "coverage": 0.9285714285714286,
+          "masked_coverage": 0.03571428571428571,
+          "unconditional": 0.9351128472222222
+        },
+        "2": {
+          "conditional": 1.0,
+          "coverage": 0.9285714285714286,
+          "masked_coverage": 0.03571428571428571,
+          "unconditional": 0.9295386904761905
+        }
+      }
+    }
+  },
+  "frozen_transfer": false,
+  "qualified": false,
+  "shuffled_gain": 0.806547619047619,
+  "world_95": [
+    0.7172619047619049,
+    0.8809523809523808
+  ]
+}

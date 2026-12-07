@@ -1,0 +1,61 @@
+{
+  "advance": true,
+  "anchor": {
+    "advance": true,
+    "assigned": 128,
+    "correct": 128,
+    "embedding_equal": 128,
+    "token_parity": 128
+  },
+  "assigned_sites": 128,
+  "factors": {
+    "source_only": {
+      "advantage": 1.0,
+      "p": 2.3283064365386963e-10,
+      "pass_gate": true,
+      "random": 0,
+      "random_ci": [
+        0.0,
+        0.10888116067935288
+      ],
+      "random_only": 0,
+      "target": 32,
+      "target_ci": [
+        0.8911188393206471,
+        1.0
+      ],
+      "target_only": 32
+    },
+    "table_only": {
+      "advantage": 1.0,
+      "p": 2.3283064365386963e-10,
+      "pass_gate": true,
+      "random": 0,
+      "random_ci": [
+        0.0,
+        0.10888116067935288
+      ],
+      "random_only": 0,
+      "target": 32,
+      "target_ci": [
+        0.8911188393206471,
+        1.0
+      ],
+      "target_only": 32
+    }
+  },
+  "integrity": {
+    "donor_displaced": 32,
+    "norm_match": 32,
+    "sham_identity": 32
+  },
+  "natural_assigned": 896,
+  "natural_correct": 896,
+  "natural_in_domain": 896,
+  "natural_pass": true,
+  "natural_raw_semantic_agree": 896,
+  "patch_rows": 384,
+  "route_joint": 32,
+  "run_id": "crossed_route_native_20261204",
+  "upstream_joint": 32
+}

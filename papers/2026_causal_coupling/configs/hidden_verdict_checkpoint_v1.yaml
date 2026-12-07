@@ -1,0 +1,18 @@
+assay: hidden_verdict_checkpoint
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A40
+demo_file: data/catalogs/wave3_demos_2w.json
+design_digest: 8d26b3a5f4c9a0035fbac4c519740f18935d94bb5be9ee8ee2a04817fc68ee70
+max_tokens: 1536
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.5-9B
+  model_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  tokenizer_repo: Qwen/Qwen3.5-9B
+  tokenizer_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+plan: docs/plans/implementation-plan-2026-12-05-v1-hidden-verdict-checkpoint.md
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-05-v1-hidden-verdict-checkpoint.md
+representation: explicit_route_sets
+schedules: 2
+seed: 2026121312

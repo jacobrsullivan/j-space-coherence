@@ -1,0 +1,23 @@
+assay: matched_masks
+batch_size: 4
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+demo_sha256: 8f3e257177e923516ae1c5c8aa9c4abf7014eb1d2a6fc5900778881763ee6a21
+layer: 24
+max_tokens: 1536
+panels:
+  measurement:
+  - 2026120473
+  - 128
+  - d9d712446b7ecc9c12808e40c507b187b89180e4f347137da42922478ff1da24
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-active-binding-availability.md
+prompt_sha256:
+  measurement: d33fb78b7293c0db7563bcf3acdef1843d79410dc9f037f00c812a134132c6b4
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-matched-masks.md

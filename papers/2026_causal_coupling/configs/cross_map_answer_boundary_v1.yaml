@@ -1,0 +1,26 @@
+assay: cross_map_answer_boundary
+batch_size: 1
+compute_budget:
+  primary_gpu: NVIDIA A100-SXM4-80GB
+demo_file: data/catalogs/wave3_demos_2w.json
+demo_sha256: f5c33b70fd9350d0b28f584f358e3fd495619f8640f40fd809c34e7a0fe31280
+design_digest: f178876a1ceedcd52b8a602704da8be227c38b57bd4ea8051cf1a4e98fed219e
+later_layer: 48
+layer: 24
+max_tokens: 1536
+norm_atol: 0.0001
+norm_rtol: 0.03
+panels:
+  measurement:
+  - 2026122411
+  - 32
+  - 17712616604a33db1fde56ae16d5ff6d3ccf6aa982070ceeaa41bc8017f9d3ce
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+plan: docs/plans/implementation-plan-2026-12-04-v1-cross-map-answer-boundary.md
+random_seed: 2026122402
+recorder: docs/flight-recorders/experiments/flight-recorder-2026-12-04-v1-cross-map-answer-boundary.md

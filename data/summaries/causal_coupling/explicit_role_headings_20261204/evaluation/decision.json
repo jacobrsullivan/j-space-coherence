@@ -1,0 +1,188 @@
+{
+  "behavior": {
+    "False": {
+      "complete": {
+        "A": 1.0,
+        "B": 1.0,
+        "recipient": 1.0,
+        "source": 1.0
+      },
+      "hidden": {
+        "No": 0.9075907590759076,
+        "Unknown": 0.9952153110047847
+      },
+      "intact_balanced": 1.0,
+      "pass_gate": true,
+      "visible_balanced": 1.0
+    },
+    "True": {
+      "complete": {
+        "A": 1.0,
+        "B": 1.0,
+        "recipient": 1.0,
+        "source": 1.0
+      },
+      "hidden": {
+        "No": 0.9108910891089109,
+        "Unknown": 0.9904306220095693
+      },
+      "intact_balanced": 1.0,
+      "pass_gate": true,
+      "visible_balanced": 1.0
+    }
+  },
+  "pass_gate": false,
+  "readers": {
+    "jpp": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 0,
+      "hidden_false_commitments": {
+        "a": 0,
+        "b": 0
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.0,
+          "b": 0.0
+        },
+        "True": {
+          "a": 0.0,
+          "b": 0.0
+        }
+      }
+    },
+    "jpp_slot": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "divergent_over_shuffled": 0.0,
+      "equal": 147,
+      "hidden": 512,
+      "hidden_correct": 0,
+      "hidden_false_commitments": {
+        "a": 27,
+        "b": 18
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.2615116445240564,
+          "b": 0.49963094988889845
+        },
+        "True": {
+          "a": 0.5158761028640605,
+          "b": 0.21652705646262688
+        }
+      },
+      "pass_gate": false
+    },
+    "jpp_slot_shuffled": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 0,
+      "hidden_false_commitments": {
+        "a": 25,
+        "b": 23
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.051405179575368665,
+          "b": 0.06470809611089748
+        },
+        "True": {
+          "a": 0.03780013420754914,
+          "b": 0.07006774208807201
+        }
+      }
+    },
+    "logit": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 0,
+      "hidden_false_commitments": {
+        "a": 0,
+        "b": 0
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.0,
+          "b": 0.0
+        },
+        "True": {
+          "a": 0.0,
+          "b": 0.0
+        }
+      }
+    },
+    "random_subspace": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 50,
+      "hidden": 512,
+      "hidden_correct": 1,
+      "hidden_false_commitments": {
+        "a": 15,
+        "b": 17
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.13224275084009895,
+          "b": 0.19869260999870303
+        },
+        "True": {
+          "a": 0.2036818122131132,
+          "b": 0.10711347531107371
+        }
+      }
+    },
+    "residual": {
+      "divergent": 640,
+      "divergent_correct": 12,
+      "divergent_over_shuffled": 0.01875,
+      "equal": 313,
+      "hidden": 512,
+      "hidden_correct": 161,
+      "hidden_false_commitments": {
+        "a": 7,
+        "b": 5
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.5762617542649434,
+          "b": 0.7507888138568172
+        },
+        "True": {
+          "a": 0.7955021255339783,
+          "b": 0.4122866763694782
+        }
+      },
+      "pass_gate": false
+    },
+    "residual_shuffled": {
+      "divergent": 640,
+      "divergent_correct": 0,
+      "equal": 0,
+      "hidden": 512,
+      "hidden_correct": 1,
+      "hidden_false_commitments": {
+        "a": 6,
+        "b": 3
+      },
+      "intact_role_balanced": {
+        "False": {
+          "a": 0.028815704064780314,
+          "b": 0.029179030289384757
+        },
+        "True": {
+          "a": 0.03206334123532119,
+          "b": 0.03478091518480293
+        }
+      }
+    }
+  }
+}

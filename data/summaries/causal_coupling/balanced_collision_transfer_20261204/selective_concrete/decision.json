@@ -1,0 +1,177 @@
+{
+  "arms": {
+    "balanced": {
+      "all_assigned": 768,
+      "condition_deltas": {
+        "ambiguous": 0.0,
+        "clean": 0.0,
+        "forced": 0.0
+      },
+      "effects": {
+        "entropy": {
+          "delta": 0.0,
+          "schedule_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "low_margin": {
+          "delta": 0.0,
+          "schedule_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "natural": {
+          "delta": 0.0,
+          "schedule_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "random": {
+          "delta": 0.0,
+          "schedule_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pass_gate": false,
+      "schedules": [
+        {
+          "abstentions": 96,
+          "overrides": 0,
+          "schedule": 0
+        },
+        {
+          "abstentions": 96,
+          "overrides": 0,
+          "schedule": 1
+        },
+        {
+          "abstentions": 96,
+          "overrides": 0,
+          "schedule": 2
+        },
+        {
+          "abstentions": 96,
+          "overrides": 0,
+          "schedule": 3
+        }
+      ],
+      "symbolic_correct": 768
+    },
+    "single_repeat": {
+      "all_assigned": 768,
+      "condition_deltas": {
+        "ambiguous": -0.296875,
+        "clean": 0.0,
+        "forced": 0.4375
+      },
+      "effects": {
+        "entropy": {
+          "delta": 0.1015625,
+          "schedule_delta": [
+            0.08854166666666667,
+            0.09375,
+            0.140625,
+            0.08333333333333333
+          ],
+          "world_95": [
+            0.07421874999999999,
+            0.12630208333333334
+          ]
+        },
+        "low_margin": {
+          "delta": 0.09244791666666667,
+          "schedule_delta": [
+            0.09375,
+            0.08333333333333333,
+            0.13020833333333334,
+            0.0625
+          ],
+          "world_95": [
+            0.06510416666666667,
+            0.11718750000000001
+          ]
+        },
+        "natural": {
+          "delta": 0.03515625,
+          "schedule_delta": [
+            0.026041666666666668,
+            0.046875,
+            0.0625,
+            0.005208333333333333
+          ],
+          "world_95": [
+            0.00911458333333333,
+            0.05989583333333333
+          ]
+        },
+        "random": {
+          "delta": 0.09742567274305554,
+          "schedule_delta": [
+            0.10091145833333333,
+            0.09201388888888888,
+            0.11832682291666667,
+            0.07845052083333333
+          ],
+          "world_95": [
+            0.07744581434461806,
+            0.11614413791232639
+          ]
+        }
+      },
+      "pass_gate": false,
+      "schedules": [
+        {
+          "abstentions": 96,
+          "overrides": 60,
+          "schedule": 0
+        },
+        {
+          "abstentions": 96,
+          "overrides": 52,
+          "schedule": 1
+        },
+        {
+          "abstentions": 96,
+          "overrides": 49,
+          "schedule": 2
+        },
+        {
+          "abstentions": 96,
+          "overrides": 54,
+          "schedule": 3
+        }
+      ],
+      "symbolic_correct": 768
+    }
+  },
+  "pass_gate": false
+}

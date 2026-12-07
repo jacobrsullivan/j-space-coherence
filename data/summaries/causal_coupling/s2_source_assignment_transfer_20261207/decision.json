@@ -1,0 +1,524 @@
+{
+  "assigned": 640,
+  "measured": 640,
+  "panels": {
+    "blind": {
+      "contrasts": {
+        "diagnosis/nested/best": {
+          "gain": 0.00232804232804229,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.0023987563460892754,
+            0.007231148210152139
+          ]
+        },
+        "diagnosis/proposed/confidence": {
+          "gain": 0.316113516113516,
+          "valid_draws": 5000,
+          "world_95": [
+            0.2565401285670043,
+            0.3786336442903727
+          ]
+        },
+        "diagnosis/proposed/nuisance": {
+          "gain": 0.05364117364117371,
+          "valid_draws": 5000,
+          "world_95": [
+            0.031155960144232296,
+            0.08076257199543271
+          ]
+        },
+        "direct/true/independent": {
+          "gain": 0.07500000000000007,
+          "valid_draws": 5000,
+          "world_95": [
+            0.04583333333333328,
+            0.10624999999999996
+          ]
+        },
+        "direct/true/maximum": {
+          "gain": 0.02083333333333337,
+          "valid_draws": 5000,
+          "world_95": [
+            0.002083333333333326,
+            0.043749999999999956
+          ]
+        },
+        "direct/true/modal": {
+          "gain": 0.05625000000000002,
+          "valid_draws": 5000,
+          "world_95": [
+            0.029166666666666674,
+            0.08333333333333337
+          ]
+        },
+        "direct/true/native": {
+          "gain": 0.2416666666666667,
+          "valid_draws": 5000,
+          "world_95": [
+            0.18333333333333335,
+            0.30000000000000004
+          ]
+        },
+        "direct/true/schedule": {
+          "gain": 0.12291666666666667,
+          "valid_draws": 5000,
+          "world_95": [
+            0.0854166666666667,
+            0.16041666666666665
+          ]
+        },
+        "direct/true/wrong": {
+          "gain": 0.24375000000000002,
+          "valid_draws": 5000,
+          "world_95": [
+            0.19583333333333341,
+            0.2895833333333333
+          ]
+        },
+        "verification/nested/best": {
+          "gain": -0.002083333333333326,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.012500000000000067,
+            0.006249999999999978
+          ]
+        },
+        "verification/nested/confidence": {
+          "gain": 0.09583333333333344,
+          "valid_draws": 5000,
+          "world_95": [
+            0.07499999999999996,
+            0.1166666666666667
+          ]
+        },
+        "verification/nested/nuisance": {
+          "gain": 0.025000000000000022,
+          "valid_draws": 5000,
+          "world_95": [
+            0.012499999999999956,
+            0.039583333333333415
+          ]
+        },
+        "verification/proposed/best": {
+          "gain": -0.004166666666666763,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.01666666666666672,
+            0.006249999999999978
+          ]
+        },
+        "verification/proposed/confidence": {
+          "gain": 0.09375,
+          "valid_draws": 5000,
+          "world_95": [
+            0.07291666666666663,
+            0.11666666666666659
+          ]
+        },
+        "verification/proposed/nuisance": {
+          "gain": 0.022916666666666585,
+          "valid_draws": 5000,
+          "world_95": [
+            0.01041666666666663,
+            0.03749999999999998
+          ]
+        }
+      },
+      "coverage": 480,
+      "gates": {
+        "diagnosis/nested": false,
+        "diagnosis/proposed": true,
+        "direct/true": false,
+        "verification/nested": false,
+        "verification/proposed": false
+      },
+      "metrics": {
+        "diagnosis/best": {
+          "ap": 0.8955292679452496,
+          "auc": 0.9365271765271765,
+          "nll": 0.31225950330437385
+        },
+        "diagnosis/confidence": {
+          "ap": 0.4449010514726164,
+          "auc": 0.6194131794131794,
+          "nll": 0.7083155279458978
+        },
+        "diagnosis/nested": {
+          "ap": 0.8972154662935145,
+          "auc": 0.9388552188552188,
+          "nll": 0.3121819238188415
+        },
+        "diagnosis/nuisance": {
+          "ap": 0.7634291231672746,
+          "auc": 0.8818855218855217,
+          "nll": 0.4553013471786905
+        },
+        "diagnosis/proposed": {
+          "ap": 0.8794320335539506,
+          "auc": 0.9355266955266954,
+          "nll": 0.3136155553287472
+        },
+        "direct/independent": {
+          "accuracy": 0.8229166666666666,
+          "correct": 395,
+          "introduced": 43,
+          "recovered": 123
+        },
+        "direct/maximum": {
+          "accuracy": 0.8770833333333333,
+          "correct": 421,
+          "introduced": 43,
+          "recovered": 149
+        },
+        "direct/modal": {
+          "accuracy": 0.8416666666666667,
+          "correct": 404,
+          "introduced": 44,
+          "recovered": 133
+        },
+        "direct/native": {
+          "accuracy": 0.65625,
+          "correct": 315,
+          "introduced": 0,
+          "recovered": 0
+        },
+        "direct/schedule": {
+          "accuracy": 0.775,
+          "correct": 372,
+          "introduced": 48,
+          "recovered": 105
+        },
+        "direct/true": {
+          "accuracy": 0.8979166666666667,
+          "correct": 431,
+          "introduced": 34,
+          "recovered": 150
+        },
+        "direct/wrong": {
+          "accuracy": 0.6541666666666667,
+          "correct": 314,
+          "introduced": 92,
+          "recovered": 91
+        },
+        "verification/best": {
+          "accuracy": 0.8625,
+          "calls": 120,
+          "correct": 414,
+          "recovered": 99
+        },
+        "verification/confidence": {
+          "accuracy": 0.7645833333333333,
+          "calls": 120,
+          "correct": 367,
+          "recovered": 52
+        },
+        "verification/nested": {
+          "accuracy": 0.8604166666666667,
+          "calls": 120,
+          "correct": 413,
+          "recovered": 98
+        },
+        "verification/nuisance": {
+          "accuracy": 0.8354166666666667,
+          "calls": 120,
+          "correct": 401,
+          "recovered": 86
+        },
+        "verification/proposed": {
+          "accuracy": 0.8583333333333333,
+          "calls": 120,
+          "correct": 412,
+          "recovered": 97
+        }
+      },
+      "n": 480,
+      "native_errors": 165,
+      "public_solver_correct": 480,
+      "worlds": 40,
+      "yes_count_by_layout": {
+        "2": 24,
+        "3": 44,
+        "4": 12
+      }
+    },
+    "scheduled": {
+      "contrasts": {
+        "diagnosis/nested/best": {
+          "gain": 0.0031302521008402806,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.004192945945512152,
+            0.011045488304717016
+          ]
+        },
+        "diagnosis/proposed/confidence": {
+          "gain": 0.3043487394957983,
+          "valid_draws": 5000,
+          "world_95": [
+            0.2508226819751079,
+            0.3552917087779548
+          ]
+        },
+        "diagnosis/proposed/nuisance": {
+          "gain": 0.07689075630252107,
+          "valid_draws": 5000,
+          "world_95": [
+            0.046726731499051204,
+            0.10769391236821978
+          ]
+        },
+        "direct/true/independent": {
+          "gain": 0.05208333333333326,
+          "valid_draws": 5000,
+          "world_95": [
+            0.020781249999999946,
+            0.08749999999999991
+          ]
+        },
+        "direct/true/maximum": {
+          "gain": 0.027083333333333237,
+          "valid_draws": 5000,
+          "world_95": [
+            0.01041666666666663,
+            0.04791666666666661
+          ]
+        },
+        "direct/true/modal": {
+          "gain": 0.06666666666666665,
+          "valid_draws": 5000,
+          "world_95": [
+            0.039583333333333304,
+            0.09583333333333333
+          ]
+        },
+        "direct/true/native": {
+          "gain": 0.2124999999999999,
+          "valid_draws": 5000,
+          "world_95": [
+            0.16041666666666676,
+            0.2645833333333334
+          ]
+        },
+        "direct/true/schedule": {
+          "gain": 0.033333333333333326,
+          "valid_draws": 5000,
+          "world_95": [
+            0.002083333333333326,
+            0.06666666666666665
+          ]
+        },
+        "direct/true/wrong": {
+          "gain": 0.1958333333333333,
+          "valid_draws": 5000,
+          "world_95": [
+            0.14375000000000004,
+            0.24791666666666667
+          ]
+        },
+        "verification/nested/best": {
+          "gain": 0.004166666666666652,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.004166666666666652,
+            0.012500000000000067
+          ]
+        },
+        "verification/nested/confidence": {
+          "gain": 0.08750000000000002,
+          "valid_draws": 5000,
+          "world_95": [
+            0.06458333333333333,
+            0.11041666666666672
+          ]
+        },
+        "verification/nested/nuisance": {
+          "gain": 0.033333333333333326,
+          "valid_draws": 5000,
+          "world_95": [
+            0.014583333333333393,
+            0.05208333333333337
+          ]
+        },
+        "verification/proposed/best": {
+          "gain": 0.004166666666666652,
+          "valid_draws": 5000,
+          "world_95": [
+            -0.008333333333333304,
+            0.014583333333333393
+          ]
+        },
+        "verification/proposed/confidence": {
+          "gain": 0.08750000000000002,
+          "valid_draws": 5000,
+          "world_95": [
+            0.06458333333333333,
+            0.11041666666666661
+          ]
+        },
+        "verification/proposed/nuisance": {
+          "gain": 0.033333333333333326,
+          "valid_draws": 5000,
+          "world_95": [
+            0.018749999999999933,
+            0.04999999999999993
+          ]
+        }
+      },
+      "coverage": 480,
+      "gates": {
+        "diagnosis/nested": false,
+        "diagnosis/proposed": true,
+        "direct/true": false,
+        "verification/nested": false,
+        "verification/proposed": false
+      },
+      "metrics": {
+        "diagnosis/best": {
+          "ap": 0.8756330881477593,
+          "auc": 0.9327731092436975,
+          "nll": 0.3034047149048535
+        },
+        "diagnosis/confidence": {
+          "ap": 0.3804839774826912,
+          "auc": 0.6292436974789917,
+          "nll": 0.6186223996945645
+        },
+        "diagnosis/nested": {
+          "ap": 0.8760370440430291,
+          "auc": 0.9359033613445378,
+          "nll": 0.3005576998363252
+        },
+        "diagnosis/nuisance": {
+          "ap": 0.6690549269155326,
+          "auc": 0.8567016806722689,
+          "nll": 0.4470802122910809
+        },
+        "diagnosis/proposed": {
+          "ap": 0.8483932723052805,
+          "auc": 0.93359243697479,
+          "nll": 0.29769447487739603
+        },
+        "direct/independent": {
+          "accuracy": 0.86875,
+          "correct": 417,
+          "introduced": 40,
+          "recovered": 117
+        },
+        "direct/maximum": {
+          "accuracy": 0.89375,
+          "correct": 429,
+          "introduced": 41,
+          "recovered": 130
+        },
+        "direct/modal": {
+          "accuracy": 0.8541666666666666,
+          "correct": 410,
+          "introduced": 47,
+          "recovered": 117
+        },
+        "direct/native": {
+          "accuracy": 0.7083333333333334,
+          "correct": 340,
+          "introduced": 0,
+          "recovered": 0
+        },
+        "direct/schedule": {
+          "accuracy": 0.8875,
+          "correct": 426,
+          "introduced": 29,
+          "recovered": 115
+        },
+        "direct/true": {
+          "accuracy": 0.9208333333333333,
+          "correct": 442,
+          "introduced": 29,
+          "recovered": 131
+        },
+        "direct/wrong": {
+          "accuracy": 0.725,
+          "correct": 348,
+          "introduced": 83,
+          "recovered": 91
+        },
+        "verification/best": {
+          "accuracy": 0.9,
+          "calls": 120,
+          "correct": 432,
+          "recovered": 92
+        },
+        "verification/confidence": {
+          "accuracy": 0.8166666666666667,
+          "calls": 120,
+          "correct": 392,
+          "recovered": 52
+        },
+        "verification/nested": {
+          "accuracy": 0.9041666666666667,
+          "calls": 120,
+          "correct": 434,
+          "recovered": 94
+        },
+        "verification/nuisance": {
+          "accuracy": 0.8708333333333333,
+          "calls": 120,
+          "correct": 418,
+          "recovered": 78
+        },
+        "verification/proposed": {
+          "accuracy": 0.9041666666666667,
+          "calls": 120,
+          "correct": 434,
+          "recovered": 94
+        }
+      },
+      "n": 480,
+      "native_errors": 140,
+      "public_solver_correct": 480,
+      "worlds": 40,
+      "yes_count_by_layout": {
+        "2": 80
+      }
+    }
+  },
+  "proof": {
+    "base": "c2f0b22e709a9d8d312f96d348f3b572ea1b749d688988e1938316351164b3c2",
+    "calibration": "cd2b03936b24bb305c6d74bc860b5a801ca482900fb29c38cdee80701244fb47",
+    "config": "3266d5d45672df72fa3832648413c2edf68180eaf1630e747c8a059724eadb0c",
+    "forecast": "1c1d51d1f0abe45c0af58ab4a65197f0b5e0982e5e0c63ab49493b6e67db4a0b",
+    "models": "4eea4c26337aed2078f6e74eb9947fc359d53f93f8140d086ea6d339634aef22",
+    "panel": "d8f1fee3506cf941125d8c87a934488ecb09a8195c6bf403dbe979e214be66b9",
+    "parent": "0e5d764ed697f7324143094f5151338fde7fdba3c623d743df08ea04fdaa4c4e",
+    "reader": "9cc7c010059a46280ff6ff0a728ffdfbbdd2734e2ab145b298c0308e98c823a0",
+    "selection": "74e76f31f703d00e5e40f9a9bfce7c29b055e8b77c67e82039dcad9fcce560ab",
+    "source": {
+      "docs/plans/implementation-plan-2026-12-07-v1-s2-source-assignment-transfer.md": "911c6e60f936350c15df57606b23eafde9369a9d57c415131c5c3fcf0696523f",
+      "scripts/check_s1_local_bf16.py": "56c2b925065fd57de0d1e0082e52915c006c3289289b3f68480a78f6a5853266",
+      "scripts/preflight_s2_source_assignment_transfer.py": "378842891b6dd99cb3bbdd3c5c1c7ff94b97d8f9f41427aa98be378a95ce8f30",
+      "scripts/run_s2_layout_verdict.py": "ebc84dc3f9fd8e830c5e0fdd5654d0b957a10bf5890c98cff7686c7c0b3a9eb7",
+      "scripts/run_s2_local_values.py": "68a3174cde74811aa5c39cc719977dc1f76b9149488272164121b11b1d86572d",
+      "scripts/run_s2_paired_source_qualification.py": "faa4ac26eab002c854c44c6f986afa13c1fbc46c0b094e0f3a80f87dfcd238aa",
+      "scripts/run_s2_source_assignment_transfer.py": "3881029c0b87a601b4c945f81daca43defd5b13e33188c9429aaf3fef614f6a4",
+      "scripts/s2_table_attention.py": "85e2a047ec747dbfd8aa338b4feab0e8a634e5951d47eec8d11accb623c49eed",
+      "scripts/score_s2_injective_error_forecast.py": "04436a7f15eb961e89405cc04f93901f7e3e65986ba3550ae59435fb68af73db",
+      "scripts/score_s2_source_assignment_transfer.py": "292ca815583eb78791526905911d6f5c91d51c0864a6f97e1d36920dccbc8eb7"
+    },
+    "weights": {
+      "model-00001-of-00015.safetensors": "5f21d4e349aef6c74bedef7b3835dc8c11a16dd5ce72f4437e2284f1e83736e9",
+      "model-00002-of-00015.safetensors": "03de44dc7e933025498d72f8d7ea32d5cde16eb7a85b35ff1fa49a737f4b2242",
+      "model-00003-of-00015.safetensors": "5c3a68304dabeaa5a0eb70a5e383d2b8134997ef6d5c1e8afdcd236091c847f2",
+      "model-00004-of-00015.safetensors": "ba8b0849cb4c4c97e674709bfe56a9c008d7563a68ac57120ceb2855a73a9944",
+      "model-00005-of-00015.safetensors": "a5abc1d5e9583409193e2cd58a671a4ed98467a6eaf883cd4377e3cc02021c22",
+      "model-00006-of-00015.safetensors": "160d914e2e4704a401a3eab9e9eec3380e5723a35981c9169bedfb82ea32e6d6",
+      "model-00007-of-00015.safetensors": "0bcd0ce28c7d2cc6f5ab2c21902cd032fec0cc5f29e0897e3bb0967add388e47",
+      "model-00008-of-00015.safetensors": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+      "model-00009-of-00015.safetensors": "e7e3e1a17a2673340eb6bba95c3c6f07b12e7746ee738dde56551cbde27656f5",
+      "model-00010-of-00015.safetensors": "e8934789f4742c11da88f937da84bdbb8764c8a7f7ebe9e7b056bcbd41b14285",
+      "model-00011-of-00015.safetensors": "44e8fe06d2d609bf20b16b1d2f42348ca2dc99179721f76035ff50db678f9a8a",
+      "model-00012-of-00015.safetensors": "33c5d7d18e1b3f661334dff736fc7d00561f1f1bb9d2970c669b40d2e582974e",
+      "model-00013-of-00015.safetensors": "68db2ebb03231238c2a114f3642df967a970a1d96b029adc427838cb5cf7f27a",
+      "model-00014-of-00015.safetensors": "26c114fb6d5d4131ab227552d489d7a97c8c958a9ed94f6d3d1584f6cfe4b9fb",
+      "model-00015-of-00015.safetensors": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9"
+    }
+  }
+}

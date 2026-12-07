@@ -1,0 +1,335 @@
+{
+  "complement_minus_full": {
+    "mean": -0.0625,
+    "world_95": [
+      -0.1875,
+      0.0
+    ]
+  },
+  "counts": {
+    "alternate": {
+      "active": 14,
+      "early": 31,
+      "inactive": 16,
+      "late": 28,
+      "opposed": 7,
+      "with_roles": 27
+    },
+    "complement": {
+      "active": 13,
+      "early": 31,
+      "inactive": 16,
+      "late": 26,
+      "opposed": 7,
+      "with_roles": 25
+    },
+    "complement_random": {
+      "active": 0,
+      "early": 31,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "complement_word_preserving": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "jpp": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "jpp_ordinary": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "jpp_random": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "jpp_word_preserving": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    },
+    "original": {
+      "active": 0,
+      "early": 30,
+      "inactive": 16,
+      "late": 16,
+      "opposed": 0,
+      "with_roles": 15
+    }
+  },
+  "full_minus_complement": {
+    "mean": 0.0625,
+    "world_95": [
+      0.0,
+      0.1875
+    ]
+  },
+  "mean_jpp_norm_fraction_squared": 0.08353482462254205,
+  "necessity": false,
+  "retention": false,
+  "sufficiency": false,
+  "sufficiency_contrasts": {
+    "ordinary": {
+      "mean": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "mean": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "word_preserving": {
+      "mean": 0.0,
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "worlds": [
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": true,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b00_024"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": true,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b01_021"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": false,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 0.5,
+        "complement": 0.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": false,
+      "with_roles": {
+        "complement": false,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b02_024"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": false,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 0.5,
+        "complement": 0.5,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": false,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b03_024"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": false,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b04_023"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": false,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b05_025"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": true,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b06_021"
+    },
+    {
+      "all_geometry": {
+        "complement": true,
+        "jpp": true
+      },
+      "complete": {
+        "complement": true,
+        "jpp": false
+      },
+      "hits": {
+        "alternate": 1.0,
+        "complement": 1.0,
+        "complement_random": 0.0,
+        "complement_word_preserving": 0.0,
+        "jpp": 0.0,
+        "jpp_ordinary": 0.0,
+        "jpp_random": 0.0,
+        "jpp_word_preserving": 0.0,
+        "original": 0.0
+      },
+      "support": true,
+      "with_roles": {
+        "complement": false,
+        "jpp": false
+      },
+      "world": "s1_dev_eval_b00_025"
+    }
+  ]
+}

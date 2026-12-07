@@ -1,0 +1,136 @@
+{
+  "all_natural_generation_correct": {
+    "recipient_active": 128,
+    "recipient_sentinel": 128,
+    "source_only_active": 128,
+    "source_only_sentinel": 128
+  },
+  "cell_counts": {
+    "active_first": 0,
+    "active_last": 0,
+    "sentinel_first": 0,
+    "sentinel_last": 0
+  },
+  "checks": {
+    "by_schedule": true,
+    "effect": true,
+    "paired_sign": true,
+    "upstream": true
+  },
+  "common_support": 1,
+  "effects": {
+    "interaction": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position_for_active": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position_for_sentinel": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "role": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "role_at_first": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "role_at_last": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "schedule_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "final_raw_semantic_disagreements": 0,
+  "gains": 62,
+  "generation_raw_semantic_disagreements": 0,
+  "identity_max_abs_diff": {
+    "candidate_logits": 0.0,
+    "entropy": 0.0,
+    "margin": 0.0
+  },
+  "losses": 0,
+  "natural_maps_by_order": {
+    "active_first": 1,
+    "active_last": 63
+  },
+  "natural_support_by_order": {
+    "active_first": 1,
+    "active_last": 63
+  },
+  "paired_sign_p": 2.168404344971009e-19,
+  "pass_policy": true,
+  "policy": {
+    "high": 1.0261683197199087,
+    "low": 0.9113316802800913,
+    "mean": 0.96875,
+    "schedule_values": [
+      1.0,
+      0.9375,
+      0.9375,
+      1.0
+    ]
+  },
+  "six_answers_by_order": {
+    "active_first": 1,
+    "active_last": 63
+  },
+  "upstream_change": 0.0,
+  "worlds": 64
+}

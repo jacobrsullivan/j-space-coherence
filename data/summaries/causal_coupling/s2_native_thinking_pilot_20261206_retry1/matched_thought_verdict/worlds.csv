@@ -1,0 +1,17 @@
+world,labeled_correct,native_min,native_max,gain_min,gain_max,n
+s2_dev_eval_b00_021,6,4,6,0,2,6
+s2_dev_eval_b00_022,4,4,5,-1,0,5
+s2_dev_eval_b00_026,5,1,6,-1,4,6
+s2_dev_eval_b00_027,5,5,5,0,0,5
+s2_dev_eval_b00_030,5,5,5,0,0,5
+s2_dev_eval_b00_031,5,3,6,-1,2,6
+s2_dev_eval_b00_036,6,5,6,0,1,6
+s2_dev_eval_b00_039,6,5,6,0,1,6
+s2_dev_eval_b01_023,5,3,5,0,2,5
+s2_dev_eval_b01_026,5,3,5,0,2,5
+s2_dev_eval_b01_027,6,6,6,0,0,6
+s2_dev_eval_b01_029,6,4,6,0,2,6
+s2_dev_eval_b01_030,6,5,6,0,1,6
+s2_dev_eval_b01_032,6,5,6,0,1,6
+s2_dev_eval_b01_033,6,3,6,0,3,6
+s2_dev_eval_b01_035,5,4,5,0,1,5

@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "both": {
+      "divergent": 422,
+      "hidden": 379,
+      "source": 149
+    },
+    "both_shuffled": {
+      "divergent": 5,
+      "hidden": 6,
+      "source": 1
+    },
+    "final": {
+      "divergent": 457,
+      "hidden": 374,
+      "source": 178
+    },
+    "final_shuffled": {
+      "divergent": 4,
+      "hidden": 7,
+      "source": 2
+    },
+    "separator": {
+      "divergent": 9,
+      "hidden": 11,
+      "source": 80
+    },
+    "separator_shuffled": {
+      "divergent": 1,
+      "hidden": 5,
+      "source": 0
+    }
+  },
+  "rows": 24576
+}

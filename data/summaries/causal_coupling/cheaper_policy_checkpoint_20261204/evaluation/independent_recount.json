@@ -1,0 +1,10 @@
+{
+  "dominant_cheaper": [
+    "active",
+    "direct"
+  ],
+  "matched_words": 128,
+  "question_tokens": 1536,
+  "verified_gate": false,
+  "worlds": 64
+}

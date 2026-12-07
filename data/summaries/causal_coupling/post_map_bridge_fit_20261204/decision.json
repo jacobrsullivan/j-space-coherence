@@ -1,0 +1,90 @@
+{
+  "behavior": {
+    "bijective": 1.0,
+    "collision": 1.0,
+    "hidden_forced_known": 0.0,
+    "hidden_undetermined": 1.0
+  },
+  "checks": {
+    "jpp_slot": {
+      "both_roles_both_families": false,
+      "color_over_shuffled": true,
+      "complete_collision_pairs": false,
+      "natural": false
+    },
+    "residual": {
+      "both_roles_both_families": true,
+      "color_over_shuffled": true,
+      "complete_collision_pairs": true,
+      "natural": false
+    }
+  },
+  "eligible_for_independent_evaluation": [],
+  "freeze_sha256": "7f701b210405be037940ad42beb68ead7f3df53b0e415614d1c15b03505d5607",
+  "pairs": {
+    "jpp": {
+      "ambiguous_color_balanced": 0.0703125,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    },
+    "jpp_permuted": {
+      "ambiguous_color_balanced": 0.0234375,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    },
+    "jpp_slot": {
+      "ambiguous_color_balanced": 0.7369791666666667,
+      "complete": 49,
+      "complete_with_correct_destinations": 49,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.08506944444444445
+    },
+    "jpp_slot_shuffled": {
+      "ambiguous_color_balanced": 0.030381944444444444,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    },
+    "logit": {
+      "ambiguous_color_balanced": 0.2222222222222222,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    },
+    "random": {
+      "ambiguous_color_balanced": 0.04861111111111111,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    },
+    "residual": {
+      "ambiguous_color_balanced": 0.9513888888888888,
+      "complete": 425,
+      "complete_with_correct_destinations": 425,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.7378472222222222
+    },
+    "residual_shuffled": {
+      "ambiguous_color_balanced": 0.014756944444444444,
+      "complete": 0,
+      "complete_with_correct_destinations": 0,
+      "naturally_correct_pairs": 576,
+      "pairs": 576,
+      "rate": 0.0
+    }
+  }
+}

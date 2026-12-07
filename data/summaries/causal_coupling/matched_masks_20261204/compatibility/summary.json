@@ -1,0 +1,96 @@
+{
+  "dataset_sha256": "c7ba2f1ec5c8cf4788f8486efc6a8fcdb0ec6620b560a38d5e111ca5350dda4f",
+  "flow_problems": 4096,
+  "groups": [
+    {
+      "assigned": 256,
+      "condition": "displayed",
+      "forced_majority": 1,
+      "head": "expanded",
+      "mean_lower": 0.051195772807187956,
+      "median_lower": 0.01024203097926409,
+      "median_upper": 1.0,
+      "median_width": 0.9897579690207359,
+      "visible": false
+    },
+    {
+      "assigned": 256,
+      "condition": "displayed",
+      "forced_majority": 118,
+      "head": "expanded",
+      "mean_lower": 0.46529797189968414,
+      "median_lower": 0.43285729015523833,
+      "median_upper": 0.6726928949571519,
+      "median_width": 0.020586815208481858,
+      "visible": true
+    },
+    {
+      "assigned": 256,
+      "condition": "permuted",
+      "forced_majority": 1,
+      "head": "expanded",
+      "mean_lower": 0.051195772807187956,
+      "median_lower": 0.01024203097926409,
+      "median_upper": 1.0,
+      "median_width": 0.9897579690207359,
+      "visible": false
+    },
+    {
+      "assigned": 256,
+      "condition": "permuted",
+      "forced_majority": 226,
+      "head": "expanded",
+      "mean_lower": 0.8486040744927605,
+      "median_lower": 0.984083302619378,
+      "median_upper": 1.0,
+      "median_width": 0.011408821085487686,
+      "visible": true
+    },
+    {
+      "assigned": 256,
+      "condition": "displayed",
+      "forced_majority": 5,
+      "head": "original",
+      "mean_lower": 0.0641709792343105,
+      "median_lower": 0.01769656572806575,
+      "median_upper": 1.0,
+      "median_width": 0.982171485097624,
+      "visible": false
+    },
+    {
+      "assigned": 256,
+      "condition": "displayed",
+      "forced_majority": 122,
+      "head": "original",
+      "mean_lower": 0.49453485912995687,
+      "median_lower": 0.4631183354951567,
+      "median_upper": 0.7387991768467246,
+      "median_width": 0.03128781346159101,
+      "visible": true
+    },
+    {
+      "assigned": 256,
+      "condition": "permuted",
+      "forced_majority": 5,
+      "head": "original",
+      "mean_lower": 0.06416872584144975,
+      "median_lower": 0.01769656572806575,
+      "median_upper": 1.0,
+      "median_width": 0.982171485097624,
+      "visible": false
+    },
+    {
+      "assigned": 256,
+      "condition": "permuted",
+      "forced_majority": 236,
+      "head": "original",
+      "mean_lower": 0.8742142625893038,
+      "median_lower": 0.9716825992206448,
+      "median_upper": 1.0,
+      "median_width": 0.020585510397449547,
+      "visible": true
+    }
+  ],
+  "lp_intervals": 2048,
+  "max_flow_discrepancy": 1.8341140795019584e-07
+}

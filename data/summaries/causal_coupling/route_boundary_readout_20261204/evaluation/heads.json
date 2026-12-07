@@ -1,0 +1,9 @@
+{
+  "location": "data/j-space-coherence/derivatives/route_boundary_readout_20261204",
+  "sha256": {
+    "jpp_slot_first.npz": "f5c0ba96e930609e208971dcf8bb4fcc3f49233b8fe1a59698ad0aff8ce5b815",
+    "jpp_slot_shuffled_first.npz": "c780e8bc0e2daa21d4a17a3dbabe070584e979e1c4f52955d6081ca596adca69",
+    "residual_first.npz": "94a2e8c697ba2d3e6293dde6a4893f95d0732b4ce3bf7767d124c4abeb039cec",
+    "residual_shuffled_first.npz": "3a5c09cb2a70c0bc022491ca6a2d4bcd4b3dcd75d3a573f6277b2e66c08506a9"
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "assignments": 64,
+  "code_sha256": "859ebf09899745ebe8e7487916415896b3d22409de1dbbb361b013fcb7cbb2b5",
+  "config_sha256": "78fbc7bcabae19ec63aad2dc8f3a771ead684a1a667a26df645873021cae27af",
+  "distinct_text_prefixes": 185,
+  "events": {},
+  "files": {
+    "predictions.csv.gz": "670e00cf7cdaa45ccb73fa5a6fc686ab0f6086c1b57357d8cf4a6a8344a58c62"
+  },
+  "mode": "archive",
+  "profiles": {},
+  "scores": {
+    "1/all": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 0,
+      "sources": 29,
+      "worlds": 16
+    },
+    "1/earlier": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 0,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 26,
+      "scorable_equality": 0,
+      "sources": 29,
+      "worlds": 16
+    },
+    "1/selected": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 26,
+          "first_tagged": 24,
+          "last_two": 2
+        },
+        "verdict": {
+          "disagreement_observed": 12,
+          "first_tagged": 1,
+          "last_two": 11
+        }
+      },
+      "inconsistent_forks": 11,
+      "observed": 26,
+      "observed_disagreements": 26,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 14,
+          "resolved": 26,
+          "target": 0,
+          "wins_on_disagreements": 14
+        },
+        "last_two": {
+          "native": 1,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 1
+        }
+      },
+      "rules_disagree": 26,
+      "scorable_equality": 26,
+      "sources": 29,
+      "worlds": 16
+    },
+    "1/sham": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 26,
+      "observed_disagreements": 0,
+      "prefixes": 24,
+      "rules": {
+        "first_tagged": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 26,
+      "sources": 29,
+      "worlds": 16
+    },
+    "1/third": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 0,
+      "sources": 29,
+      "worlds": 16
+    },
+    "2/all": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 0,
+      "sources": 25,
+      "worlds": 16
+    },
+    "2/earlier": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 20,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 0,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 0,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 0,
+      "sources": 25,
+      "worlds": 16
+    },
+    "2/selected": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 26,
+      "observed_disagreements": 0,
+      "prefixes": 26,
+      "rules": {
+        "first_tagged": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 26,
+      "sources": 25,
+      "worlds": 16
+    },
+    "2/sham": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 26,
+      "observed_disagreements": 0,
+      "prefixes": 20,
+      "rules": {
+        "first_tagged": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 26,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 26,
+      "sources": 25,
+      "worlds": 16
+    },
+    "2/third": {
+      "assigned": 32,
+      "available": 26,
+      "components": {
+        "own_word": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        },
+        "verdict": {
+          "disagreement_observed": 0,
+          "first_tagged": 0,
+          "last_two": 0
+        }
+      },
+      "inconsistent_forks": 0,
+      "observed": 0,
+      "observed_disagreements": 0,
+      "prefixes": 24,
+      "rules": {
+        "first_tagged": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        },
+        "last_two": {
+          "native": 0,
+          "resolved": 26,
+          "target": 26,
+          "wins_on_disagreements": 0
+        }
+      },
+      "rules_disagree": 0,
+      "scorable_equality": 0,
+      "sources": 25,
+      "worlds": 16
+    }
+  },
+  "source_run": "s2_native_thinking_pilot_20261206_retry1",
+  "sources": 43,
+  "worlds": 16
+}

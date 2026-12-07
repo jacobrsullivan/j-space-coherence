@@ -1,0 +1,44 @@
+{
+  "difference": -0.8984375,
+  "direction": "donor_answer",
+  "margins": {
+    "cross_opposite": -5.935753382742405,
+    "cross_same": -2.0301550030708313
+  },
+  "mixed_or_other": [
+    {
+      "n": 6,
+      "opposite_choice": "donor",
+      "same_choice": "other"
+    },
+    {
+      "n": 7,
+      "opposite_choice": "donor",
+      "same_choice": "receiver"
+    }
+  ],
+  "n": 128,
+  "native_support": 124,
+  "paired": {
+    "donor_pair": {
+      "all": 115,
+      "both_maps": 52,
+      "with_four_correct": 113
+    },
+    "neither": {
+      "all": 13,
+      "both_maps": 1,
+      "with_four_correct": 11
+    },
+    "receiver_pair": {
+      "all": 0,
+      "both_maps": 0,
+      "with_four_correct": 0
+    }
+  },
+  "world_95": [
+    -0.9609375,
+    -0.8203125
+  ],
+  "worlds": 8
+}

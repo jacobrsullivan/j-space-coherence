@@ -1,0 +1,78 @@
+{
+  "assignments_sha256": "8871fc58bb50dec68414772d783b9f973ec8ea75ab05ff5b5ae0e1a0d0d82bde",
+  "design_sha256": "60431ae5ff174f279d8168ff3287d41fde32fcfb2efced5f1d270e0fe595d59f",
+  "max_oracle_error": 2.220446049250313e-16,
+  "opposed_pairs": 64,
+  "receivers": 128,
+  "selection_sha256": "0a659639d0ac7add2d5c8bb77901df01eb72e854db8fb7e98e9355f7b719d4f2",
+  "small_dose_geometry": {
+    "invariant": {
+      "blind_row": 0,
+      "dose": 1.6050403118133545,
+      "first_share": 0.19953576449527405,
+      "shift_to_hybrid": 0.13004416576985076
+    },
+    "primary": {
+      "blind_row": 3,
+      "dose": 0.16290587186813354,
+      "first_share": 0.8085702409357788,
+      "shift_to_hybrid": 0.013192548170253615
+    },
+    "random": {
+      "cosine": 0.9868353605270386,
+      "dose": 0.16288979351520538,
+      "ratio": 0.9999013028030004,
+      "valid": false
+    },
+    "unrelated": {
+      "cosine": 0.9884726405143738,
+      "dose": 0.16291745007038116,
+      "ratio": 1.0000710729583584,
+      "valid": false
+    }
+  },
+  "synthetic_choices": {
+    "donor": {
+      "both_maps": 0,
+      "complete": 64,
+      "qualified": false
+    },
+    "persistent": {
+      "both_maps": 0,
+      "complete": 0,
+      "qualified": false
+    },
+    "recipient": {
+      "both_maps": 64,
+      "complete": 128,
+      "qualified": true
+    }
+  },
+  "synthetic_geometry": {
+    "invariant": {
+      "blind_row": 0,
+      "dose": 4.431760787963867,
+      "first_share": 0.19953576449527405,
+      "shift_to_hybrid": 0.3592112271546503
+    },
+    "primary": {
+      "blind_row": 0,
+      "dose": 5.495079517364502,
+      "first_share": 0.010989010989010988,
+      "shift_to_hybrid": 0.445
+    },
+    "random": {
+      "cosine": 0.9999868869781494,
+      "dose": 5.495090007781982,
+      "ratio": 1.0000019090565382,
+      "valid": true
+    },
+    "unrelated": {
+      "cosine": 0.9999850988388062,
+      "dose": 5.495182514190674,
+      "ratio": 1.0000187434641932,
+      "valid": true
+    }
+  },
+  "worlds": 8
+}

@@ -1,0 +1,30 @@
+{
+  "clean": {
+    "jpp_minus_ordinary": 0.07166466346153846,
+    "jpp_routing_candidate": false,
+    "lens_specificity": true,
+    "raw_margin_source": "anchored CPU reconstruction",
+    "specificity_gains": {
+      "clean_jpp_centered": 0.08248197115384615,
+      "clean_ordinary_centered": 0.010817307692307692
+    },
+    "world_95": [
+      0.022986778846153848,
+      0.12440467247596147
+    ]
+  },
+  "donor": {
+    "jpp_minus_ordinary": 0.03245192307692308,
+    "jpp_routing_candidate": false,
+    "lens_specificity": false,
+    "raw_margin_source": "anchored CPU reconstruction",
+    "specificity_gains": {
+      "donor_jpp_centered": 0.03876201923076923,
+      "donor_ordinary_centered": 0.006310096153846154
+    },
+    "world_95": [
+      -0.008563701923076913,
+      0.08451021634615385
+    ]
+  }
+}

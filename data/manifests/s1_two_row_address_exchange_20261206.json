@@ -1,0 +1,110 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "cases.json": {
+      "sha256": "cd2ad90158468a89ebf2d03e446197d926786af1cf8b24d4f096f33115df89ea",
+      "size_bytes": 701863
+    },
+    "cuda_parity.json": {
+      "sha256": "8983e73b08f4ebfad51fc6ccf4f8e1b6ca40191c1e93d8ea25aeec8336ef2c00",
+      "size_bytes": 8566
+    },
+    "decision.json": {
+      "sha256": "b86a7bdc9d92f3b92539db81ba03b950d55abd002610c237f8c179c891ca35ed",
+      "size_bytes": 477
+    },
+    "s1_dev_eval_b00_021.json": {
+      "sha256": "4a8e73466d9700f85a4ea542ec9e9174cc476203ff39605cb52d4869ed431fb9",
+      "size_bytes": 120328
+    },
+    "s1_dev_eval_b00_021_block47.npz": {
+      "sha256": "4e7c7c0f03895ed7807af0826ca87c9a6e1a13e75148520bb59697cbecf28830",
+      "size_bytes": 1229735
+    },
+    "s1_dev_eval_b01_021.json": {
+      "sha256": "55ab1a672a870b6c841941f7b28457be65ee5a9e02f754163d3c21b30bd8a6c3",
+      "size_bytes": 120192
+    },
+    "s1_dev_eval_b01_021_block47.npz": {
+      "sha256": "566e5c7d7236c5cf2b579ef76a1eee537d76ecd9e8e61e11c16e370edabbcd1b",
+      "size_bytes": 1244044
+    },
+    "s1_dev_eval_b02_021.json": {
+      "sha256": "808198f65676eb5e2cca9f3a5946157e6d91033785c2e7281467e8a4053fe1cf",
+      "size_bytes": 119912
+    },
+    "s1_dev_eval_b02_021_block47.npz": {
+      "sha256": "ef8d19231f098ef5b9dc32a3711a73dfd29d59d7dc81291a69ecb691d7a3589f",
+      "size_bytes": 1284055
+    },
+    "s1_dev_eval_b03_021.json": {
+      "sha256": "f4db3189e11cfcfabf4c995e9f43f6d94eef7b9bb0ff43eb6fe00f9a18d061df",
+      "size_bytes": 119926
+    },
+    "s1_dev_eval_b03_021_block47.npz": {
+      "sha256": "a292110731ceeff01519473195ecac100228ae28615071a7f434e9062cdade69",
+      "size_bytes": 1259935
+    },
+    "s1_dev_eval_b04_021.json": {
+      "sha256": "72390a20d14ed4188bbb555b6ad01aef2348d6fff751148a67b71b617727864c",
+      "size_bytes": 119835
+    },
+    "s1_dev_eval_b04_021_block47.npz": {
+      "sha256": "fffce853c3bcf3c89af803f038429dffbcba1419befb4f6db168257c1d89b001",
+      "size_bytes": 1258110
+    },
+    "s1_dev_eval_b05_021.json": {
+      "sha256": "a089b05a4f2df3c925839530726292ba27fe8e5d9e554654b02b026bf8f8ce97",
+      "size_bytes": 119951
+    },
+    "s1_dev_eval_b05_021_block47.npz": {
+      "sha256": "d76e6686dc202cbc463d5a3d50c9d302d65df32e752e58026c410fc788b46935",
+      "size_bytes": 1244778
+    },
+    "s1_dev_eval_b06_021.json": {
+      "sha256": "a88bf65f8e439bfc8e745720384f1ef6c8af65572dca32f9e5cbfec816c7275a",
+      "size_bytes": 120042
+    },
+    "s1_dev_eval_b06_021_block47.npz": {
+      "sha256": "099a1565f1f744bdd72b980e9f3368fad6563dd40251cb4a4c2878a8db385c18",
+      "size_bytes": 1274665
+    },
+    "s1_dev_eval_b07_021.json": {
+      "sha256": "e182b0ff4ef80e5d421abf8672cc9541f9a207ccba8b72f641ab2e10a8387e87",
+      "size_bytes": 119806
+    },
+    "s1_dev_eval_b07_021_block47.npz": {
+      "sha256": "24fff1bdaf0f12494c3675761b2e8d15ef21d39cfce22389f88c64a8fc4af870",
+      "size_bytes": 1184873
+    },
+    "sha256sums.txt": {
+      "sha256": "8c00c63e0397d8f8bdc1ac27dbf149fdba918e2b1ced154fcc169fa9cee80611",
+      "size_bytes": 1948
+    }
+  },
+  "completed_at_utc": "2026-12-06T16:39:17.755473+00:00",
+  "dataset_id": "s1_silent_final_query_pilot",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "none",
+    "driver_version": "26.7.2",
+    "gpu_name": "Apple M4 Pro",
+    "platform": "darwin-arm64",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.14.1",
+    "vram_mib": 0
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_repo": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_revision_sha": "none_attention_and_residual_capture_for_offline_lens",
+  "lens_sha256": "none_attention_and_residual_capture_for_offline_lens",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "s1_two_row_address_exchange_20261206",
+  "started_at_utc": "2026-12-06T15:26:55.846149+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

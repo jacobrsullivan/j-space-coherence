@@ -1,0 +1,19 @@
+{
+  "cases_sha256": "ec9d3c62e875892c4a0dc2ebe5f924cc2697a87efaa892f3a957711dd9537fc7",
+  "configurations": 128,
+  "design_sha256": "60431ae5ff174f279d8168ff3287d41fde32fcfb2efced5f1d270e0fe595d59f",
+  "equal_world": {
+    "matching": {
+      "mean": 11.394601292908192,
+      "world_95": [
+        10.16144239231944,
+        12.663270600140093
+      ]
+    }
+  },
+  "matching_positive": 128,
+  "parent_checksums_sha256": "3471798fdd34c15fd75c9f1381471d83dc1919d408495efba88491bba12d393b",
+  "same_two_donors_checked": 128,
+  "stage": "preflight",
+  "worlds": 8
+}

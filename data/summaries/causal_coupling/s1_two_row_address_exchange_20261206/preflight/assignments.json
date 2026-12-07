@@ -1,0 +1,5250 @@
+[
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_0_0_Lotus",
+    "map": 1,
+    "middle": 0,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_1_Lotus",
+    "receiver": "s1_dev_eval_b00_021_1_0_0_Lotus",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_1_0_1_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_0_1_Lotus",
+    "map": 1,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_0_Lotus",
+    "receiver": "s1_dev_eval_b00_021_1_0_1_Lotus",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_1_0_0_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_1_0_Lotus",
+    "map": 1,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_1_Lotus",
+    "receiver": "s1_dev_eval_b00_021_1_1_0_Lotus",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_1_1_1_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_1_1_Lotus",
+    "map": 1,
+    "middle": 1,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_0_Lotus",
+    "receiver": "s1_dev_eval_b00_021_1_1_1_Lotus",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_1_1_0_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_0_0_Pine",
+    "map": 1,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_1_Pine",
+    "receiver": "s1_dev_eval_b00_021_1_0_0_Pine",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_1_0_1_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_0_1_Pine",
+    "map": 1,
+    "middle": 1,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_0_Pine",
+    "receiver": "s1_dev_eval_b00_021_1_0_1_Pine",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_1_0_0_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_1_0_Pine",
+    "map": 1,
+    "middle": 0,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_1_Pine",
+    "receiver": "s1_dev_eval_b00_021_1_1_0_Pine",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_1_1_1_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_1_1_Pine",
+    "map": 1,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_0_Pine",
+    "receiver": "s1_dev_eval_b00_021_1_1_1_Pine",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_1_1_0_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_0_0_Lotus",
+    "map": 2,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_1_Lotus",
+    "receiver": "s1_dev_eval_b00_021_2_0_0_Lotus",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_2_0_1_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_0_1_Lotus",
+    "map": 2,
+    "middle": 1,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_0_Lotus",
+    "receiver": "s1_dev_eval_b00_021_2_0_1_Lotus",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_2_0_0_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_1_0_Lotus",
+    "map": 2,
+    "middle": 0,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_1_Lotus",
+    "receiver": "s1_dev_eval_b00_021_2_1_0_Lotus",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_2_1_1_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_1_1_Lotus",
+    "map": 2,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_0_Lotus",
+    "receiver": "s1_dev_eval_b00_021_2_1_1_Lotus",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 0,
+    "textual": "s1_dev_eval_b00_021_2_1_0_Lotus",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_0_0_Pine",
+    "map": 2,
+    "middle": 0,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_1_Pine",
+    "receiver": "s1_dev_eval_b00_021_2_0_0_Pine",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_2_0_1_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_0_1_Pine",
+    "map": 2,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_0_0_Pine",
+    "receiver": "s1_dev_eval_b00_021_2_0_1_Pine",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_2_0_0_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Steel",
+      "Pearl"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Ridge",
+    "invariant": "s1_dev_eval_b00_021_0_1_0_Pine",
+    "map": 2,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_1_Pine",
+    "receiver": "s1_dev_eval_b00_021_2_1_0_Pine",
+    "rows": {
+      "invariant": [
+        7,
+        0
+      ],
+      "primary": [
+        7,
+        0
+      ],
+      "receiver": [
+        7,
+        0
+      ],
+      "textual": [
+        7,
+        0
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_2_1_1_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Pearl",
+      "Steel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b00_021_0_1_1_Pine",
+    "map": 2,
+    "middle": 1,
+    "original": "Ridge",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b00_021_0_1_0_Pine",
+    "receiver": "s1_dev_eval_b00_021_2_1_1_Pine",
+    "rows": {
+      "invariant": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "receiver": [
+        0,
+        7
+      ],
+      "textual": [
+        0,
+        7
+      ]
+    },
+    "signature": "3810c308ec632832792880bb5cf659a464e59d98ad70f8d470ae833bb4f851a2",
+    "source": 1,
+    "textual": "s1_dev_eval_b00_021_2_1_0_Pine",
+    "world": "s1_dev_eval_b00_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_0_0_Cedar",
+    "map": 1,
+    "middle": 0,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_1_Cedar",
+    "receiver": "s1_dev_eval_b01_021_1_0_0_Cedar",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_1_0_1_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_0_1_Cedar",
+    "map": 1,
+    "middle": 1,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_0_Cedar",
+    "receiver": "s1_dev_eval_b01_021_1_0_1_Cedar",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_1_0_0_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_1_0_Cedar",
+    "map": 1,
+    "middle": 0,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_1_Cedar",
+    "receiver": "s1_dev_eval_b01_021_1_1_0_Cedar",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_1_1_1_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_1_1_Cedar",
+    "map": 1,
+    "middle": 1,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_0_Cedar",
+    "receiver": "s1_dev_eval_b01_021_1_1_1_Cedar",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_1_1_0_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_0_0_Palm",
+    "map": 1,
+    "middle": 0,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_1_Palm",
+    "receiver": "s1_dev_eval_b01_021_1_0_0_Palm",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_1_0_1_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_0_1_Palm",
+    "map": 1,
+    "middle": 1,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_0_Palm",
+    "receiver": "s1_dev_eval_b01_021_1_0_1_Palm",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_1_0_0_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_1_0_Palm",
+    "map": 1,
+    "middle": 0,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_1_Palm",
+    "receiver": "s1_dev_eval_b01_021_1_1_0_Palm",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_1_1_1_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_1_1_Palm",
+    "map": 1,
+    "middle": 1,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_0_Palm",
+    "receiver": "s1_dev_eval_b01_021_1_1_1_Palm",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_1_1_0_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_0_0_Cedar",
+    "map": 2,
+    "middle": 0,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_1_Cedar",
+    "receiver": "s1_dev_eval_b01_021_2_0_0_Cedar",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_2_0_1_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_0_1_Cedar",
+    "map": 2,
+    "middle": 1,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_0_Cedar",
+    "receiver": "s1_dev_eval_b01_021_2_0_1_Cedar",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_2_0_0_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_1_0_Cedar",
+    "map": 2,
+    "middle": 0,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_1_Cedar",
+    "receiver": "s1_dev_eval_b01_021_2_1_0_Cedar",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_2_1_1_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_1_1_Cedar",
+    "map": 2,
+    "middle": 1,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_0_Cedar",
+    "receiver": "s1_dev_eval_b01_021_2_1_1_Cedar",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 0,
+    "textual": "s1_dev_eval_b01_021_2_1_0_Cedar",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_0_0_Palm",
+    "map": 2,
+    "middle": 0,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_1_Palm",
+    "receiver": "s1_dev_eval_b01_021_2_0_0_Palm",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_2_0_1_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 0,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_0_1_Palm",
+    "map": 2,
+    "middle": 1,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_0_0_Palm",
+    "receiver": "s1_dev_eval_b01_021_2_0_1_Palm",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_2_0_0_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Clay"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Cliff",
+    "invariant": "s1_dev_eval_b01_021_0_1_0_Palm",
+    "map": 2,
+    "middle": 0,
+    "original": "Ford",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_1_Palm",
+    "receiver": "s1_dev_eval_b01_021_2_1_0_Palm",
+    "rows": {
+      "invariant": [
+        5,
+        0
+      ],
+      "primary": [
+        5,
+        0
+      ],
+      "receiver": [
+        5,
+        0
+      ],
+      "textual": [
+        5,
+        0
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_2_1_1_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Ruby"
+    ],
+    "donor_word": "Ford",
+    "first": 1,
+    "hybrid": "Ford",
+    "invariant": "s1_dev_eval_b01_021_0_1_1_Palm",
+    "map": 2,
+    "middle": 1,
+    "original": "Cliff",
+    "other_rows": [
+      1,
+      2
+    ],
+    "primary": "s1_dev_eval_b01_021_0_1_0_Palm",
+    "receiver": "s1_dev_eval_b01_021_2_1_1_Palm",
+    "rows": {
+      "invariant": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "receiver": [
+        0,
+        5
+      ],
+      "textual": [
+        0,
+        5
+      ]
+    },
+    "signature": "ce3c3bd834e902974d09fb494086e83985b7f0c807fdf3beb154d78791edd284",
+    "source": 1,
+    "textual": "s1_dev_eval_b01_021_2_1_0_Palm",
+    "world": "s1_dev_eval_b01_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_0_0_Moss",
+    "map": 1,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_1_Moss",
+    "receiver": "s1_dev_eval_b02_021_1_0_0_Moss",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_1_0_1_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_0_1_Moss",
+    "map": 1,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_0_Moss",
+    "receiver": "s1_dev_eval_b02_021_1_0_1_Moss",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_1_0_0_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_1_0_Moss",
+    "map": 1,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_1_Moss",
+    "receiver": "s1_dev_eval_b02_021_1_1_0_Moss",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_1_1_1_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_1_1_Moss",
+    "map": 1,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_0_Moss",
+    "receiver": "s1_dev_eval_b02_021_1_1_1_Moss",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_1_1_0_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_0_0_Reed",
+    "map": 1,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_1_Reed",
+    "receiver": "s1_dev_eval_b02_021_1_0_0_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_1_0_1_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_0_1_Reed",
+    "map": 1,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_0_Reed",
+    "receiver": "s1_dev_eval_b02_021_1_0_1_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_1_0_0_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_1_0_Reed",
+    "map": 1,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_1_Reed",
+    "receiver": "s1_dev_eval_b02_021_1_1_0_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_1_1_1_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_1_1_Reed",
+    "map": 1,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_0_Reed",
+    "receiver": "s1_dev_eval_b02_021_1_1_1_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_1_1_0_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_0_0_Moss",
+    "map": 2,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_1_Moss",
+    "receiver": "s1_dev_eval_b02_021_2_0_0_Moss",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_2_0_1_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_0_1_Moss",
+    "map": 2,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_0_Moss",
+    "receiver": "s1_dev_eval_b02_021_2_0_1_Moss",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_2_0_0_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_1_0_Moss",
+    "map": 2,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_1_Moss",
+    "receiver": "s1_dev_eval_b02_021_2_1_0_Moss",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_2_1_1_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_1_1_Moss",
+    "map": 2,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_0_Moss",
+    "receiver": "s1_dev_eval_b02_021_2_1_1_Moss",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 0,
+    "textual": "s1_dev_eval_b02_021_2_1_0_Moss",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_0_0_Reed",
+    "map": 2,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_1_Reed",
+    "receiver": "s1_dev_eval_b02_021_2_0_0_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_2_0_1_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_0_1_Reed",
+    "map": 2,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_0_0_Reed",
+    "receiver": "s1_dev_eval_b02_021_2_0_1_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_2_0_0_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b02_021_0_1_0_Reed",
+    "map": 2,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_1_Reed",
+    "receiver": "s1_dev_eval_b02_021_2_1_0_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_2_1_1_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Port",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b02_021_0_1_1_Reed",
+    "map": 2,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b02_021_0_1_0_Reed",
+    "receiver": "s1_dev_eval_b02_021_2_1_1_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "fd86c119b38691789c917b434fc45ab1e4bfdb623923bf16b2dc02897f11c8af",
+    "source": 1,
+    "textual": "s1_dev_eval_b02_021_2_1_0_Reed",
+    "world": "s1_dev_eval_b02_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_0_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b03_021_1_0_0_Birch",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_1_0_1_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_0_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b03_021_1_0_1_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_1_0_0_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_1_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b03_021_1_1_0_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_1_1_1_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_1_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b03_021_1_1_1_Birch",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_1_1_0_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_0_0_Ash",
+    "map": 1,
+    "middle": 0,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_1_Ash",
+    "receiver": "s1_dev_eval_b03_021_1_0_0_Ash",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_1_0_1_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_0_1_Ash",
+    "map": 1,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_0_Ash",
+    "receiver": "s1_dev_eval_b03_021_1_0_1_Ash",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_1_0_0_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_1_0_Ash",
+    "map": 1,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_1_Ash",
+    "receiver": "s1_dev_eval_b03_021_1_1_0_Ash",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_1_1_1_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_1_1_Ash",
+    "map": 1,
+    "middle": 1,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_0_Ash",
+    "receiver": "s1_dev_eval_b03_021_1_1_1_Ash",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_1_1_0_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_0_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b03_021_2_0_0_Birch",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_2_0_1_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_0_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b03_021_2_0_1_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_2_0_0_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_1_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b03_021_2_1_0_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_2_1_1_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_1_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b03_021_2_1_1_Birch",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 0,
+    "textual": "s1_dev_eval_b03_021_2_1_0_Birch",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_0_0_Ash",
+    "map": 2,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_1_Ash",
+    "receiver": "s1_dev_eval_b03_021_2_0_0_Ash",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_2_0_1_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_0_1_Ash",
+    "map": 2,
+    "middle": 1,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_0_0_Ash",
+    "receiver": "s1_dev_eval_b03_021_2_0_1_Ash",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_2_0_0_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Brass",
+      "Copper"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b03_021_0_1_0_Ash",
+    "map": 2,
+    "middle": 0,
+    "original": "Reef",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_1_Ash",
+    "receiver": "s1_dev_eval_b03_021_2_1_0_Ash",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_2_1_1_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Copper",
+      "Brass"
+    ],
+    "donor_word": "Reef",
+    "first": 1,
+    "hybrid": "Reef",
+    "invariant": "s1_dev_eval_b03_021_0_1_1_Ash",
+    "map": 2,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b03_021_0_1_0_Ash",
+    "receiver": "s1_dev_eval_b03_021_2_1_1_Ash",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "73ae3b6d7f4548a40c941d985cdda0a105479517a90b22fbea816b5b2367f555",
+    "source": 1,
+    "textual": "s1_dev_eval_b03_021_2_1_0_Ash",
+    "world": "s1_dev_eval_b03_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_0_0_Willow",
+    "map": 1,
+    "middle": 0,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_1_Willow",
+    "receiver": "s1_dev_eval_b04_021_1_0_0_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_1_0_1_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_0_1_Willow",
+    "map": 1,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_0_Willow",
+    "receiver": "s1_dev_eval_b04_021_1_0_1_Willow",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_1_0_0_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_1_0_Willow",
+    "map": 1,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_1_Willow",
+    "receiver": "s1_dev_eval_b04_021_1_1_0_Willow",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_1_1_1_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_1_1_Willow",
+    "map": 1,
+    "middle": 1,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_0_Willow",
+    "receiver": "s1_dev_eval_b04_021_1_1_1_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_1_1_0_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_0_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b04_021_1_0_0_Birch",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_1_0_1_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_0_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b04_021_1_0_1_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_1_0_0_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_1_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b04_021_1_1_0_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_1_1_1_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_1_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b04_021_1_1_1_Birch",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_1_1_0_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_0_0_Willow",
+    "map": 2,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_1_Willow",
+    "receiver": "s1_dev_eval_b04_021_2_0_0_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_2_0_1_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_0_1_Willow",
+    "map": 2,
+    "middle": 1,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_0_Willow",
+    "receiver": "s1_dev_eval_b04_021_2_0_1_Willow",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_2_0_0_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_1_0_Willow",
+    "map": 2,
+    "middle": 0,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_1_Willow",
+    "receiver": "s1_dev_eval_b04_021_2_1_0_Willow",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_2_1_1_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_1_1_Willow",
+    "map": 2,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_0_Willow",
+    "receiver": "s1_dev_eval_b04_021_2_1_1_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 0,
+    "textual": "s1_dev_eval_b04_021_2_1_0_Willow",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_0_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b04_021_2_0_0_Birch",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_2_0_1_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 0,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_0_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b04_021_2_0_1_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_2_0_0_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Ruby",
+      "Flint"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "Bay",
+    "invariant": "s1_dev_eval_b04_021_0_1_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "West",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b04_021_2_1_0_Birch",
+    "rows": {
+      "invariant": [
+        3,
+        7
+      ],
+      "primary": [
+        3,
+        7
+      ],
+      "receiver": [
+        3,
+        7
+      ],
+      "textual": [
+        3,
+        7
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_2_1_1_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Ruby"
+    ],
+    "donor_word": "West",
+    "first": 1,
+    "hybrid": "West",
+    "invariant": "s1_dev_eval_b04_021_0_1_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "Bay",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b04_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b04_021_2_1_1_Birch",
+    "rows": {
+      "invariant": [
+        7,
+        3
+      ],
+      "primary": [
+        7,
+        3
+      ],
+      "receiver": [
+        7,
+        3
+      ],
+      "textual": [
+        7,
+        3
+      ]
+    },
+    "signature": "887dc92bdfc38f323cc5257a0b81dd5858baa5158d37aadcc800965b30f9c7ec",
+    "source": 1,
+    "textual": "s1_dev_eval_b04_021_2_1_0_Birch",
+    "world": "s1_dev_eval_b04_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_0_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b05_021_1_0_0_Birch",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_1_0_1_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_0_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b05_021_1_0_1_Birch",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_1_0_0_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_1_0_Birch",
+    "map": 1,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b05_021_1_1_0_Birch",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_1_1_1_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_1_1_Birch",
+    "map": 1,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b05_021_1_1_1_Birch",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_1_1_0_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_0_0_Reed",
+    "map": 1,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_1_Reed",
+    "receiver": "s1_dev_eval_b05_021_1_0_0_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_1_0_1_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_0_1_Reed",
+    "map": 1,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_0_Reed",
+    "receiver": "s1_dev_eval_b05_021_1_0_1_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_1_0_0_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_1_0_Reed",
+    "map": 1,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_1_Reed",
+    "receiver": "s1_dev_eval_b05_021_1_1_0_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_1_1_1_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_1_1_Reed",
+    "map": 1,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_0_Reed",
+    "receiver": "s1_dev_eval_b05_021_1_1_1_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_1_1_0_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_0_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_1_Birch",
+    "receiver": "s1_dev_eval_b05_021_2_0_0_Birch",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_2_0_1_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_0_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_0_Birch",
+    "receiver": "s1_dev_eval_b05_021_2_0_1_Birch",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_2_0_0_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_1_0_Birch",
+    "map": 2,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_1_Birch",
+    "receiver": "s1_dev_eval_b05_021_2_1_0_Birch",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_2_1_1_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_1_1_Birch",
+    "map": 2,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_0_Birch",
+    "receiver": "s1_dev_eval_b05_021_2_1_1_Birch",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 0,
+    "textual": "s1_dev_eval_b05_021_2_1_0_Birch",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_0_0_Reed",
+    "map": 2,
+    "middle": 0,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_1_Reed",
+    "receiver": "s1_dev_eval_b05_021_2_0_0_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_2_0_1_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 0,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_0_1_Reed",
+    "map": 2,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_0_0_Reed",
+    "receiver": "s1_dev_eval_b05_021_2_0_1_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_2_0_0_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Flint"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Port",
+    "invariant": "s1_dev_eval_b05_021_0_1_0_Reed",
+    "map": 2,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_1_Reed",
+    "receiver": "s1_dev_eval_b05_021_2_1_0_Reed",
+    "rows": {
+      "invariant": [
+        4,
+        2
+      ],
+      "primary": [
+        4,
+        2
+      ],
+      "receiver": [
+        4,
+        2
+      ],
+      "textual": [
+        4,
+        2
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_2_1_1_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Flint",
+      "Nickel"
+    ],
+    "donor_word": "Cape",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b05_021_0_1_1_Reed",
+    "map": 2,
+    "middle": 1,
+    "original": "Port",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b05_021_0_1_0_Reed",
+    "receiver": "s1_dev_eval_b05_021_2_1_1_Reed",
+    "rows": {
+      "invariant": [
+        2,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "receiver": [
+        2,
+        4
+      ],
+      "textual": [
+        2,
+        4
+      ]
+    },
+    "signature": "102b8508dc17ae301035d230e64de1a1e84f7978980e0964a823a8da5ced3e30",
+    "source": 1,
+    "textual": "s1_dev_eval_b05_021_2_1_0_Reed",
+    "world": "s1_dev_eval_b05_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_0_0_Moss",
+    "map": 1,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_1_Moss",
+    "receiver": "s1_dev_eval_b06_021_1_0_0_Moss",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_1_0_1_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_0_1_Moss",
+    "map": 1,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_0_Moss",
+    "receiver": "s1_dev_eval_b06_021_1_0_1_Moss",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_1_0_0_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_1_0_Moss",
+    "map": 1,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_1_Moss",
+    "receiver": "s1_dev_eval_b06_021_1_1_0_Moss",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_1_1_1_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_1_1_Moss",
+    "map": 1,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_0_Moss",
+    "receiver": "s1_dev_eval_b06_021_1_1_1_Moss",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_1_1_0_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_0_0_Lotus",
+    "map": 1,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_1_Lotus",
+    "receiver": "s1_dev_eval_b06_021_1_0_0_Lotus",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_1_0_1_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_0_1_Lotus",
+    "map": 1,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_0_Lotus",
+    "receiver": "s1_dev_eval_b06_021_1_0_1_Lotus",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_1_0_0_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_1_0_Lotus",
+    "map": 1,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_1_Lotus",
+    "receiver": "s1_dev_eval_b06_021_1_1_0_Lotus",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_1_1_1_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_1_1_Lotus",
+    "map": 1,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_0_Lotus",
+    "receiver": "s1_dev_eval_b06_021_1_1_1_Lotus",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_1_1_0_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_0_0_Moss",
+    "map": 2,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_1_Moss",
+    "receiver": "s1_dev_eval_b06_021_2_0_0_Moss",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_2_0_1_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_0_1_Moss",
+    "map": 2,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_0_Moss",
+    "receiver": "s1_dev_eval_b06_021_2_0_1_Moss",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_2_0_0_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_1_0_Moss",
+    "map": 2,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_1_Moss",
+    "receiver": "s1_dev_eval_b06_021_2_1_0_Moss",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_2_1_1_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_1_1_Moss",
+    "map": 2,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_0_Moss",
+    "receiver": "s1_dev_eval_b06_021_2_1_1_Moss",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 0,
+    "textual": "s1_dev_eval_b06_021_2_1_0_Moss",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_0_0_Lotus",
+    "map": 2,
+    "middle": 0,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_1_Lotus",
+    "receiver": "s1_dev_eval_b06_021_2_0_0_Lotus",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_2_0_1_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 0,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_0_1_Lotus",
+    "map": 2,
+    "middle": 1,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_0_0_Lotus",
+    "receiver": "s1_dev_eval_b06_021_2_0_1_Lotus",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_2_0_0_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Slate",
+      "Nickel"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "Cape",
+    "invariant": "s1_dev_eval_b06_021_0_1_0_Lotus",
+    "map": 2,
+    "middle": 0,
+    "original": "North",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_1_Lotus",
+    "receiver": "s1_dev_eval_b06_021_2_1_0_Lotus",
+    "rows": {
+      "invariant": [
+        6,
+        5
+      ],
+      "primary": [
+        6,
+        5
+      ],
+      "receiver": [
+        6,
+        5
+      ],
+      "textual": [
+        6,
+        5
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_2_1_1_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Nickel",
+      "Slate"
+    ],
+    "donor_word": "North",
+    "first": 1,
+    "hybrid": "North",
+    "invariant": "s1_dev_eval_b06_021_0_1_1_Lotus",
+    "map": 2,
+    "middle": 1,
+    "original": "Cape",
+    "other_rows": [
+      0,
+      1
+    ],
+    "primary": "s1_dev_eval_b06_021_0_1_0_Lotus",
+    "receiver": "s1_dev_eval_b06_021_2_1_1_Lotus",
+    "rows": {
+      "invariant": [
+        5,
+        6
+      ],
+      "primary": [
+        5,
+        6
+      ],
+      "receiver": [
+        5,
+        6
+      ],
+      "textual": [
+        5,
+        6
+      ]
+    },
+    "signature": "bfa87a54addbd577e421eecba4fd317b08725cbb24b4447d6a43cea86e394f6b",
+    "source": 1,
+    "textual": "s1_dev_eval_b06_021_2_1_0_Lotus",
+    "world": "s1_dev_eval_b06_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_0_0_Willow",
+    "map": 1,
+    "middle": 0,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_1_Willow",
+    "receiver": "s1_dev_eval_b07_021_1_0_0_Willow",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_1_0_1_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_0_1_Willow",
+    "map": 1,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_0_Willow",
+    "receiver": "s1_dev_eval_b07_021_1_0_1_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_1_0_0_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_1_0_Willow",
+    "map": 1,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_1_Willow",
+    "receiver": "s1_dev_eval_b07_021_1_1_0_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_1_1_1_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_1_1_Willow",
+    "map": 1,
+    "middle": 1,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_0_Willow",
+    "receiver": "s1_dev_eval_b07_021_1_1_1_Willow",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_1_1_0_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_0_0_Fir",
+    "map": 1,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_1_Fir",
+    "receiver": "s1_dev_eval_b07_021_1_0_0_Fir",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_1_0_1_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_0_1_Fir",
+    "map": 1,
+    "middle": 1,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_0_Fir",
+    "receiver": "s1_dev_eval_b07_021_1_0_1_Fir",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_1_0_0_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_1_0_Fir",
+    "map": 1,
+    "middle": 0,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_1_Fir",
+    "receiver": "s1_dev_eval_b07_021_1_1_0_Fir",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_1_1_1_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_1_1_Fir",
+    "map": 1,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_0_Fir",
+    "receiver": "s1_dev_eval_b07_021_1_1_1_Fir",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_1_1_0_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_0_0_Willow",
+    "map": 2,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_1_Willow",
+    "receiver": "s1_dev_eval_b07_021_2_0_0_Willow",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_2_0_1_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_0_1_Willow",
+    "map": 2,
+    "middle": 1,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_0_Willow",
+    "receiver": "s1_dev_eval_b07_021_2_0_1_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_2_0_0_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_1_0_Willow",
+    "map": 2,
+    "middle": 0,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_1_Willow",
+    "receiver": "s1_dev_eval_b07_021_2_1_0_Willow",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_2_1_1_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_1_1_Willow",
+    "map": 2,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_0_Willow",
+    "receiver": "s1_dev_eval_b07_021_2_1_1_Willow",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 0,
+    "textual": "s1_dev_eval_b07_021_2_1_0_Willow",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_0_0_Fir",
+    "map": 2,
+    "middle": 0,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_1_Fir",
+    "receiver": "s1_dev_eval_b07_021_2_0_0_Fir",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_2_0_1_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 0,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_0_1_Fir",
+    "map": 2,
+    "middle": 1,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_0_0_Fir",
+    "receiver": "s1_dev_eval_b07_021_2_0_1_Fir",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_2_0_0_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Zinc",
+      "Clay"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Peak",
+    "invariant": "s1_dev_eval_b07_021_0_1_0_Fir",
+    "map": 2,
+    "middle": 0,
+    "original": "Vale",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_1_Fir",
+    "receiver": "s1_dev_eval_b07_021_2_1_0_Fir",
+    "rows": {
+      "invariant": [
+        1,
+        3
+      ],
+      "primary": [
+        1,
+        3
+      ],
+      "receiver": [
+        1,
+        3
+      ],
+      "textual": [
+        1,
+        3
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_2_1_1_Fir",
+    "world": "s1_dev_eval_b07_021"
+  },
+  {
+    "bridges": [
+      "Clay",
+      "Zinc"
+    ],
+    "donor_word": "Vale",
+    "first": 1,
+    "hybrid": "Vale",
+    "invariant": "s1_dev_eval_b07_021_0_1_1_Fir",
+    "map": 2,
+    "middle": 1,
+    "original": "Peak",
+    "other_rows": [
+      0,
+      2
+    ],
+    "primary": "s1_dev_eval_b07_021_0_1_0_Fir",
+    "receiver": "s1_dev_eval_b07_021_2_1_1_Fir",
+    "rows": {
+      "invariant": [
+        3,
+        1
+      ],
+      "primary": [
+        3,
+        1
+      ],
+      "receiver": [
+        3,
+        1
+      ],
+      "textual": [
+        3,
+        1
+      ]
+    },
+    "signature": "9551e19be04cc97f840ce841adde9b7385bd66408014118d956453a5d4b8b8da",
+    "source": 1,
+    "textual": "s1_dev_eval_b07_021_2_1_0_Fir",
+    "world": "s1_dev_eval_b07_021"
+  }
+]

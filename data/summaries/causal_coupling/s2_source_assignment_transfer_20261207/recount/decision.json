@@ -1,0 +1,22 @@
+{
+  "gates": {
+    "blind": {
+      "diagnosis/nested": false,
+      "diagnosis/proposed": true,
+      "direct/true": false,
+      "verification/nested": false,
+      "verification/proposed": false
+    },
+    "scheduled": {
+      "diagnosis/nested": false,
+      "diagnosis/proposed": true,
+      "direct/true": false,
+      "verification/nested": false,
+      "verification/proposed": false
+    }
+  },
+  "manifest": "46f09cec00d9b8fbd04a82925a6c39827c7c6db683bb452013a5a494aaa13150",
+  "max_feature_or_risk_difference": 1.099120794378905e-14,
+  "scored_occurrences": 960,
+  "unique_inputs": 640
+}

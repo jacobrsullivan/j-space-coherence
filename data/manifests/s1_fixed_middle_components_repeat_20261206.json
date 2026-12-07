@@ -1,0 +1,70 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "decision.json": {
+      "sha256": "e433ea434e9c3d1c3f9b824fab0d53146df52e0ff55e9c5336a217d1fecea158",
+      "size_bytes": 6889
+    },
+    "s1_dev_eval_b00_024.json": {
+      "sha256": "2e364cd36410cf9c0804a48776fa55e575609a6573d8c5a13364e3a6c533357d",
+      "size_bytes": 118807
+    },
+    "s1_dev_eval_b00_025.json": {
+      "sha256": "12ad06c94484019fe2f610ed665bc0ae945576ca0bcac862b70ec6003a3fc570",
+      "size_bytes": 119306
+    },
+    "s1_dev_eval_b01_021.json": {
+      "sha256": "e52e5950f6d09cb13da6f4cd7b233206b07891f18eff576909ac36001a776b32",
+      "size_bytes": 118616
+    },
+    "s1_dev_eval_b02_024.json": {
+      "sha256": "91a7e9a5b9eea24d06ae901b86740473235cac01b5d8330bb55e809d9c1e08b8",
+      "size_bytes": 118292
+    },
+    "s1_dev_eval_b03_024.json": {
+      "sha256": "4e32318b2ade6dabc8ea04ed449d3ffc4409f7575cc42292eb59c1c20218959b",
+      "size_bytes": 119234
+    },
+    "s1_dev_eval_b04_023.json": {
+      "sha256": "2a3377729a2f76ee0e7a82ef4fbe7687dc51b964a201115927a29f9e01946989",
+      "size_bytes": 119276
+    },
+    "s1_dev_eval_b05_025.json": {
+      "sha256": "85e4fc9b69f341e7ed1afb3246850d702e1835b053456e5c465604f18fc87e4a",
+      "size_bytes": 119064
+    },
+    "s1_dev_eval_b06_021.json": {
+      "sha256": "c2da0307443c72eff8c2d8b0bf916763b95aaa464902798cf9b2f82e7f27b4f5",
+      "size_bytes": 119088
+    },
+    "sha256sums.txt": {
+      "sha256": "6537fb64a579a61ae74f09420e1e86405b383f88df678e901e55e4f0727101f0",
+      "size_bytes": 1010
+    }
+  },
+  "completed_at_utc": "2026-12-06T21:00:43.738848+00:00",
+  "dataset_id": "s1_fixed_middle_components_repeat_20261206",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "none",
+    "driver_version": "26.7.2",
+    "gpu_name": "Apple M4 Pro",
+    "platform": "darwin-arm64",
+    "torch_version": "2.13.0",
+    "transformers_version": "5.14.1",
+    "vram_mib": 0
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.6-27b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "s1_fixed_middle_components_repeat_20261206",
+  "started_at_utc": "2026-12-06T20:13:13.204109+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

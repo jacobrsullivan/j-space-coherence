@@ -1,0 +1,54 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "assignments.json": {
+      "sha256": "7235b1474deb6c0a4319945458e7d007e57ba1ab7251fe974ae0654701a956ab",
+      "size_bytes": 35220
+    },
+    "capture.json": {
+      "sha256": "0ea83b7cfc00e0d2dbd2882f9918165dd184c017d5cba20f31331638368a7ce6",
+      "size_bytes": 4067
+    },
+    "geometry.parquet": {
+      "sha256": "8e148380e6f4fa0c08e9f5d756aafb2592708dea4d0f964a48980e633b73315e",
+      "size_bytes": 8745
+    },
+    "natural.parquet": {
+      "sha256": "5ac9bb83b64c42f65e7bedd8e28da513a45967f06d166717f82f40be81a1b54d",
+      "size_bytes": 62839
+    },
+    "patches.parquet": {
+      "sha256": "91451364b75ac2fd804ae5e489f8f908b835c6104ba75a82eedac37a51ff2a0a",
+      "size_bytes": 44173
+    },
+    "sha256sums.txt": {
+      "sha256": "a5dc3fcef58443dff57ef005631c2c01b42e6bbee603df7a970fabbca00c80de",
+      "size_bytes": 526
+    }
+  },
+  "completed_at_utc": "2026-12-04T21:58:34.101615+00:00",
+  "dataset_id": "crossed_route_balanced_v1",
+  "experiment": "crossed_route",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 81152
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.6-27b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_causal_coupling",
+  "run_id": "native_token_subspace_retry_20261204",
+  "started_at_utc": "2026-12-04T21:22:35.983147+00:00",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.6-27B",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

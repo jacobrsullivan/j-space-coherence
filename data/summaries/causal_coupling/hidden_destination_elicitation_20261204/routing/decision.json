@@ -1,0 +1,85 @@
+{
+  "contrasts": {
+    "entropy": {
+      "delta": -0.002976190476190476,
+      "schedules": [
+        -0.002976190476190476,
+        -0.002976190476190476
+      ],
+      "world_95": [
+        -0.00744047619047619,
+        0.0
+      ]
+    },
+    "low_margin": {
+      "delta": -0.001488095238095238,
+      "schedules": [
+        0.0,
+        -0.002976190476190476
+      ],
+      "world_95": [
+        -0.004464285714285714,
+        0.0
+      ]
+    },
+    "random": {
+      "delta": -0.0011904761904761862,
+      "schedules": [
+        -0.0015873015873015817,
+        -0.0007936507936507908
+      ],
+      "world_95": [
+        -0.002777777777777768,
+        0.0
+      ]
+    },
+    "shuffled": {
+      "delta": 0.0,
+      "schedules": [
+        0.0,
+        0.0
+      ],
+      "world_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "dominating_formats": [
+    "both",
+    "examples",
+    "original"
+  ],
+  "pass_matched": false,
+  "pass_model_policy": false,
+  "primary_budget_per_world": 5,
+  "printed_solver": {
+    "correct": 672,
+    "model_calls": 0,
+    "questions": 672
+  },
+  "prompts": 672,
+  "unconditional": {
+    "both": {
+      "calls": 672,
+      "correct": 579,
+      "tokens": 407625
+    },
+    "examples": {
+      "calls": 672,
+      "correct": 576,
+      "tokens": 383817
+    },
+    "list": {
+      "calls": 672,
+      "correct": 575,
+      "tokens": 404937
+    },
+    "original": {
+      "calls": 672,
+      "correct": 576,
+      "tokens": 383817
+    }
+  },
+  "worlds": 32
+}

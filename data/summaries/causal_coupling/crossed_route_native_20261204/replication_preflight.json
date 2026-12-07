@@ -1,0 +1,23 @@
+{
+  "config_sha256": "c2628cfffebd3f51908b2d0c7b680608bf02a7195e56d38a991ea59ce5d399ed",
+  "corrupted_joint": 0,
+  "disjoint_world_groups": 9,
+  "exact_input_prefixes": true,
+  "input_anchors": 128,
+  "isolated_donor_prefix_captures": 64,
+  "model_measurements": 0,
+  "natural_batches": 228,
+  "oracle_joint": 32,
+  "panel_seed": 2026120421,
+  "panel_sha256": "f98669218c5a4c7db8ca58b4661490b2fcb35e6c9f47defd806698cfb70fe6ef",
+  "patch_forwards": 384,
+  "pre_outcome_panel_audit_utc": "2026-12-04T07:02:15.871089+00:00",
+  "prompts": 896,
+  "random_seed": 2026120423,
+  "source_positions_per_donor": 1,
+  "table_positions_per_donor": 3,
+  "tokens_max": 445,
+  "tokens_min": 397,
+  "unique_prompts": 896,
+  "worlds": 32
+}
