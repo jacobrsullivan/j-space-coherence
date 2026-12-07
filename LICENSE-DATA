@@ -1,0 +1,13 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Jacob Sullivan
+
+All manuscripts (`papers/**/manuscript/`), derived empirical tables (`papers/**/tables/`, `data/summaries/`),
+serialized development world catalogs (`data/catalogs/`), and run manifests (`data/manifests/`) in this
+repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+All source code in `src/`, `papers/**/*.py`, `data/*.py`, and `tests/` is licensed under Apache-2.0 (see `LICENSE`),
+except `vendor/jpp_lens`, which retains its upstream license.

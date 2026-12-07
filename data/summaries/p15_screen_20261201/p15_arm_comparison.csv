@@ -1,0 +1,5 @@
+arm_id,model_repo,shot_regime,s1_query_final_greedy,s1_2hop_greedy,s1_3hop_greedy,s2_query_agreement_greedy,s2_yes_no_roc_auc,s3_query_pair_agree_greedy,s3_yes_no_roc_auc,s1_query_bridge1_greedy,s2_query_route1_dest_greedy,s2_query_route2_dest_greedy,s3_query_entity_zone_greedy,s2_query_ambient_greedy,advances_pooled_rule,advances_with_s1_2hop_stratum
+A0_9B_0shot_check,Qwen/Qwen3.5-9B,0shot,0.523438,0.731771,0.319728,0.5,0.528047,0.5,0.463623,0.707738,0.525,0.6125,0.560794,0.875,False,False
+A1_9B_2shot,Qwen/Qwen3.5-9B,2shot,0.569494,0.794444,0.296429,0.532895,0.506233,0.508333,0.619306,1.0,0.3875,0.425,0.815881,1.0,False,False
+A2_27B_0shot,Qwen/Qwen3.6-27B,0shot,0.828125,0.955729,0.712245,0.59375,0.573594,0.59375,0.807129,0.951042,0.7375,0.75,0.855581,0.927083,False,False
+A3_27B_2shot,Qwen/Qwen3.6-27B,2shot,1.0,1.0,1.0,0.657895,0.720828,0.866667,0.917778,1.0,0.9875,0.984375,0.988636,1.0,True,True

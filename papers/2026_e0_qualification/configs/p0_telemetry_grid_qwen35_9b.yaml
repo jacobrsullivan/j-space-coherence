@@ -1,0 +1,64 @@
+phase: P0
+experiment: telemetry_grid
+split: hardware_telemetry_grid
+plan_doc: docs/plans/implementation-plan-2026-11-28-v5-phase-p0-reproduction-and-harness.md
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.5-9B
+  model_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  tokenizer_repo: Qwen/Qwen3.5-9B
+  tokenizer_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_filename: qwen3.5-9b/lens.pt
+  lens_size_bytes: 2080385107
+  lens_sha256: 2b7e99817e66393a444e73d808a5ae79fadf87a2d085db789afb96b76d1d6e37
+runtime:
+  dtype: bfloat16
+  lens_dtype: float32
+  attn_implementation: sdpa
+  layers:
+  - 4
+  - 8
+  - 12
+  - 16
+  - 20
+  - 24
+  - 28
+  candidate_domain_size: 16
+  top_k: 20
+  seed: 0
+grid:
+  prompt_lengths:
+  - 128
+  - 256
+  - 512
+  - 1024
+  batch_sizes:
+  - 1
+  - 4
+  - 8
+  - 16
+  lens_residency:
+  - all_31_layers
+  - selective_7_layers
+  modes:
+  - base_forward
+  - jpp_7layer_candidate_readout
+  - jpp_swap_hook_plus_readout
+  warmup_iters: 3
+  timed_iters: 10
+c5_reference_cell:
+  prompt_length: 512
+  batch_size: 4
+  lens_residency: selective_7_layers
+  mode: jpp_swap_hook_plus_readout
+  expected_grid_cells: 96
+  expected_completed_examples: 40
+  expected_layers_per_trial: 7
+  max_parquet_bytes_per_trial: 5000.0
+  max_peak_reserved_gib: 36.0
+  accepted_primary_gpus:
+  - NVIDIA L40S
+  - NVIDIA RTX 6000 Ada Generation
+  comparison_gpu: NVIDIA A40

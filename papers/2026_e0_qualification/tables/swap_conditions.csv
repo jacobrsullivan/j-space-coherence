@@ -1,0 +1,41 @@
+cohort,suite,query,condition,layers,positions,direction,measured,assigned,eligible,worlds,hit_assigned,hit_eligible,eligible_constrained,hit_constrained,verified,ci_low,ci_high
+cohort_a_answer_changing,S1,query_final,jpp_7L_alpha1,"8,16,24,32,40,48,56",final,targeted J++,True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S1,query_final,jpp_7L_alpha2,"8,16,24,32,40,48,56",final,targeted J++,True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S1,query_final,jpp_early3L_alpha2,"8,16,24",cue and final,targeted J++,True,56.0,56.0,14.0,5.0,5.0,56.0,5.0,4.0,0.017857142857142856,0.17857142857142858
+cohort_a_answer_changing,S1,query_final,norm_matched_random_7L_alpha2,"8,16,24,32,40,48,56",final,norm_matched_random,True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S1,query_final,norm_matched_random_early3L_alpha2,"8,16,24",cue and final,norm_matched_random,False,,,,,,,,,,
+cohort_a_answer_changing,S1,query_final,random_plane_7L_alpha2,"8,16,24,32,40,48,56",final,random_plane,True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S1,query_final,sham_alpha0,"8,16,24,32,40,48,56",final,sham (zero dose),True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S1,query_final,unrelated_role_7L_alpha2,"8,16,24,32,40,48,56",final,unrelated_role,True,56.0,56.0,14.0,0.0,0.0,56.0,0.0,6.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,jpp_7L_alpha1,"8,16,24,32,40,48,56",final,targeted J++,True,40.0,19.0,15.0,21.0,0.0,20.0,1.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,jpp_7L_alpha2,"8,16,24,32,40,48,56",final,targeted J++,True,40.0,19.0,15.0,21.0,0.0,20.0,1.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,jpp_early3L_alpha2,"8,16,24",cue and final,targeted J++,True,40.0,19.0,15.0,21.0,0.0,20.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,norm_matched_random_7L_alpha2,"8,16,24,32,40,48,56",final,norm_matched_random,True,40.0,19.0,15.0,21.0,0.0,20.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,norm_matched_random_early3L_alpha2,"8,16,24",cue and final,norm_matched_random,False,,,,,,,,,,
+cohort_a_answer_changing,S2,query_agreement,random_plane_7L_alpha2,"8,16,24,32,40,48,56",final,random_plane,True,40.0,19.0,15.0,20.0,0.0,20.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,sham_alpha0,"8,16,24,32,40,48,56",final,sham (zero dose),True,40.0,19.0,15.0,21.0,0.0,20.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_agreement,unrelated_role_7L_alpha2,"8,16,24,32,40,48,56",final,unrelated_role,True,40.0,19.0,15.0,20.0,0.0,20.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,jpp_7L_alpha1,"8,16,24,32,40,48,56",final,targeted J++,True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,jpp_7L_alpha2,"8,16,24,32,40,48,56",final,targeted J++,True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,2.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,jpp_early3L_alpha2,"8,16,24",cue and final,targeted J++,True,40.0,39.0,20.0,15.0,15.0,39.0,15.0,5.0,0.2564102564102564,0.525
+cohort_a_answer_changing,S2,query_route1_dest,norm_matched_random_7L_alpha2,"8,16,24,32,40,48,56",final,norm_matched_random,True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,norm_matched_random_early3L_alpha2,"8,16,24",cue and final,norm_matched_random,False,,,,,,,,,,
+cohort_a_answer_changing,S2,query_route1_dest,random_plane_7L_alpha2,"8,16,24,32,40,48,56",final,random_plane,True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,sham_alpha0,"8,16,24,32,40,48,56",final,sham (zero dose),True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,1.0,0.0,0.0
+cohort_a_answer_changing,S2,query_route1_dest,unrelated_role_7L_alpha2,"8,16,24,32,40,48,56",final,unrelated_role,True,40.0,39.0,20.0,0.0,0.0,39.0,0.0,2.0,0.0,0.0
+cohort_b_answer_invariant,S1,query_final,jpp_7L_alpha1,"8,16,24,32,40,48,56",final,targeted J++,False,,,,,,,,,,
+cohort_b_answer_invariant,S1,query_final,jpp_7L_alpha2,"8,16,24,32,40,48,56",final,targeted J++,True,28.0,27.0,14.0,28.0,27.0,27.0,27.0,2.0,1.0,1.0
+cohort_b_answer_invariant,S1,query_final,jpp_early3L_alpha2,"8,16,24",cue and final,targeted J++,True,28.0,27.0,14.0,28.0,27.0,27.0,27.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S1,query_final,norm_matched_random_7L_alpha2,"8,16,24,32,40,48,56",final,norm_matched_random,True,28.0,27.0,14.0,28.0,27.0,27.0,27.0,2.0,1.0,1.0
+cohort_b_answer_invariant,S1,query_final,norm_matched_random_early3L_alpha2,"8,16,24",cue and final,norm_matched_random,True,28.0,27.0,14.0,28.0,27.0,27.0,27.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S1,query_final,random_plane_7L_alpha2,"8,16,24,32,40,48,56",final,random_plane,False,,,,,,,,,,
+cohort_b_answer_invariant,S1,query_final,sham_alpha0,"8,16,24,32,40,48,56",final,sham (zero dose),True,28.0,27.0,14.0,27.0,27.0,27.0,27.0,2.0,1.0,1.0
+cohort_b_answer_invariant,S1,query_final,unrelated_role_7L_alpha2,"8,16,24,32,40,48,56",final,unrelated_role,False,,,,,,,,,,
+cohort_b_answer_invariant,S2,query_agreement,jpp_7L_alpha1,"8,16,24,32,40,48,56",final,targeted J++,False,,,,,,,,,,
+cohort_b_answer_invariant,S2,query_agreement,jpp_7L_alpha2,"8,16,24,32,40,48,56",final,targeted J++,True,40.0,19.0,15.0,19.0,19.0,20.0,20.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S2,query_agreement,jpp_early3L_alpha2,"8,16,24",cue and final,targeted J++,True,40.0,19.0,15.0,17.0,15.0,20.0,18.0,2.0,0.5555555555555556,1.0
+cohort_b_answer_invariant,S2,query_agreement,norm_matched_random_7L_alpha2,"8,16,24,32,40,48,56",final,norm_matched_random,True,40.0,19.0,15.0,19.0,19.0,20.0,20.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S2,query_agreement,norm_matched_random_early3L_alpha2,"8,16,24",cue and final,norm_matched_random,True,40.0,19.0,15.0,20.0,19.0,20.0,20.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S2,query_agreement,random_plane_7L_alpha2,"8,16,24,32,40,48,56",final,random_plane,False,,,,,,,,,,
+cohort_b_answer_invariant,S2,query_agreement,sham_alpha0,"8,16,24,32,40,48,56",final,sham (zero dose),True,40.0,19.0,15.0,19.0,19.0,20.0,20.0,1.0,1.0,1.0
+cohort_b_answer_invariant,S2,query_agreement,unrelated_role_7L_alpha2,"8,16,24,32,40,48,56",final,unrelated_role,False,,,,,,,,,,

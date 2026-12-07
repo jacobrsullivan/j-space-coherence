@@ -1,0 +1,101 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{lmr}
+\DeclareFontFamily{T1}{lmr}{}
+\DeclareFontShape{T1}{lmr}{m}{n}{<->ec-lmr10}{}
+\DeclareFontShape{T1}{lmr}{bx}{n}{<->ec-lmbx10}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<->ec-lmri10}{}
+\usepackage{booktabs,amsmath,geometry}
+\geometry{margin=0.92in}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{Qualifying J++ for role-bound readout and intervention in silent multi-hop reasoning}
+\author{Jacob Sullivan \\ {\small Independent Researcher} \\ {\small \texttt{jacobrsullivan@gmail.com}}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A lens that reads an imminent answer may still fail to distinguish the two roles whose relationship determines that answer. We evaluated this distinction on three synthetic reasoning suites in a frozen, answer-only language model. Qwen3.6-27B with two exemplars achieved balanced accuracy of 0.991 on chain destinations and 0.964 on entity-pair agreement. J++ recovered individual source labels with perfect balanced accuracy on the chain and diamond tasks. No primary role pair met the prespecified joint observability, selectivity and calibration criteria. A seven-layer intervention at the final prompt position reached zero designated targets in 95 eligible chain and route pairs. An exploratory early cue-plus-final edit reached 15 of 39 eligible route destinations. The available controls leave its site specificity and mediation unresolved. The result bounds this instrument on a single development catalog. The model's use of relational constraints remains an open question.
+\end{abstract}
+
+\section{Research question and qualification rule}
+We ask whether two semantic roles can be measured on the same answer-producing pass, and whether editing a role leads to its predicted downstream consequence. Jacobian workspace lenses motivate token-aligned observations \cite{workspace,jpp}. Interchange experiments can distinguish competing causal abstractions when their interventions and verification measurements are sufficiently selective \cite{causal}. We use a qualification gate before interpreting the compatibility of predicted roles as an internal property of a model.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.15\linewidth}p{.54\linewidth}p{.21\linewidth}@{}}
+\toprule Study & Qualification evidence & Disposition \\ \midrule
+P0 reproduction & Item-macro recall@10 of 0.5892 exceeded the frozen agreement band [0.545, 0.555]. In the upstream swap assay, 24/56 eligible targets were hit against 2/56 random. & Frozen band failed \\
+9B E0 & In the sealed bundle 36 LP rows failed. A diagnostic solver repair yielded primary balanced accuracies of 0.5268, 0.5000 and 0.5000. & Official Row 1; diagnostic Row 5 \\
+27B E0 & Integrity passed and the model qualified behaviorally on S1 and S3. No primary role readout or primary causal suite qualified. & Row 6 \\ \bottomrule
+\end{tabular}
+\end{center}
+The P0 reproduction was closed with upstream fitting-set overlap unresolved. A behavior-only development screen of two checkpoints with zero or two exemplars selected the 27B two-shot setting. The studies establish a sequence of qualification decisions. Differences in checkpoint family version, parameter count and prompting prevent attribution of the improvement to scale alone.
+
+\newpage
+\section{Design and behavioral competence}
+Each synthetic world specifies relations and supports multiple prompts, paraphrases and interventions. S1 composes two or three mappings to obtain a destination. S2 compares the destinations of two routes. S3 compares two entity-conditioned outcomes and tests whether two distinct item values can be read from the same answer pass. Symbolic tables provide the behavioral answers and intervention targets. Queries about one route or an intermediate serve as behavioral controls.
+
+The 27B model ran with BF16 weights, an FP32 J++ lens, thinking disabled and two answer-only exemplars. Six exemplar worlds were excluded from all fitting. Layer, site, regularization and abstention choices used 98 fitting worlds, with four folds grouped by world for probe fitting. Evaluation used 96 other development worlds. The fixed thresholds required primary behavioral balanced accuracy of at least 0.80 with 95\% world-bootstrap lower bound at least 0.65. Balanced accuracy averages recall across represented labels. Parentheses in the following table give correct/clean prompt counts.
+\begin{center}
+\begin{tabular}{@{}lrrl@{}}
+\toprule Query & Worlds & Correct prompts & Balanced accuracy [95\% CI] \\ \midrule
+S1 final destination & 28 & 111/112 & 0.9911 [0.9766, 1.0000] \\
+S2 agreement & 40 & 103/160 & 0.6438 [0.5818, 0.7046] \\
+S3 pair agreement & 28 & 108/112 & 0.9643 [0.9196, 1.0000] \\ \bottomrule
+\end{tabular}
+\end{center}
+All 56 three-hop S1 final prompts from 14 worlds were answered correctly. S2 route destinations separately scored 78/80 and 79/80. This leaves S2 informative for route-specific behavior, with inadequate competence on the joint agreement question.
+
+\section{Readout and compatibility}
+For each of 16 candidate values, J++ maps a selected residual state to token-aligned scores. We also compare the ordinary logit lens, a supervised head on J++ candidate features, and a linear classifier on the full residual stream. The supervised heads include a seventeenth unresolved class. Site and threshold selection use fitting-world data. Coverage is the fraction for which the head commits to a value. Unconditional balanced accuracy counts an abstention as a miss.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Unconditional balanced accuracy & J++ & Logit lens & J++ slot probe & Residual probe \\ \midrule
+S1 two-hop first bridge & .6250 & .6094 & .7344 & .5781 \\
+S1 three-hop first bridge & .0250 & .1458 & .2750 & .3750 \\
+S3 first item & .0804 & .0714 & .5179 & .7321 \\
+S3 second item & .0714 & .0804 & .5357 & .7411 \\ \bottomrule
+\end{tabular}
+\end{center}
+At single-entity endpoints J++ scored 1.0000 for both S1 and S2 sources and 0.9464 for the S1 target. Corresponding logit-lens results were 0.7411, 0.6780 and 0.7500. On three-hop S1 the second bridge reached 0.5406 with a J++ slot probe. Different depths use different worlds and, for some decoders, different selected sites. The contrast identifies a limit in sampled readout performance. It cannot locate the time at which the model computes or discards an intermediate.
+
+\newpage
+Both S3 residual heads read layer 40 at the close of their respective entity cues. They had full coverage, with 95\% world-bootstrap intervals of [0.648, 0.818] and [0.672, 0.806] for the two roles. They recovered both divergent items in 62/112 trials and passed the selectivity comparison (Holm-adjusted $p=0.0015$). The frozen conditional floors were 0.80 per role and 0.64 for divergent pairs. The observations establish partial role information at the selected sites. They leave its geometric orientation and causal use undetermined.
+
+For an equality constraint, the lowest possible disagreement across all joint distributions compatible with two resolved marginals $p,q$ is $\frac12\sum_v|p(v)-q(v)|$. The archived LP on clue-ablated pairs used value probabilities conditional on resolution. The full-residual S3 item probes committed on zero ablated trials, yet the median conditional minimum disagreement was 0.4737, exceeding the 0.10 ceiling. A large conditional bound can therefore describe very little resolved probability. Across all scopes, 2,323 of 2,336 records returned successful bounds and 13 had insufficient observed roles. Separately, 13 successful slot-probe records used the solver fallback. These results measure properties of the supplied marginals and constraints.
+
+\section{Interventions}
+The primary edit interchanged token coordinates at the last prompt position in layers 8, 16, 24, 32, 40, 48 and 56. The early diagnostic used the first three of these layers at both the cue and final positions. Outcome-changing pairs (A) have an exact oracle destination or verdict. Invariant pairs (B) change a role while preserving the oracle answer. Eligibility requires a correct clean prediction and usable edit geometry. The complete design contained 136 A pairs under seven conditions and 68 B pairs under five, totaling 204 pairs and 1,292 condition rows. All 204 sham edits gave zero logit difference. A separate ten-prompt integrity check also passed.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrl@{}}
+\toprule Cohort & Query & Assigned & Eligible & Primary hits & Early hits [95\% CI] \\ \midrule
+A & S1 final & 56 & 56 & 0 & 5/56 [.018, .179] \\
+A & S2 route destination & 40 & 39 & 0 & 15/39 [.256, .525] \\
+A & S2 binary agreement & 40 & 19 & 0 & 0/19 [0, 0] \\
+B & S1 final & 28 & 27 & 27 & 27/27 [1, 1] \\
+B & S2 binary agreement & 40 & 19 & 19 & 15/19 [.556, 1] \\ \bottomrule
+\end{tabular}
+\end{center}
+{\small A hit is the designated edited answer in A and preservation in B. Rates use eligible pairs. Intervals resample whole worlds 10,000 times and are descriptive. Degenerate empirical intervals indicate identical observed outcomes across resamples and do not bound the population rate. The supplement gives all-assigned hits and counts by condition.}
+
+The primary 16-way endpoint combined 56 S1 and 39 S2 eligible pairs. It yielded zero hits across those 95 cases, even though both suites met their support floors. On 9B, 26/56 S1 and 28/40 S2 pairs were eligible and the corresponding result was 0/54. On 27B, the early edit hit 4/14 two-hop and 1/14 three-hop S1 source swaps, and 0/28 S1 bridge swaps. Eligible S1 invariant answers were preserved in 13/13 two-hop and 14/14 three-hop cases.
+
+\newpage
+\section{Interpretation and limitations}
+The strongest exploratory edit result was the S2 route endpoint (15/40 assigned, 15/39 eligible, with hits in 13 of 20 worlds). The layer-48 verifier predicted the intended bridge on five eligible edits, all of which reached the target. One of the five already had that verifier prediction under its own sham. Ten target hits occurred without an edited verifier match. An edited argmax alone supplies limited evidence of a clean-to-target transfer. Across B, 42/46 eligible greedy answers and 45/47 eligible constrained answers were preserved.
+
+The randomized control matched in early layers, positions and norm ran on B only. A included final-position, seven-layer norm-matched random, random-plane and unrelated-role controls. The early intervention differs in both position and layers from the primary arm. Its effect warrants a test with matched answer-changing controls and an independently validated source verifier. The current comparison leaves a cue-specific mechanism and causal mediation unresolved.
+
+The qualification failure applies to one generation seed, these task distributions, selected sites, fixed readouts and this answer-only prompt regime. Multiple prompts per world contribute correlated observations. The evaluation worlds were separated from fitting, but the project used earlier development results to choose its direction. Strong answers can coexist with poor readout for reasons including role binding, transient states or use of a different computation. The observed pattern establishes a limit to the instrument under the tested conditions. It leaves open the broader hypotheses of constraint propagation, natural-error prediction and repair.
+
+\paragraph{Data and reproducibility.} Code, serialized development world catalogs, derived tables, and three-tier reproduction scripts (\texttt{reproduce\_tables.py}, \texttt{replay\_archive.py}, and \texttt{run\_gpu.py}) are publicly available under release tag \texttt{v1.0.0-e0-qualification} at \url{https://github.com/jacobrsullivan/j-space-coherence}, with full SHA-256-verified Parquet/NPZ archives hosted on Hugging Face Datasets and Zenodo. The 80 locked and 120 out-of-distribution worlds remain reserved throughout; neither reserved-world records nor the private master seed are included in the public release.
+
+\begin{thebibliography}{9}\small
+\bibitem{workspace} W. Gurnee, N. Sofroniew, A. Pearce et al. Verbalizable Representations Form a Global Workspace in Language Models. Transformer Circuits Thread (2026).
+\bibitem{jpp} K. Ayonrinde and J. Lindsey. J++ Lens: Jacobian Filtering Enables More Faithful Workspace Lenses. Technical research post (2026).
+\bibitem{causal} A. Geiger, D. Ibeling, A. Zur et al. Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. Journal of Machine Learning Research 26(83), 1--64 (2025).
+\end{thebibliography}
+\end{document}

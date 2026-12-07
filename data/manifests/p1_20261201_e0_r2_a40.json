@@ -1,0 +1,67 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "e0_dev_eval_lp_diagnostics.parquet": {
+      "sha256": "8a986a86c62d2b5c001a31bcc807a1dafa93498205ff2df0c503bbb64461010e",
+      "size_bytes": 32206
+    },
+    "e0_dev_eval_prompt_predictions.parquet": {
+      "sha256": "dd79dd26580b067ac649705fe7973a80f5ffeca2d9173c29a423a0f1e4b1b260",
+      "size_bytes": 87140
+    },
+    "e0_dev_eval_slot_readouts.parquet": {
+      "sha256": "630a2b5920074e292a26b0ffa54aa2a3bffcbeeffa5211274ba1c7c76ac04535",
+      "size_bytes": 1740326
+    },
+    "e0_dev_eval_swap_trials.parquet": {
+      "sha256": "a87d5b0036b60a37463beafab89b5a1a3123439c844455cf24ffaf8bd892a8d2",
+      "size_bytes": 109478
+    },
+    "e0_dev_fit_calibration_and_sites.json": {
+      "sha256": "afe2c5c0c149b9285a3bd122f223ac076ee41f77e19ac9d83009f503abe75747",
+      "size_bytes": 17638
+    },
+    "e0_dev_fit_oof_readouts.parquet": {
+      "sha256": "de3ce9eea4ee704b1fb1c86805c57d87b08dec8e570f5f982dc6c848d26a8182",
+      "size_bytes": 19248903
+    },
+    "e0_dev_fit_wrapper_selection.json": {
+      "sha256": "5ce3bc1e7d3bac694fe8d18b1297117ac06ecc241e768b59987d2234cf24de05",
+      "size_bytes": 901
+    },
+    "p1_e0_pod_verdicts.json": {
+      "sha256": "6f68166ccf5e1a4608e424bc3b9dca76ffc2b7757e75871992097f954308e1f7",
+      "size_bytes": 66283
+    },
+    "p1_g0_c1_sham_observations.json": {
+      "sha256": "ec0d85e509cc3b61f7690dd944552928f29ca003c5f05565b3e0a4bd25a64b82",
+      "size_bytes": 6105
+    }
+  },
+  "completed_at_utc": "2026-12-01T08:04:23Z",
+  "experiment": "p1_e0",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A40",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 45490
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.5-9b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "2b7e99817e66393a444e73d808a5ae79fadf87a2d085db789afb96b76d1d6e37",
+  "model_repo": "Qwen/Qwen3.5-9B",
+  "model_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "paper": "2026_e0_qualification",
+  "run_id": "p1_20261201_e0_r2_a40",
+  "split": "dev",
+  "stages": "dev_qualification",
+  "started_at_utc": "2026-12-01T07:00:47Z",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.5-9B",
+  "tokenizer_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+}

@@ -1,0 +1,85 @@
+phase: P1.6
+experiment: p1_e0
+stages: dev_gpu_phase
+split: dev
+plan_doc: docs/plans/implementation-plan-2026-12-02-v1-phase-p1-6-e0-qwen36-27b.md
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_filename: qwen3.6-27b/lens.pt
+  lens_size_bytes: 6606048507
+  lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+catalog:
+  catalog_file: data/catalogs/e0_dev_catalog.json.gz
+  allowed_e0_splits:
+  - dev_fit
+  - dev_eval
+runtime:
+  dtype: bfloat16
+  lens_dtype: float32
+  attn_implementation: sdpa
+  layers:
+  - 8
+  - 16
+  - 24
+  - 32
+  - 40
+  - 48
+  - 56
+  early_causal_layers:
+  - 8
+  - 16
+  - 24
+  downstream_verify_layers:
+  - 32
+  - 40
+  - 48
+  - 56
+  readout_batch_size: 4
+  swap_batch_size: 4
+  defer_linear_probes_offline: true
+  export_detached_slices: true
+  min_dev_fit_competence_to_continue: 0.7
+  max_step_wall_seconds: 900
+  probe_c_grid:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  probe_cv_splits: 4
+  probe_max_iter: 1000
+  bootstrap_replicates: 2000
+  random_seed: 31
+g0_sham_check:
+  operator_name: jspace_interpolated_swap
+  parameter_name: alpha
+  parameter_value: 0.0
+  num_prompts: 10
+  max_abs_logit_diff: 0.0
+gate_g0_thresholds:
+  min_competence_bal_acc: 0.8
+  min_competence_ci_low: 0.65
+  marginal_competence_floor: 0.7
+  min_conditional_role_bal_acc: 0.8
+  min_marginal_coverage: 0.8
+  min_joint_pair_coverage: 0.7
+  min_unconditional_role_bal_acc: 0.64
+  min_unconditional_ci_low: 0.5
+  min_shared_divergent_cond_acc: 0.64
+  min_shared_divergent_uncond_acc: 0.5
+  min_selectivity_ci_low: 0.25
+  holm_alpha: 0.05
+  max_ablated_chance_margin: 0.08
+  max_ablated_lp_median_r_min: 0.1
+  near_parallel_abs_cosine: 0.999
+  min_swap_jpp_minus_null: 0.1
+  max_swap_16way_random_null: 0.1
+  min_c6_eligible_worlds_s1: 7
+  min_c6_eligible_pairs_s1: 20
+  min_c6_eligible_worlds_s2: 10
+  min_c6_eligible_pairs_s2: 16

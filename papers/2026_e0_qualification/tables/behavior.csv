@@ -1,0 +1,9 @@
+suite,query_type,worlds,correct,prompts,balanced_accuracy
+S1,query_bridge1,28,56,56,1.0
+S1,query_final,28,111,112,0.9910714285714286
+S2,query_agreement,40,103,160,0.64375
+S2,query_ambient,40,40,40,1.0
+S2,query_route1_dest,40,78,80,0.975
+S2,query_route2_dest,40,79,80,0.9875
+S3,query_entity_zone,28,168,168,1.0
+S3,query_pair_agree,28,108,112,0.9642857142857142

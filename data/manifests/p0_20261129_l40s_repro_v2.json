@@ -1,0 +1,91 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "p0_c2_observations.json": {
+      "sha256": "bf2449bb46789f7743a40c6326f7f61e7f0891670a4520f8b8d18e8b20d43d12",
+      "size_bytes": 4468
+    },
+    "p0_reproduction_verdicts.json": {
+      "sha256": "56898f973abcebc663e1ecc395e678fcff1710ab58244426a915bc96d151721d",
+      "size_bytes": 3225
+    },
+    "qwen3.5-9b_correctness.csv": {
+      "sha256": "1d624ba793bdd52c2eacea7db03d434a1e539cb137bd5d324e27074da639c4ce",
+      "size_bytes": 14201
+    },
+    "r1_quickstart.json": {
+      "sha256": "c5fb1d68c4c620613d9125e31d8343ecdc7a1ae6b2a5f70bf33f280f37967bd6",
+      "size_bytes": 3346
+    },
+    "r2_pass_at_k.csv": {
+      "sha256": "b108ce39f7404be1af8005e45a74aa9026f324e711b836ad14fe87713f827c62",
+      "size_bytes": 2654
+    },
+    "r2_ranks.parquet": {
+      "sha256": "db913315954fa2f46b3122219d75fa06aa44f6acf379c3ea190c6a2bdd8dfacc",
+      "size_bytes": 40907
+    },
+    "r2_split_provenance.json": {
+      "sha256": "889416e967741aff8e02c59d7f6945234636a5541e7aa48e54f84a31096c3260",
+      "size_bytes": 56238
+    },
+    "r3_clean_ranks.json": {
+      "sha256": "d6b7f67c32299423d46f213ab50fa0421d26fcaffd4ae9d2dfdd7c533472337c",
+      "size_bytes": 5948
+    },
+    "r3_geometry_cosines.json": {
+      "sha256": "833718795fcfcfb9c7fca55885e772e2267f7b40f5b41bb941d36a5acf8dd9aa",
+      "size_bytes": 142069
+    },
+    "r3_raw_runner_trials.parquet": {
+      "sha256": "fccfcc4950adc5be6bb91d267d0bc7ff4925f363c4572140f437f34dd497e7d0",
+      "size_bytes": 161648
+    },
+    "r3_reconciled_summary.csv": {
+      "sha256": "8c2132d877dd18d2f48af16293a409bd69fa1ac7c2918dec968f566905ff0085",
+      "size_bytes": 2775
+    },
+    "r3_reconciled_trials.parquet": {
+      "sha256": "54d3683e443c39201b6a2d6107d84bc29fa376a97425e0beba5008bbb09dea7a",
+      "size_bytes": 28916
+    },
+    "r3_tokenizer_audit.json": {
+      "sha256": "9976d6438a3f31ae9eca8ed4f8da3677a9dd37a453e3c5702ed9113dd68a85fa",
+      "size_bytes": 30952
+    },
+    "r3_upstream_best_scale.csv": {
+      "sha256": "d821d624ff11a597bac6c676fa71e6752612ae3cd7656148ac301e99512ef3e6",
+      "size_bytes": 195
+    },
+    "r3_upstream_main_success.csv": {
+      "sha256": "c818c93a8d17e69a6901c01b9287d7ab548cae3a48c67e9df40e7646dfe56e86",
+      "size_bytes": 552
+    }
+  },
+  "completed_at_utc": "2026-11-29T09:37:39Z",
+  "experiment": "reproduction",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA L40S",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 45459
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.5-9b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "2b7e99817e66393a444e73d808a5ae79fadf87a2d085db789afb96b76d1d6e37",
+  "model_repo": "Qwen/Qwen3.5-9B",
+  "model_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "paper": "2026_e0_qualification",
+  "run_id": "p0_20261129_l40s_repro_v2",
+  "split": "upstream_p0_fixtures",
+  "stages": "full",
+  "started_at_utc": "2026-11-29T09:27:25Z",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.5-9B",
+  "tokenizer_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+}

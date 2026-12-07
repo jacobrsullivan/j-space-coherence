@@ -1,0 +1,48 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+.envrc
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Downloaded raw binary weights, checkpoints, and off-repo run bundles
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.npy
+*.npz
+data/runs/
+data/derivatives/
+artifacts/
+cache/
+hf_cache/
+uv_cache/
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS & editor files
+.DS_Store
+._*
+.vscode/
+.idea/

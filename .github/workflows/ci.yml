@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: astral-sh/setup-uv@v5
+      - name: Install dependencies
+        run: uv sync --extra cpu --extra dev
+      - name: Lint (Ruff)
+        run: uv run ruff check src tests papers data
+      - name: Unit, LP, Catalog & Public Hygiene Leak-Gate Suite
+        run: uv run pytest -q -m "not integration"
+      - name: Paper 1 Tier 1 Table Reproduction Check
+        run: uv run python papers/2026_e0_qualification/reproduce_tables.py --check
+      - name: Paper 2 Tier 1 Table Reproduction Check
+        run: |
+          if [ -f papers/2026_causal_coupling/reproduce_tables.py ]; then
+            uv run python papers/2026_causal_coupling/reproduce_tables.py --check
+          fi

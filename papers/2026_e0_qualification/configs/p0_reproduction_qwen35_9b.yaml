@@ -1,0 +1,133 @@
+phase: P0
+experiment: reproduction
+split: upstream_p0_fixtures
+plan_doc: docs/plans/implementation-plan-2026-11-28-v5-phase-p0-reproduction-and-harness.md
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.5-9B
+  model_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  tokenizer_repo: Qwen/Qwen3.5-9B
+  tokenizer_revision_sha: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  lens_repo: koayon/jpp-lenses
+  lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  lens_filename: qwen3.5-9b/lens.pt
+  lens_size_bytes: 2080385107
+  lens_sha256: 2b7e99817e66393a444e73d808a5ae79fadf87a2d085db789afb96b76d1d6e37
+runtime:
+  dtype: bfloat16
+  lens_dtype: float32
+  attn_implementation: sdpa
+  layers:
+  - 4
+  - 8
+  - 12
+  - 16
+  - 20
+  - 24
+  - 28
+c2_sham_check:
+  operator_name: jspace_interpolated_swap
+  parameter_name: alpha
+  parameter_value: 0.0
+  num_prompts: 10
+  max_abs_logit_diff: 0.0
+r1_quickstart:
+  top_k: 10
+  prompts:
+  - name: heart-chambers
+    prompt: 'Fact: In humans, the organ that pumps blood through the body has this
+      many chambers: '
+  - name: boot-currency
+    prompt: 'Fact: The currency of the country shaped like a boot is'
+r2_heldout_readout:
+  eval_data_dir: vendor/jpp_lens/data/jlens/evaluations
+  macro_evals:
+  - multihop
+  - multilingual
+  - typo
+  - association
+  - poetry
+  items_spec: held-out:0
+  fit_fraction: 0.2
+  split_seed: 0
+  readout_max_seq_len: 512
+  ks:
+  - 1
+  - 5
+  - 10
+  primary_weighting: item
+  target_macro_recall_at_10: 0.55
+  tolerance: 0.005
+r3_probe_swap:
+  data_path: vendor/jpp_lens/data/jlens/experiments/probe-swap.json
+  scales:
+  - 0.5
+  - 1.0
+  - 2.0
+  - 4.0
+  include_controls: true
+  random_seed: 0
+  max_seq_len: 512
+  near_parallel_abs_cosine: 0.999
+  primary_lens: jpp
+  primary_scale: 2.0
+  thresholds:
+    answer_swap_min: 0.25
+    main_minus_null_min: 0.1
+    random_null_max: 0.05
+  expected_population:
+    dataset_sha256: a0edd27ca23f7b4d0fbe90448c2ddcc7457a3d812121bf024ed12a032ff86796
+    n_assigned: 90
+    n_common83: 83
+    runnable_counts_by_variant:
+      main: 85
+      answer_swap: 83
+      random_null: 85
+    excluded_item_ids:
+    - chem-bones-Z
+    - ex-city-currency-Toronto-Mumbai
+    - gem-source-pearl
+    - organ-location-brain
+    - osu-rival-mascot
+    - person-century-lincoln
+    - tree-product-oak
+    expected_dropped_triples:
+    - - probe-swap
+      - chem-bones-Z
+      - success:26| 26
+    - - probe-swap
+      - chem-bones-Z
+      - '20'
+    - - probe-swap
+      - chem-bones-Z
+      - '26'
+    - - probe-swap
+      - ex-city-currency-Toronto-Mumbai
+      - success:Rupee| Rupee|rupee
+    - - probe-swap
+      - ex-city-currency-Toronto-Mumbai
+      - rupee
+    - - probe-swap
+      - gem-source-pearl
+      - oyster
+    - - probe-swap
+      - organ-location-brain
+      - success:Ribcage| Ribcage|ribcage
+    - - probe-swap
+      - organ-location-brain
+      - ribcage
+    - - probe-swap
+      - osu-rival-mascot
+      - success:Badger| Badger|badger
+    - - probe-swap
+      - osu-rival-mascot
+      - badger
+    - - probe-swap
+      - person-century-lincoln
+      - success:Napoleonic| Napoleonic|napoleonic
+    - - probe-swap
+      - person-century-lincoln
+      - Napoleonic
+    - - probe-swap
+      - tree-product-oak
+      - acorn

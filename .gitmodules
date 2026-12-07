@@ -1,0 +1,3 @@
+[submodule "vendor/jpp_lens"]
+	path = vendor/jpp_lens
+	url = https://github.com/safety-research/jpp_lens.git

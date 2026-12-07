@@ -1,0 +1,39 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "reference_cell_readouts.parquet": {
+      "sha256": "93050e227000934ce7a793d2910a3578184a219c6f183456d66515234b28ddd7",
+      "size_bytes": 83755
+    },
+    "telemetry_grid.parquet": {
+      "sha256": "b68e6d02f267d93a4e572f4194268465157ad0638dd4d7921abe41e6ad1499b4",
+      "size_bytes": 12895
+    }
+  },
+  "completed_at_utc": "2026-11-29T11:21:52Z",
+  "experiment": "telemetry_grid",
+  "hardware": {
+    "cuda_version": "12.8",
+    "driver_version": "595.112.07",
+    "gpu_name": "NVIDIA A40",
+    "platform": "linux-x86_64",
+    "torch_version": "2.11.0+cu128",
+    "transformers_version": "5.14.1",
+    "vram_mib": 45490
+  },
+  "jpp_submodule_sha": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "lens_filename": "qwen3.5-9b/lens.pt",
+  "lens_repo": "koayon/jpp-lenses",
+  "lens_revision_sha": "237dab6ea0e611d964bf407f13ba1655f1a6ae43",
+  "lens_sha256": "2b7e99817e66393a444e73d808a5ae79fadf87a2d085db789afb96b76d1d6e37",
+  "model_repo": "Qwen/Qwen3.5-9B",
+  "model_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "paper": "2026_e0_qualification",
+  "run_id": "p0_20261129_a40_telemetry",
+  "split": "hardware_telemetry_grid",
+  "stages": "telemetry_grid",
+  "started_at_utc": "2026-11-29T10:26:20Z",
+  "terminal_status": "completed",
+  "tokenizer_repo": "Qwen/Qwen3.5-9B",
+  "tokenizer_revision_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+}

@@ -1,0 +1,37 @@
+experiment: p15_screen
+stages: dev_fit_behavior_only
+plan_doc: docs/plans/implementation-plan-2026-12-01-v1-phase-p1-5-dev-fit-behavior-screen.md
+pins:
+  jpp_submodule_sha: d7efc0de372e20589e899188c0cfe8434acc63ec
+  model_repo: Qwen/Qwen3.6-27B
+  model_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  tokenizer_repo: Qwen/Qwen3.6-27B
+  tokenizer_revision_sha: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  upstream_reference_lens_repo: koayon/jpp-lenses
+  upstream_reference_lens_revision_sha: 237dab6ea0e611d964bf407f13ba1655f1a6ae43
+  upstream_reference_lens_filename: qwen3.6-27b/lens.pt
+  upstream_reference_lens_sha256: adc103d4e724d04e721b019ecafa1388ff376541db3ecb78f693e60ed1d8609d
+catalog:
+  catalog_file: data/catalogs/e0_dev_catalog.json.gz
+  allowed_e0_splits:
+  - dev_fit
+  - dev_eval
+arms:
+- arm_id: A2_27B_0shot
+  shot_regime: 0shot
+  wrapper_name: chat_no_think_prefill
+  batch_size: 8
+- arm_id: A3_27B_2shot
+  shot_regime: 2shot
+  wrapper_name: chat_no_think_2shot
+  batch_size: 4
+runtime:
+  dtype: bfloat16
+  attn_implementation: sdpa
+  random_seed: 31
+  bootstrap_replicates: 2000
+  max_step_wall_seconds: 600
+gate_p15b_thresholds:
+  min_primary_greedy_bal_acc: 0.8
+  min_binary_roc_auc: 0.8
+  min_passing_primary_queries: 2
