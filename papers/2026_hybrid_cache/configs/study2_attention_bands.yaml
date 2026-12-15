@@ -1,0 +1,14 @@
+study: s1_attention_bands_20261209
+model:
+  repo_id: Qwen/Qwen3.6-27B
+  revision: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  dtype: bfloat16
+worlds: 8
+continuations: 5120
+bands:
+  E: [3, 7, 11, 15]
+  M: [19, 23, 27, 31, 35, 39]
+  L: [43, 47, 51, 55, 59, 63]
+  M4: [19, 23, 31, 39]
+  L4: [43, 51, 59, 63]
+bootstrap_draws: 10000

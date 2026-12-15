@@ -1,0 +1,18 @@
+{
+  "estimates_sha256": "2c4c0f39bc7b0b9991fb3bb970db09e309015dcaf2ac11a1fdf83128f401f3eb",
+  "primary_estimates_reproduced": 168,
+  "split": "development",
+  "token_checks": {
+    "donor_replay_match": 2795,
+    "donor_replay_total": 2800,
+    "natural_correct": 3327,
+    "natural_total": 3360,
+    "out_of_domain": 287,
+    "rows": 64960,
+    "self_match": 2155,
+    "self_total": 2160,
+    "split_match": 3355,
+    "split_total": 3360
+  },
+  "worlds": 40
+}

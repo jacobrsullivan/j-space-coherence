@@ -1,0 +1,12 @@
+{
+  "donor_replay_match": 1678,
+  "donor_replay_total": 1680,
+  "natural_correct": 1850,
+  "natural_total": 2016,
+  "out_of_domain": 0,
+  "rows": 38976,
+  "self_match": 1295,
+  "self_total": 1296,
+  "split_match": 2013,
+  "split_total": 2016
+}

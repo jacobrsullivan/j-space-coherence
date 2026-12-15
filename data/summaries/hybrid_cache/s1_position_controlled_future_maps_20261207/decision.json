@@ -1,0 +1,97 @@
+{
+  "inputs": {
+    "s1_future_map_identification_20261207": "48060600c068a973d8b30979df36d61f52a50ec957158bf371f4d73e9e169c00",
+    "s1_identifying_final_maps_20261207": "e2cd364da0b1c55193338f3257a5c9bd2f27e284fec164a6ae00b8485a72f787",
+    "s1_same_row_inactive_source_20261207": "f83f7f2b5593fa6cc408fcecc49b34ea074aed86b2abab8af75d69f467bc0cb6"
+  },
+  "panel_sha256": "36aa58878067b46b38705995c1c35e613a374b970b4c4f5b2ebb904704d1621a",
+  "worlds": 8,
+  "prefixes": 96,
+  "distinct_new_prompts": 192,
+  "prefixes_per_source": {
+    "0": 32,
+    "2": 32,
+    "1": 32
+  },
+  "feasible_per_world": {
+    "s1_dev_eval_b01_025": 143,
+    "s1_dev_eval_b02_022": 143,
+    "s1_dev_eval_b03_024": 143,
+    "s1_dev_eval_b04_027": 143,
+    "s1_dev_eval_b05_026": 143,
+    "s1_dev_eval_b06_027": 143,
+    "s1_dev_eval_b07_025": 143,
+    "s1_dev_eval_b02_021": 143
+  },
+  "prior_error_predictions": [
+    {
+      "world": "s1_dev_eval_b06_027",
+      "prefix": "fd439580619161df9a2c8be36545986f0ba98e83a13b9c957d9054a4456b9b7c",
+      "gold": "Marble",
+      "predictions": {
+        "Iron": [
+          "Bay",
+          "North"
+        ],
+        "Zinc": [
+          "South",
+          "Port"
+        ],
+        "Marble": [
+          "Bay",
+          "Port"
+        ],
+        "constant": [
+          "Port",
+          "Port"
+        ]
+      }
+    },
+    {
+      "world": "s1_dev_eval_b07_025",
+      "prefix": "856a090e92db0e2cf84a6d89c2848b8cb714074089927c8bf1d57b9fe2fae533",
+      "gold": "Clay",
+      "predictions": {
+        "Marble": [
+          "Arch",
+          "Reef"
+        ],
+        "Quartz": [
+          "Vale",
+          "Port"
+        ],
+        "Clay": [
+          "Arch",
+          "Port"
+        ],
+        "constant": [
+          "Port",
+          "Port"
+        ]
+      }
+    },
+    {
+      "world": "s1_dev_eval_b07_025",
+      "prefix": "d628887d05984132181f7813d4726cc316c5d0f97e2cf11db0f61a42fb54ddfe",
+      "gold": "Clay",
+      "predictions": {
+        "Brass": [
+          "Port",
+          "Arch"
+        ],
+        "Copper": [
+          "Reef",
+          "Arch"
+        ],
+        "Clay": [
+          "Arch",
+          "Port"
+        ],
+        "constant": [
+          "Arch",
+          "Arch"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+split,domain,stage,token_id,decoded_token,occurrences
+development,table,cache,30369, Clay,118
+development,table,cache,35045, Pearl,2
+development,table,cache,41126, Copper,4
+development,table,cache,62314, Granite,92
+development,table,natural,30369, Clay,10
+development,table,natural,62314, Granite,4
+development,table,query,30369, Clay,40
+development,table,query,62314, Granite,17
+locked,table,cache,51059, Flint,1

@@ -1,0 +1,16 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "hidden.safetensors": {
+      "sha256": "cca927db8417e0b57dab64fdaa8c7a49a07797f3231753abb1b00cbd35a87459",
+      "size_bytes": 82600
+    }
+  },
+  "assay": "paper3_cache_parity_20261211_v2",
+  "dtype": "bfloat16",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_hybrid_cache",
+  "run_id": "paper3_cache_parity_20261211_v2",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

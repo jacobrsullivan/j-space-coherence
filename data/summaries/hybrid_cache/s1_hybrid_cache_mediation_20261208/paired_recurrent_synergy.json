@@ -1,0 +1,12 @@
+{
+  "first": {
+    "linear_only_pairs_changed_vs_self": 11,
+    "n_active_prefixes": 64,
+    "whole_pairs_changed_vs_attention_only": 11
+  },
+  "middle": {
+    "linear_only_pairs_changed_vs_self": 0,
+    "n_active_prefixes": 64,
+    "whole_pairs_changed_vs_attention_only": 0
+  }
+}

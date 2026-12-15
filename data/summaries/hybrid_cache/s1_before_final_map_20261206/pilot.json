@@ -1,0 +1,1938 @@
+{
+  "seed": 2026120682,
+  "eligibility": [
+    {
+      "world": "s1_dev_eval_b00_021",
+      "signature": "ef60023feb6fd7f9d6b0de2f09c47de4eee3412fcfb3774f6852d3c382ce2202",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_022",
+      "signature": "5989e24f2bba4dc92ad13f27e0167f320e55c82844c3210d696f9e3851702099",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_023",
+      "signature": "9a20884cbbe02295d7eb77c095899d9d85d7e69975fefa370e68264f93380e05",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_024",
+      "signature": "2bcd7f2564a3ddd57db000dc430f0de4e652224fc0cd31c353d072afd13a95f6",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_025",
+      "signature": "311f7c4e590a763ca87dc65aca8dd05948553fb9c84fee43e68a1ae9f31a712d",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_026",
+      "signature": "c01b9b41c6363311ebf850927b98cf24475c7fa5eae87afe34cea49048533403",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b00_027",
+      "signature": "393b2a026c3533c5690bacc8f4f8d26bfe8c8bd51bb3dfad2ff55acf4c44263b",
+      "block": 0,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_021",
+      "signature": "c3bec5398fa384e5db39f0f778e9bcb527bf1ca9088ed94f06d40096fd9c988b",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_022",
+      "signature": "35459e9bd13f99f7fdf60e81bf608a5dcd0b1ca660cec7ae377026aed710770d",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_023",
+      "signature": "1f3331da6da7bb2edbf70f922e287d2d2f6101ac05e4847ba6b2ff19ba455837",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_024",
+      "signature": "8bcc6419820b157c7e111b2a26bda0b7f98726dbda9a45133d6de98deaba4641",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_025",
+      "signature": "a58b841070cdce86f23c8f821584a635d3eb1215523610c9ac1b961f0a53703b",
+      "block": 1,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b01_026",
+      "signature": "969e36ee487875558795eec665e24c4017260885cda2f5cf996f8192dd3c2206",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b01_027",
+      "signature": "95ca9e8cf2c5486ab068bbfc766880d8facafe79e76437f302fc26578476af88",
+      "block": 1,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b02_021",
+      "signature": "5604bfb35d2245fdc24642691120e22a639258147329c2b76493593d166db57b",
+      "block": 2,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b02_022",
+      "signature": "0b9a4719fa6c3a30144b1722676ef2644aec5558bf7b477eab34a2bf590673b6",
+      "block": 2,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b02_023",
+      "signature": "8c05a8a7b74174c1ae4ad68ae7ea346946d74720285043ad669760dad647e46a",
+      "block": 2,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b02_024",
+      "signature": "f5909d775530bc9978fb12cacb055adbf0f13f2af499d696da1a52758216df4e",
+      "block": 2,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b02_025",
+      "signature": "c3c4f929ded696736b857f9df3fdc463f9948f38cd1d75632a9bb272c9815862",
+      "block": 2,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b02_026",
+      "signature": "26634c330766f4eb1b202ca6f7c4e30af6839c3c1b3c64a10d7b41794eb9617f",
+      "block": 2,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b02_027",
+      "signature": "bcd106559606c9ee32f9d807193c4327511f6572dd20dafee700f0e4f03fe710",
+      "block": 2,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_021",
+      "signature": "52698dba179362907553c2613bc7dd76aaa0d53f23708b4af217b432248f4a62",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_022",
+      "signature": "9ff8ab2fce1d8e9836e656a9131aad6768dc1c05bba2e9a9f2833699343796cf",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_023",
+      "signature": "3483f107cebafa585f4e95b266532cb921da9c0f684a391b0ae40a839e96de25",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_024",
+      "signature": "0bd33cc1b06c6891f34833005f48316acf07de81f2ac0d6509eb215e6bf84ab6",
+      "block": 3,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b03_025",
+      "signature": "c1fa84747f8ae231346f42812fbfd1f6896eff48977e676dc664520a3a3934cb",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_026",
+      "signature": "f29f7adabdb593abe712b49c81eb6a4daf0d31624962a63ba68f566872f19b59",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b03_027",
+      "signature": "866be2926bc556b6447df5fa0150946ce460e5c55313b986b02323a957b66c1b",
+      "block": 3,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_021",
+      "signature": "a4c4fb53e37818ab2dd20981d87252e10312598a3a53095aa9eacf9c6e78c853",
+      "block": 4,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_022",
+      "signature": "84acc794cc903f22ce820d07e0f79636e06b72f47384aef12279d808ad0916a5",
+      "block": 4,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_023",
+      "signature": "c2eeda1568be9a8623440648f99d0826b18b1024d23a2058ac380bd905ce69b2",
+      "block": 4,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_024",
+      "signature": "66522d08210c18a44bcafb702c00abe36994d1e77a3e7a3e9313f6cefb247ff3",
+      "block": 4,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_025",
+      "signature": "a3a29c4b136f6935f98266b5cca853f3dab7091bab6c6bb23b0ec90b08f44113",
+      "block": 4,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b04_026",
+      "signature": "e4f934793c2632a8eabb0f3397480f6550a956d65bc875940724174089ca0df2",
+      "block": 4,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b04_027",
+      "signature": "257f4b322f53c44a08f09d160bcd23cfe047ef1c10cffd4e4152afc9c8805d6f",
+      "block": 4,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b05_021",
+      "signature": "1b4698de211cc1fce3019ae792f4bc9e0a36f41a6526d614d6449a8da43666cd",
+      "block": 5,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b05_022",
+      "signature": "7ead48349acdc145285d64b10872d783477b6a1fca5f8bbedaf818a85eccf63e",
+      "block": 5,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b05_023",
+      "signature": "9a75d1f8e8a3cc5693367fe1b2800eb1b2f6e4031e9968f0441ce41a37d92164",
+      "block": 5,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b05_024",
+      "signature": "ef8e5497e3b1c9a126c5956d9ab0f9f6023a98e05e9f07b639dbc801bc345c70",
+      "block": 5,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b05_025",
+      "signature": "a0f91a4ff7ba7818ebceb4f8057b5961028fe5bfededf0f2d85b68585651c6a5",
+      "block": 5,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b05_026",
+      "signature": "040adcd9311cd79462b066a0efc55c086cdc9a9fb5cb525470a2505e7a74580a",
+      "block": 5,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b05_027",
+      "signature": "ad28f4af6d1cb0320115afdd72d1b65c3bb37920aef44cb48d7101adf192a623",
+      "block": 5,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_021",
+      "signature": "1e26a70bbc6112027647cdfc0b78506157120601bd1fa04373ec1f06bc9aa015",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_022",
+      "signature": "a6babb1696fa15c11b1aa0477df30917abc5f5838125bcae6ff723d56dfa4cda",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_023",
+      "signature": "24d6233be521258024ecdee668c51120fef52d054ccd20b19315584be668eea6",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_024",
+      "signature": "d807da4fbc9ee60f3d238246ce8ac5abc5698c172cd1e2cd4ac6e25aaf908232",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_025",
+      "signature": "78987c85ff35b30e0cc977f08eaa611262a87f65b8c29604c0b5e1b1b87be6af",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_026",
+      "signature": "d833b7c5df3dd81934ab36858298f8948823bf561d5e4126f097c6fd820b54e8",
+      "block": 6,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b06_027",
+      "signature": "86d39fcbc0b4a08cc1fc971c3f1c62d1b90b775b2c7ff872856942a917644855",
+      "block": 6,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b07_021",
+      "signature": "93574f39a9e571c1018451098491bfb2e152fe70ce11c29ea0594331c52af7f5",
+      "block": 7,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b07_022",
+      "signature": "418a9a297eabc409316323bf15329c5cf51154032163d411bedbf398fe6dd969",
+      "block": 7,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b07_023",
+      "signature": "0acdc26838aa75ed51c1f80be60383bbeb1ba28d440b51960a571c251d3caba6",
+      "block": 7,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b07_024",
+      "signature": "1c48dae68dea3d97fb877f4c5158a1a90852cac16f47c596e6dca63e32de5a63",
+      "block": 7,
+      "eligible": false
+    },
+    {
+      "world": "s1_dev_eval_b07_025",
+      "signature": "56e4119b237f31952933867d2260fad73d3570d1c76198b106f634ff8b639962",
+      "block": 7,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b07_026",
+      "signature": "f32acf6ae0668d130599d6da2749254bb92ee4e577d6b36fc42c71377c14e22e",
+      "block": 7,
+      "eligible": true
+    },
+    {
+      "world": "s1_dev_eval_b07_027",
+      "signature": "913d290913519de69496953567632bafef49baa2b5e378d7af0335a8eda27785",
+      "block": 7,
+      "eligible": false
+    }
+  ],
+  "eligible": 13,
+  "blocks": 7,
+  "eligible_prompts": 312,
+  "selected": [
+    {
+      "world": "s1_dev_eval_b01_025",
+      "signature": "a58b841070cdce86f23c8f821584a635d3eb1215523610c9ac1b961f0a53703b",
+      "block": 1,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b01_025_0_0_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7217ecd6d6b1cdf4d85a49e3f4324504deb06f31efbb1a1ee0ee7d63bfe4e989",
+          "prompt": "1a101e3227c60f5f4f22c85b29d29c7755136d8dfce068e47a4ac75aa410edbe",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_0_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "a5f8fa26f0e6f60067f0423002c7a59f448e9d547a6d800b90e15339d1b1e1f8",
+          "prompt": "6e128aa5c7268443dc5d2d640efda67f7b86647698c18df098e260424ac898a8",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_1_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "957b8e4f704529e996be9a10ea13ed5588e4c350b67c45847c34f4e888648df2",
+          "prompt": "8ea7c5749dd46bb03b6067381de76c22dc01e4119d62f4625fea590cc7dcbf81",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_1_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f5238925b7c958598ac1ddd45ab487ae9f978c1151b03ba786af05e77ce09fb9",
+          "prompt": "9e4c2383560e487bf6684a57e959a64788962602e95d63aee85310dd040343d6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_0_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "dea604ece07104197c15c67227677ee226eccd7c62405feda064bc10466f29eb",
+          "prompt": "a8bae353a518c54287630f931ae50f411f8821f1fd5fff88a369087f6d28d7b1",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_0_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "30482b2978a20c563d856d308a59c6647f2c1493f49e6b4f0e363feeda1db5be",
+          "prompt": "8f823c1a645fba8cf9a9dbe2a29f594502582395b9b574aab6679d27d20dca55",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_1_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "3ab4669633fcceb8b0c8eaa6cdb2b8c427195c4e3d8d468ab60620ac2e53fcbe",
+          "prompt": "2ce23d81ddfb3d21f712b28a1b86733c5b138fe045487429f0fb7648b6d5668c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_0_1_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "495722e01de6f567993b35a4a2c0e5f7712ced4d782af31330ac7d8fc9cbace9",
+          "prompt": "bb386134c3a6c4d874ed296f8475ca0f5ce0a6e754a7a15adc35be19d9b8373f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_0_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7217ecd6d6b1cdf4d85a49e3f4324504deb06f31efbb1a1ee0ee7d63bfe4e989",
+          "prompt": "33127b53401e62eebb1ae90158822a2bf5b411fe51d4d54344c2c4c692050045",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_0_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "a5f8fa26f0e6f60067f0423002c7a59f448e9d547a6d800b90e15339d1b1e1f8",
+          "prompt": "dc6bb809efaa12ece8a69edc750a8e8b14652c7bfda8ff47cbba33d5ebb4e35f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_1_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "957b8e4f704529e996be9a10ea13ed5588e4c350b67c45847c34f4e888648df2",
+          "prompt": "3a14b8d0b5074c671a3ecbdf1e07ff74ce8ef9a80216b6e87fcb3ae1ce7e30af",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_1_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f5238925b7c958598ac1ddd45ab487ae9f978c1151b03ba786af05e77ce09fb9",
+          "prompt": "8220de77c5df18c8b02f2141342aa6d611953d842a57aea32529c386fa961dd3",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_0_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "dea604ece07104197c15c67227677ee226eccd7c62405feda064bc10466f29eb",
+          "prompt": "0b071915b146662fcdbd643768db71e9f435afaa508916a8d86f241967c62386",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_0_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "30482b2978a20c563d856d308a59c6647f2c1493f49e6b4f0e363feeda1db5be",
+          "prompt": "55e25c8fce3588101d8bfa7eb7d0b717cdce7f06c660f968fa19148b833187e8",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_1_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "3ab4669633fcceb8b0c8eaa6cdb2b8c427195c4e3d8d468ab60620ac2e53fcbe",
+          "prompt": "1055675c4efdd3b31d6b5e3c3b325385b926f929b9b874e7c6427d9dd099919c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_1_1_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "495722e01de6f567993b35a4a2c0e5f7712ced4d782af31330ac7d8fc9cbace9",
+          "prompt": "e8e7baf2bf98220370aa5dd19446f346dfe6e2197634f5321429c6dfb5b03331",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_0_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7217ecd6d6b1cdf4d85a49e3f4324504deb06f31efbb1a1ee0ee7d63bfe4e989",
+          "prompt": "eb01b3c1be4fd496297a3eafa679042809fbf6c87ba4bf16ddc3cf08240aecb4",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_0_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "a5f8fa26f0e6f60067f0423002c7a59f448e9d547a6d800b90e15339d1b1e1f8",
+          "prompt": "953828ba53781826582068a17e8e99b6e96ddc8f9a0ad4f4fa52c6736d1604cf",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_1_0_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "957b8e4f704529e996be9a10ea13ed5588e4c350b67c45847c34f4e888648df2",
+          "prompt": "bf713f420b369fd9b4875324dd39f9876b329ce4a361a30ef78316df23abd5b1",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_1_1_Ash",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f5238925b7c958598ac1ddd45ab487ae9f978c1151b03ba786af05e77ce09fb9",
+          "prompt": "f37acdff5ef10d28499004e09a838e629565a8013aa2f02c9e68c0af6ed6a550",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_0_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "dea604ece07104197c15c67227677ee226eccd7c62405feda064bc10466f29eb",
+          "prompt": "8a64f866232ff9e75ae5423ca3e7fbdc1f2dc063db01c315cdf2bbbeaa979ef6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_0_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "30482b2978a20c563d856d308a59c6647f2c1493f49e6b4f0e363feeda1db5be",
+          "prompt": "c13ebb405efb00faa667e25c9f0c7330253838ad407af57f96f5b06c3e5bcdd3",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_1_0_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "3ab4669633fcceb8b0c8eaa6cdb2b8c427195c4e3d8d468ab60620ac2e53fcbe",
+          "prompt": "752e4f53409c4f1c6e1067582867635dbacd5ae65893e44f913712f877733601",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b01_025_2_1_1_Oak",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "495722e01de6f567993b35a4a2c0e5f7712ced4d782af31330ac7d8fc9cbace9",
+          "prompt": "663e0a5d5f908940cce4eb424a4d4211c6cf3d0c14d5a9facd26bcda159e4506",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b02_022",
+      "signature": "0b9a4719fa6c3a30144b1722676ef2644aec5558bf7b477eab34a2bf590673b6",
+      "block": 2,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b02_022_0_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f799daf0dbb0a1abec7a586c460b15b26dc6ff1286bd88db9b48d1d0acb9fb4e",
+          "prompt": "3e0730a608cd4ba21a5b562e4ed1289b0cc826b5dd1bff741c983189e68dc3d5",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "5b09c34b37cfbbc48d73dca6732bba30817618d9a237f7e4f9f201dd708d0fe5",
+          "prompt": "da416459fa4b0df42016cb98146a051132277e1ea52dda79d4e234d17eb71d7b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7014682b056417268ba5ae9a568b0ddd55c11ed0e1cf9dbad84c993338d5a1b4",
+          "prompt": "e4a2626709cda86dbe1d7d409769f03f5ce64387a8e5c289b3f5692b9812461f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1ac38879e77cd018707c3475001d4fdad247601288e9a5364de6747b04c9175c",
+          "prompt": "0608cbb24f805c2cc16e24a1491a7c4bc78cfeccd6367d7467df2585ad5ee35a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b4d48255a34bae69b68a93e0daf61466738395e30dfaeca160d57a2d4bab9a5f",
+          "prompt": "548988b671bbe60118c871512f87cadae21886bbcd8db9d57d36f353fe410f8d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7c62be40dbc2cc5db55b2855b4f47b3dae17efb7d580551e52b90b627250a0cd",
+          "prompt": "e4f6eab8316d9b2c6ee4f146c223b4ca34cbb6c234d8a5e21959ed9fb7f3958d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "54c6a94824b71c7fbeb9bbbc5f12738339fa70522c84e460878edc61b04b40d2",
+          "prompt": "eba8383d0b181bfecae62351d7a0e1c9813261f1351bd31ab163e16f3509f508",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_0_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7072edae05bac3f4415e88c35b46d2c4432246546a64a0ea43a50c9e07f2da92",
+          "prompt": "a965fd0a54b7564a57a7d6642b007a7fffc4311444200aaa8786032c5433303e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f799daf0dbb0a1abec7a586c460b15b26dc6ff1286bd88db9b48d1d0acb9fb4e",
+          "prompt": "b65cb43183f2764e8fcb9b59ade40ecd5e163bd79e17462507fd746527550dd4",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "5b09c34b37cfbbc48d73dca6732bba30817618d9a237f7e4f9f201dd708d0fe5",
+          "prompt": "5bb0e716bf69657c723d1ceac203393fd5895aabba24445ec9fc54ef0c9bb237",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7014682b056417268ba5ae9a568b0ddd55c11ed0e1cf9dbad84c993338d5a1b4",
+          "prompt": "a49222b349f6ffe3a076dd5aa148498e775323e6b6e35c896e8c49435ad23de8",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1ac38879e77cd018707c3475001d4fdad247601288e9a5364de6747b04c9175c",
+          "prompt": "ac3d0fd0c3a6e1daee23f9e8bab105f4d632749b0354c6d9e17303756149a68d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b4d48255a34bae69b68a93e0daf61466738395e30dfaeca160d57a2d4bab9a5f",
+          "prompt": "69e03968fc9581ee4170dbdd7b13c150290012ca078c601f386d730f034ebb47",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7c62be40dbc2cc5db55b2855b4f47b3dae17efb7d580551e52b90b627250a0cd",
+          "prompt": "93880bb337719a008419024ebea3dcea401274bfa7ec3535c579767fe4b77c4b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "54c6a94824b71c7fbeb9bbbc5f12738339fa70522c84e460878edc61b04b40d2",
+          "prompt": "233c69bde6a58cac188d2b8643393bf74d69792b928b01971aa307c880161ba8",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_1_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7072edae05bac3f4415e88c35b46d2c4432246546a64a0ea43a50c9e07f2da92",
+          "prompt": "c2e70a1403d52e9f889ebcd827986e63623018cd32e44d548a7d5da0b2d250de",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f799daf0dbb0a1abec7a586c460b15b26dc6ff1286bd88db9b48d1d0acb9fb4e",
+          "prompt": "b3a103e1dc31a55c4134fd9a8af17fec5d1f92e3538e53960b74d09901323d34",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "5b09c34b37cfbbc48d73dca6732bba30817618d9a237f7e4f9f201dd708d0fe5",
+          "prompt": "b2683e0c2dbb3c2421b64afdf7a95a6f5871cb9f6ab2354d1e2766f5a4819b10",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7014682b056417268ba5ae9a568b0ddd55c11ed0e1cf9dbad84c993338d5a1b4",
+          "prompt": "1b2e9bc31c940cec2597db8ae72fc196fb2de5f7e44dee58bb0fbdce541ec58c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1ac38879e77cd018707c3475001d4fdad247601288e9a5364de6747b04c9175c",
+          "prompt": "54c46bc14b00ecdf258139ae36c6961c67cd334d38331012ea43c94f23107f0e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b4d48255a34bae69b68a93e0daf61466738395e30dfaeca160d57a2d4bab9a5f",
+          "prompt": "55457a9c55e9aa3373a3a712176c10786128080e38f914e30e25d5c82feccece",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7c62be40dbc2cc5db55b2855b4f47b3dae17efb7d580551e52b90b627250a0cd",
+          "prompt": "cbfe1620104b8e6032b5f340b0c9f1573e21870d72412e74ac321358ebb1ff17",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "54c6a94824b71c7fbeb9bbbc5f12738339fa70522c84e460878edc61b04b40d2",
+          "prompt": "88394a3a39bcf5222e66d06ebf777a9f151f405d39cd82f690e2a599f3f51bee",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_022_2_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7072edae05bac3f4415e88c35b46d2c4432246546a64a0ea43a50c9e07f2da92",
+          "prompt": "0cca003914a12eba8a61c657e67479d7fadba05dee62186fd51ee4e365cb99ab",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b03_024",
+      "signature": "0bd33cc1b06c6891f34833005f48316acf07de81f2ac0d6509eb215e6bf84ab6",
+      "block": 3,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b03_024_0_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fff2bde24e554725cd084650634146fa23855a9a27bd313608590b9b9c34348b",
+          "prompt": "ca4605d8ab47c2ffa76edfa9947b11a3e322ecca1fe8ac968dc2ab95dc48559d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af352c4be7a317f31a6a4c9439076f13e314bc00b3d18adeb64c70c539fd5391",
+          "prompt": "fde271df5117ffac41371fb571ed88a94f849e7d5fc20bf35ef5c016bffc3218",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab5e8736e95a33524954ee162e74f00b872ce6e4e6084a9e5e418f76fc009088",
+          "prompt": "9ec31418623ea2e1e17ce51fc7336e3ac6074e39577d2526db70775383f6c841",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "bf63d30d3fd7da9c9a71bfe3e8167852fff9b493fc62343f4b40ab0d8e9f8d79",
+          "prompt": "de732a710d5f578d7864ca3c319ae1553649682f4208d8718233ed487bdc83de",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af2f1b9d66476a0c434b5fc8704840930e937eda6f9cfcf1738838af2b02cf01",
+          "prompt": "89e6858642d609cf3542035c5817dfc2442a459f741d3126898d3ff14bca6e9f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f75b567e3159526ce0ad056c5abd931090c4032a2126f0c1dbec995767427648",
+          "prompt": "d150aace326af1b6d2be21d7ceb5bd4d0ec1d39b0bbf37092f2f2b3a77b33e40",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "68c9058fa483787983fb9fb1bd4d2787b5d379df9ca55f30d810faa1f11dafce",
+          "prompt": "2e371e643b8a9b04aaa011f9857ace1ef1668b3ea61f3e18911b62868a51fe3c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_0_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b1e605bfd760f795561e29c18bd499d0818b134302d27e445af869bbdb034c78",
+          "prompt": "0e940cd1f76c5dc7a8b9ba9cf9bd4440a21819afc724a8d46b3bdd47156b6236",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fff2bde24e554725cd084650634146fa23855a9a27bd313608590b9b9c34348b",
+          "prompt": "a2e9e8f09ad35c9902df8405835bae6714dbde7ba301536cd3a8863c6c889171",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af352c4be7a317f31a6a4c9439076f13e314bc00b3d18adeb64c70c539fd5391",
+          "prompt": "4712919b91b18551274da282dc86423ffe18cc180bfe6d2178d01c002db3b336",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab5e8736e95a33524954ee162e74f00b872ce6e4e6084a9e5e418f76fc009088",
+          "prompt": "d7c07c4c29609e1ae27050794ef06a7f347883f2cd6081e9c98227349689f3a3",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "bf63d30d3fd7da9c9a71bfe3e8167852fff9b493fc62343f4b40ab0d8e9f8d79",
+          "prompt": "26d065735df0ed40e7b0b2ea20fa3d0af38ea8054c6e502c3c1d65beb7d7467b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af2f1b9d66476a0c434b5fc8704840930e937eda6f9cfcf1738838af2b02cf01",
+          "prompt": "71af273d2f06859cd8d23c719347cdd0d9f4ebffda14ca6293da0df31ce3e483",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f75b567e3159526ce0ad056c5abd931090c4032a2126f0c1dbec995767427648",
+          "prompt": "85244342803d195025d6c9c4c3f2ec89a56e5557c386a1d102627cdd8825f13b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "68c9058fa483787983fb9fb1bd4d2787b5d379df9ca55f30d810faa1f11dafce",
+          "prompt": "531b1b72abcfcf2b35d66577d18f085965172ab3d01f7dcd46de67c61d13250f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_1_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b1e605bfd760f795561e29c18bd499d0818b134302d27e445af869bbdb034c78",
+          "prompt": "d6b7f8bb10f3ddf7068678fba5a0770b2756ee8b1aa8d4e7f210daf8b4015559",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fff2bde24e554725cd084650634146fa23855a9a27bd313608590b9b9c34348b",
+          "prompt": "c264e17a8dc856922c18f65484eab813e837a6d487585632acd7ca51cec05cec",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af352c4be7a317f31a6a4c9439076f13e314bc00b3d18adeb64c70c539fd5391",
+          "prompt": "339f12674c3617850b6d23d2c9c0fc3592c3be935ded7d5dcca20cce07121522",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab5e8736e95a33524954ee162e74f00b872ce6e4e6084a9e5e418f76fc009088",
+          "prompt": "97a8357d7ae8847c4b8dc57b4e410cf6e638f717ffb8fe2a64ec6b13e3dc7243",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "bf63d30d3fd7da9c9a71bfe3e8167852fff9b493fc62343f4b40ab0d8e9f8d79",
+          "prompt": "5fe46c6b27d03ea4111960a682882d59b91df9c791a8d750c110dc2875b34b57",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "af2f1b9d66476a0c434b5fc8704840930e937eda6f9cfcf1738838af2b02cf01",
+          "prompt": "7e26b5a67be809180094037150bf2d296e6b71d793457c4096227b077ab24dc9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "f75b567e3159526ce0ad056c5abd931090c4032a2126f0c1dbec995767427648",
+          "prompt": "8f318eafc39dc83a3e940bcfacdcaed8b5e0f10d748f7b362c36013ee0ca850d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "68c9058fa483787983fb9fb1bd4d2787b5d379df9ca55f30d810faa1f11dafce",
+          "prompt": "9661ab01da71d045a288bb02bf3204d80e09e5e04edb0297567c0c46211686d3",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b03_024_2_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b1e605bfd760f795561e29c18bd499d0818b134302d27e445af869bbdb034c78",
+          "prompt": "190c93828c6a8a2329d0d97d5ec5444968802a21424fd27973435e29644396e4",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b04_027",
+      "signature": "257f4b322f53c44a08f09d160bcd23cfe047ef1c10cffd4e4152afc9c8805d6f",
+      "block": 4,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b04_027_0_0_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d7b871acfce81dadf38aea4a45a8db2d24c21856aa10fedd24e2a21570f76bed",
+          "prompt": "5c3da5f90de79b8821d45bbf1c38c2b10456271d41651abc5f4a075131a8d754",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_0_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd63380f22e32e6d36d06d46972ff21216ea86889e11010903bb59e5219bd97c",
+          "prompt": "f39401cf9f573582443c495b985ef01287a6fdc7f4e87f2fd7f95efde70e783a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_1_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ca5ecf0e4fac67f6dfe53666f7ade1471438ab9bb1ad290c06fbf72ec7aa3625",
+          "prompt": "b90451357853e27dbd4d3d903487629f29f3d755b4084d3b53b21e0477c271fc",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_1_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "4d4341eaeba2ce59ffc90ea7ea4b8c57826570e6a1fe1a66a0ac21e8f80ba709",
+          "prompt": "8e431647302b69ed95cf3f1476772ce133c6b264069770deeca09b9da56eb4d4",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "e513ab6a1b6d40a8bc678fc3df34cb4f9ea0b17bf653aaac6724276b8415abb4",
+          "prompt": "08c56f2e2d278670d09e869d53a75a8976ed3ec66e92273445127982da64e2fb",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d55738bf66d0c2e377c6db94d26d57fafb7a925431248f4b34d3dbe3c0cb0ef3",
+          "prompt": "7b82d4b3cb76d2ac2677f5e220dc01b0f503def48e405470dc19195ea36af585",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "14d9760290050a05bdbc1334164db56d4c1682fd8075384f384a7cfdf2e2c30a",
+          "prompt": "82a8a1412bdd2b1c5df38d6bc7c9f8c10e58706485422519f46c11c86144aa1d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_0_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "2971b73f8da0e03ee1fda438e8ee0cafcff026a3416667242aa228ac41d9cfe4",
+          "prompt": "da6321fc5d93b24e854be84d3ac68fe110b20cb68abf85aaa4991a9a2518dd55",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_0_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d7b871acfce81dadf38aea4a45a8db2d24c21856aa10fedd24e2a21570f76bed",
+          "prompt": "860854fb817debb876202b811f399f2546fb787e3174baea3620aaec7c787dfa",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_0_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd63380f22e32e6d36d06d46972ff21216ea86889e11010903bb59e5219bd97c",
+          "prompt": "17de1bcfdf8ddef9960da845937d5fa7bf54f98d4700f3d3c3d9a548f944e6a6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_1_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ca5ecf0e4fac67f6dfe53666f7ade1471438ab9bb1ad290c06fbf72ec7aa3625",
+          "prompt": "dfab796ca7bb20f7beaf030f5bab973a9301d8a4c28956206d7cc5722462f825",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_1_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "4d4341eaeba2ce59ffc90ea7ea4b8c57826570e6a1fe1a66a0ac21e8f80ba709",
+          "prompt": "86d60ec646261501ad7cbe56e9a2ab96a241549043c8afe6a200270af34b9ea0",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "e513ab6a1b6d40a8bc678fc3df34cb4f9ea0b17bf653aaac6724276b8415abb4",
+          "prompt": "5258308da529a4946bdf1e47a21f7d9a0c3f26f7e5be7aa38c4be7ed24c3d690",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d55738bf66d0c2e377c6db94d26d57fafb7a925431248f4b34d3dbe3c0cb0ef3",
+          "prompt": "6438c9f16c03b32cb93f0abbf8d2fa2872414c9fefc3a478f61e3aff8ea7d95d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "14d9760290050a05bdbc1334164db56d4c1682fd8075384f384a7cfdf2e2c30a",
+          "prompt": "ce5ed9a85686a4101775f96df4db3894f1dff73aa282734206ac34b1682bf20c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_1_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "2971b73f8da0e03ee1fda438e8ee0cafcff026a3416667242aa228ac41d9cfe4",
+          "prompt": "d257bec044103e3de3b74745a8ee6b584890a2202cc4b5e4fee3bf32e55cd29c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_0_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d7b871acfce81dadf38aea4a45a8db2d24c21856aa10fedd24e2a21570f76bed",
+          "prompt": "0f53a0cdb1a3471ee3a19cf4695dcc469e02705de2caaaaf934451651264e31d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_0_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd63380f22e32e6d36d06d46972ff21216ea86889e11010903bb59e5219bd97c",
+          "prompt": "8eb2cecc62af18fc8a55d458873803d5b319218aa7d48da63f42d42dc285a48b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_1_0_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ca5ecf0e4fac67f6dfe53666f7ade1471438ab9bb1ad290c06fbf72ec7aa3625",
+          "prompt": "404a92feab11bd8010882ea431784f93e119d6cfbd38a213e63680f593d5a9df",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_1_1_Palm",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "4d4341eaeba2ce59ffc90ea7ea4b8c57826570e6a1fe1a66a0ac21e8f80ba709",
+          "prompt": "908448ccf1f1eb0e145d9673eb989d574c6a746f2a28f9e2430682b255d0bce2",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_0_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "e513ab6a1b6d40a8bc678fc3df34cb4f9ea0b17bf653aaac6724276b8415abb4",
+          "prompt": "17dcb6535754aad22acd857315562e111062944542e3ad85da34b79aded2d572",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_0_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d55738bf66d0c2e377c6db94d26d57fafb7a925431248f4b34d3dbe3c0cb0ef3",
+          "prompt": "d49263fa4ccb63f21faac7f68ab84501f5a84e7af2ad8fe53dee9f28232b269c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_1_0_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "14d9760290050a05bdbc1334164db56d4c1682fd8075384f384a7cfdf2e2c30a",
+          "prompt": "e52d3cbd1ee2c7910b2b101eccf332cf62a13f5e3c94be1c358a7ec3d61d5b82",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b04_027_2_1_1_Fir",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "2971b73f8da0e03ee1fda438e8ee0cafcff026a3416667242aa228ac41d9cfe4",
+          "prompt": "2e6d8c935c5de56ad9647332d8fe38b746814408de8d0677e9693daffc9a4769",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b05_026",
+      "signature": "040adcd9311cd79462b066a0efc55c086cdc9a9fb5cb525470a2505e7a74580a",
+      "block": 5,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b05_026_0_0_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b49c4142e99aa9a190b64b5224c3761201af76989d890e13a96b4488541d038c",
+          "prompt": "ff82d7350329156c2b6514dd9799b0162cd7eef4bd895af5f0d31dbd690ff6b6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_0_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "bc62a6945043ebd7d079f588e72e42dcf837b42c5a933580f21527d12e2b758b",
+          "prompt": "384964a7a122c14d0f657388271704d25ff6879ce2ec7c8a20720b5979890a9e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_1_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2039fd2c868dd95e33f70270cfcb4755c24d528b7a8f5e8b059a26787ba0f46d",
+          "prompt": "2cf3d6f0cc8e54b279f6883369ba00cb1664de067bb36c8a04151eeba2e7b221",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_1_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "c5ee74f8ff0198ba70d42fa9e73626e72b576a543b3979a8fb07cc9556fe6834",
+          "prompt": "3f8167c33346c0de8baaa1728b9ba1be9f92be990db2c8ee18c204ef2323784a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_0_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b3c33182ae3937ece91a61229a12baca961bb227d5ca12db0a0bc5f9b97698c9",
+          "prompt": "fc22239b144cbe77b3fb2978ea20a8a8044c6129ed03ccaba8e209641c21574e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_0_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "84bfa31387e6cee5c8a6adb0315ea92a3285ec7c50f8a037872217d2cd36669d",
+          "prompt": "34895fd784a7dcd8c1e04c8437a5368a09c21c94734c0d454a35cbfcf8e67077",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_1_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "539c0d31077ca1e643cbaf00f3432bec396ec119160277fe991d05916f387f2b",
+          "prompt": "ff656483015d2e4a8e45782d86316b6c7621cd1b6fc941874a50ad1342899bb6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_0_1_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2691db240018b1cd6f2c1558ca0eab2a684f3e4bab31b0afc2024a989da2ce77",
+          "prompt": "eb60b1218c3784b138094dbfa1733af5fc95d50c803a336fcd7bae61ff436a1d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_0_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b49c4142e99aa9a190b64b5224c3761201af76989d890e13a96b4488541d038c",
+          "prompt": "2793e55b4a59b4d643d852b4ee307238350ffb51fe83e8d5677b851f33bf234e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_0_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "bc62a6945043ebd7d079f588e72e42dcf837b42c5a933580f21527d12e2b758b",
+          "prompt": "c98ac430e261feadbcfd0fd09cc5c18719dd6b344fa4c8d07eb63c813b03a159",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_1_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2039fd2c868dd95e33f70270cfcb4755c24d528b7a8f5e8b059a26787ba0f46d",
+          "prompt": "b11899464fe282e2a58768edaeb0fa06f8e4dcda06dedf7074d89e1a741e2d4c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_1_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "c5ee74f8ff0198ba70d42fa9e73626e72b576a543b3979a8fb07cc9556fe6834",
+          "prompt": "fe2b0f748d2a608e60e275279d82af5f3798c8e93f3ebab768ba4cdd5e83a584",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_0_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b3c33182ae3937ece91a61229a12baca961bb227d5ca12db0a0bc5f9b97698c9",
+          "prompt": "85d95ed22683f4a69521e721de3c00ab73ed14473e23e7dc078f9740801e3442",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_0_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "84bfa31387e6cee5c8a6adb0315ea92a3285ec7c50f8a037872217d2cd36669d",
+          "prompt": "ca94afa6719aa0048e58f922046466923823bdbdd03bd76db5b36e2b034260fd",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_1_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "539c0d31077ca1e643cbaf00f3432bec396ec119160277fe991d05916f387f2b",
+          "prompt": "87061059a32a8914fa7ae10c3b55bb22691228d8da283026e74ced51b6bd617f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_1_1_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2691db240018b1cd6f2c1558ca0eab2a684f3e4bab31b0afc2024a989da2ce77",
+          "prompt": "5bee0f8a5d78fa5a33f56a9083f3f122ec9138df791a01cb7d5887121dc19c25",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_0_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b49c4142e99aa9a190b64b5224c3761201af76989d890e13a96b4488541d038c",
+          "prompt": "75a5cf6cb5b2ec200c46c41e08f3ea60f786aa64ae38fb2a023726385b8ad4a7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_0_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "bc62a6945043ebd7d079f588e72e42dcf837b42c5a933580f21527d12e2b758b",
+          "prompt": "93328814c01c5f98d0cf2fab7c845e3db0e284cc720256abdcbe7e092d440c0d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_1_0_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2039fd2c868dd95e33f70270cfcb4755c24d528b7a8f5e8b059a26787ba0f46d",
+          "prompt": "213f068808ce91f9b6d5101043cb62f6a801cb78386fcfcea84e5dc5c56a08f7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_1_1_Reed",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "c5ee74f8ff0198ba70d42fa9e73626e72b576a543b3979a8fb07cc9556fe6834",
+          "prompt": "f4354d2a013b7d23a5eee82df2d9cac964f01ef7ec7cee69ea4f025cf012770c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_0_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b3c33182ae3937ece91a61229a12baca961bb227d5ca12db0a0bc5f9b97698c9",
+          "prompt": "a6944385bf29fb7476b2186558e1f8114f6e6cbb3edbfdd28dc213516f1ce40a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_0_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "84bfa31387e6cee5c8a6adb0315ea92a3285ec7c50f8a037872217d2cd36669d",
+          "prompt": "1975281f27f26be90a70074ba05f9e76cbedceea28bacccb011f277fddd60370",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_1_0_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "539c0d31077ca1e643cbaf00f3432bec396ec119160277fe991d05916f387f2b",
+          "prompt": "9ad6a491c4deee91b592f9056faae6030f8ca1851a16b19b3133c4f10dea8447",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b05_026_2_1_1_Aster",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "2691db240018b1cd6f2c1558ca0eab2a684f3e4bab31b0afc2024a989da2ce77",
+          "prompt": "35baebe8464ba594d8cb0bbdd18c8924fa62f8d9985e43fffa06caf7c83bd274",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b06_027",
+      "signature": "86d39fcbc0b4a08cc1fc971c3f1c62d1b90b775b2c7ff872856942a917644855",
+      "block": 6,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b06_027_0_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd439580619161df9a2c8be36545986f0ba98e83a13b9c957d9054a4456b9b7c",
+          "prompt": "6f0271fac314f069ad78684583ca8d75bc18e44bfc2b64fc1a89e1c96880a1ef",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "c31bd94af48871fa2008a700a798db2f666dc92c1428b20f1395871dfd34db7a",
+          "prompt": "fabc48abe623d109083974db7982b6e00fe948a8be51b19427e33427e7b22d5b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "43b8b4450e056ff47e568cc60b0dd1cfb74bdab8a4a136f1c30d68521543cbb0",
+          "prompt": "de7eeb551d367e7f7d92c8bea6911ab122df6f68d9a8fdcafbfbadadad57eaf9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "beb5e8c6a258062ee1b003e4bf46b5720ecb6d3764560231ac315458326fae48",
+          "prompt": "08172c34d7a98771da2d89a07ab9998d60a5bb34cf8dc5a6787fdec111bbb4f0",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1a9f2ed8747ad156de30962ecfbac079578a96a625e2abc40f4203013e44ef71",
+          "prompt": "666fdfeec186dade4f3d18ae275951cc43a2cf321515806d0e992a3d6e0b1e38",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ac00f7462cfaed6eff1f71128c3e4dc2079a40e46ce2f988e7a91890b79c92e0",
+          "prompt": "d494402ce929ffa1b514a44c56be2ce065ef04d0d7c06017a258fc064cb16937",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7adcb38598dcf94840b948988132ed5520c98d737c3561b9b886ef9d34bc5614",
+          "prompt": "dfdb41daa2ac89a61aeace76cc86bb519857ed3d6525bccb83fa59da24b74993",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_0_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "6fbe56be9cc665ae191869d0b7f1385680d94a7b8d3e0864cc57bd8680655b15",
+          "prompt": "3c76cbf510b044e3716af574f9a44cbaf01887527e447a98366dae7d64621fd6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd439580619161df9a2c8be36545986f0ba98e83a13b9c957d9054a4456b9b7c",
+          "prompt": "dffe67e3e7da984d005753a42acea55065b18ad81abcf97375ef6924e696d7cd",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "c31bd94af48871fa2008a700a798db2f666dc92c1428b20f1395871dfd34db7a",
+          "prompt": "abfdb6dc9c87a1e5f9a36f00c8e5f8af94c42a09db4f56a804a1060dfd9a922e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "43b8b4450e056ff47e568cc60b0dd1cfb74bdab8a4a136f1c30d68521543cbb0",
+          "prompt": "566cba65950c3b289940c4cb67723d39fe76306a6d7cb4eeca366778cf5305f6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "beb5e8c6a258062ee1b003e4bf46b5720ecb6d3764560231ac315458326fae48",
+          "prompt": "6a3fcbe0f781c0435a081328bc451c922106a590b7b20292dba8e7c26b8ed176",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1a9f2ed8747ad156de30962ecfbac079578a96a625e2abc40f4203013e44ef71",
+          "prompt": "b01f672e02f657ce1c67bd5c9db16d83a21dfd4cd267b78484a5815b9f1ee133",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ac00f7462cfaed6eff1f71128c3e4dc2079a40e46ce2f988e7a91890b79c92e0",
+          "prompt": "24e02dccfe53db2ddf2e2cb33073571fe90bfcf6baf161f76badcafb594d09b3",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7adcb38598dcf94840b948988132ed5520c98d737c3561b9b886ef9d34bc5614",
+          "prompt": "ebb6a323cf4b67dbb457b6718720c7fa8304995085e2a5967e275ac32fc0b436",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_1_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "6fbe56be9cc665ae191869d0b7f1385680d94a7b8d3e0864cc57bd8680655b15",
+          "prompt": "38a094d55f85352b7574ad0bb3f4029e6ee2479b33cd7a4e3621264d6fdabb3b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "fd439580619161df9a2c8be36545986f0ba98e83a13b9c957d9054a4456b9b7c",
+          "prompt": "1a56cdf3199a18b51555d7a781cf0e8d0ff3d2a081fc046c6d3f87c6eabba539",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "c31bd94af48871fa2008a700a798db2f666dc92c1428b20f1395871dfd34db7a",
+          "prompt": "20a44c0fcd081c1674fe07a8ed6a51ca6d80c08acc567a339b580d7cacd2704c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "43b8b4450e056ff47e568cc60b0dd1cfb74bdab8a4a136f1c30d68521543cbb0",
+          "prompt": "a75ac1a89c76dc2cae6bfcfa0415b4746165c81ff5f05bb2a492693c7d297b16",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "beb5e8c6a258062ee1b003e4bf46b5720ecb6d3764560231ac315458326fae48",
+          "prompt": "349d2fab451e6034dec46d8fceb06f60e60c2b89a0a9e7a5bf2bd23629c77682",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_0_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "1a9f2ed8747ad156de30962ecfbac079578a96a625e2abc40f4203013e44ef71",
+          "prompt": "8ff620ab299ac1700d914fced12150115622773bdd4de46043b6c765cc94f321",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_0_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ac00f7462cfaed6eff1f71128c3e4dc2079a40e46ce2f988e7a91890b79c92e0",
+          "prompt": "04cbd2dff2471c5e35a79f038f4e8d1fc669b7fc5a318b154fe91f9fbc1671e7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_1_0_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "7adcb38598dcf94840b948988132ed5520c98d737c3561b9b886ef9d34bc5614",
+          "prompt": "1e79f55c34bd03659f38988930a5799339805a31a86e2b6402d8a8fb161a0d14",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b06_027_2_1_1_Maple",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "6fbe56be9cc665ae191869d0b7f1385680d94a7b8d3e0864cc57bd8680655b15",
+          "prompt": "fa55b0c6ad9269196132e4df0f8884ec94a1f35e7e26b0fdba786656c6a7e8ad",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b07_025",
+      "signature": "56e4119b237f31952933867d2260fad73d3570d1c76198b106f634ff8b639962",
+      "block": 7,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b07_025_0_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "856a090e92db0e2cf84a6d89c2848b8cb714074089927c8bf1d57b9fe2fae533",
+          "prompt": "5d3e3c0cbcfa44ca27fe605d47aad17cdb99ad2d8bb039363c2c25ad942fe708",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b43cb0e76f1f51b4767d7bf9b5ae9f7ea63820ff6238d69235c786997dd80f84",
+          "prompt": "02509cb2a9916940b116bea7168edfb6e79dd82adee16d003fac88a9436629a9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d89204723cf4b4d20fb1b0c5915c497be9c4f04bebca70ac8cb55982438b3feb",
+          "prompt": "561bf4e25d90147c5841b254461959fa07dc3e4671c5f1ff974cf9bda98498a9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab0151e75b6e6d5c94af76c186fc755350697a095eba770fe116aac35c6dc33a",
+          "prompt": "f34e4d193d01506d1794550c5ee4def9e0d3c46a8c4ce226b12ff5bb25c1b9d9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b317e8f659016b79595f0cbe482f8e37dc3972592251c43b263c5f3a0888d116",
+          "prompt": "41359fb86db764b1e4d1c322b28aa2f95d09085656d43aa0b9f484df16edeee7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "0f307614a043a34bad1a911deca89fe46b44114841f56c241fb395a86b676a70",
+          "prompt": "84bdcd8e18c350c66f91dc26c8ae1cb40178a2c8b8cb46d5bf6bbd2afe25fea0",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d628887d05984132181f7813d4726cc316c5d0f97e2cf11db0f61a42fb54ddfe",
+          "prompt": "45084a5753465d0046cd7a93240baf91486aa435863f54e0d9c2a50fc945b330",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_0_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "86d903a03331c07a1d51ad1264ac4cef91acc697383b36efab3458abfe61457d",
+          "prompt": "c26d0a492f3973bc1fe06ce409a373fe129a85e4a59db3029ae444c000d37829",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "856a090e92db0e2cf84a6d89c2848b8cb714074089927c8bf1d57b9fe2fae533",
+          "prompt": "55a87aad6555091470a2acbd985fcdd34246768421d299f7b21ebb847d1ba4b2",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b43cb0e76f1f51b4767d7bf9b5ae9f7ea63820ff6238d69235c786997dd80f84",
+          "prompt": "bd5e2bfcc2f1ef8646e1e10c81f12eb8532c9137df18a085ffafce9c202a26fa",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d89204723cf4b4d20fb1b0c5915c497be9c4f04bebca70ac8cb55982438b3feb",
+          "prompt": "640c0b0b84ec7d9cb0a1d7a6d18c4aecfe21761253950d94512a181e3c803712",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab0151e75b6e6d5c94af76c186fc755350697a095eba770fe116aac35c6dc33a",
+          "prompt": "81f8843ed2f146d669b766958e5ae0f25b50b5c9c80e580900bf76325921426c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b317e8f659016b79595f0cbe482f8e37dc3972592251c43b263c5f3a0888d116",
+          "prompt": "f546747b82a9d2363107a9e1ce7852fb1d9f6693d96487bfd56afe5317899a3d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "0f307614a043a34bad1a911deca89fe46b44114841f56c241fb395a86b676a70",
+          "prompt": "fbff47088457ba91f410fee82bb509f54eb7d1c5a1b535db5e5db8d5b226c333",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d628887d05984132181f7813d4726cc316c5d0f97e2cf11db0f61a42fb54ddfe",
+          "prompt": "f055a71b63671100cf2d721605ad0cfcd43e00ef08ae26b7fa245ef1d8b1eb5a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_1_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "86d903a03331c07a1d51ad1264ac4cef91acc697383b36efab3458abfe61457d",
+          "prompt": "8293a1d64a8ca72ee5db8e8160159867cda541c5cecb4825df1973b535540bc4",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_0_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "856a090e92db0e2cf84a6d89c2848b8cb714074089927c8bf1d57b9fe2fae533",
+          "prompt": "409f3ef9ab739fcc504ee3f9b9f6123239346ea31d2eb62f8d9057a74e9d58e5",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_0_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b43cb0e76f1f51b4767d7bf9b5ae9f7ea63820ff6238d69235c786997dd80f84",
+          "prompt": "f4fdd410d4f729a605f06f44f7e7f9e4d0587f7b30f16f86a2aaebcdd8bcb01c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_1_0_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d89204723cf4b4d20fb1b0c5915c497be9c4f04bebca70ac8cb55982438b3feb",
+          "prompt": "7b7cd1a486b5ad108b52cfffb0a0f7c2aa2d838b9a6153284c1a5355b635e4c6",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_1_1_Aspen",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "ab0151e75b6e6d5c94af76c186fc755350697a095eba770fe116aac35c6dc33a",
+          "prompt": "168e115e48c4c482613a4148377f6b0a46f175a37e133c62d9de2d8b9f413a4f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_0_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "b317e8f659016b79595f0cbe482f8e37dc3972592251c43b263c5f3a0888d116",
+          "prompt": "5529982748b5ece0c348324fc0b390c034be34a45899748c1f15503f4541a75b",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_0_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "0f307614a043a34bad1a911deca89fe46b44114841f56c241fb395a86b676a70",
+          "prompt": "5ed181de08ac87b15a0d86833e7c3f2d316ed6c2805a50022e44abc200d26efd",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_1_0_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "d628887d05984132181f7813d4726cc316c5d0f97e2cf11db0f61a42fb54ddfe",
+          "prompt": "3ba022a1a29da227687f4842579f0a60329d37c8c861c730ea5405590c13907c",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b07_025_2_1_1_Willow",
+          "position": 611,
+          "site_id": 13,
+          "prefix": "86d903a03331c07a1d51ad1264ac4cef91acc697383b36efab3458abfe61457d",
+          "prompt": "588d7c046cc3aa7cb4986a744f24f258b6de6a585aab020e94a14e11b3095181",
+          "length": 679
+        }
+      ]
+    },
+    {
+      "world": "s1_dev_eval_b02_021",
+      "signature": "5604bfb35d2245fdc24642691120e22a639258147329c2b76493593d166db57b",
+      "block": 2,
+      "cases": [
+        {
+          "case": "s1_dev_eval_b02_021_0_0_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b576a8db42a394691303238f778cb905fbdbd48207f095557d92e54d18502c3b",
+          "prompt": "0de3f264c8160273020c5cd494c05eda5071deaf003aeb45066aecc5e2bb7645",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_0_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "55d7925712667b4e91ff05ce15292f5ed1c09040f054ee99ca1a3e51baae519c",
+          "prompt": "a578128dec906471766fd820f70d10e317d48c3d03259c6325bf737609e1119d",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_1_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "5d63ab7636f78653eff849113cf8bb7f042bfe99c9c407d7c6f0b645935d8fb7",
+          "prompt": "2fa9b9d1f9ce75ba7330a71d671ecf3063633fe7536bf0b94e5457892e31c07a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_1_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "e4caef8c93c459c0d0f1630b8b6fb692d86299fca3c0ef1ad8a026eefbcffc37",
+          "prompt": "1542c6d48ebfa5e29b8eb9e764b3aa31c6d01043232109112b0fd0552fe53e10",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_0_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "0931cf8b289ebeae59849e7d8a330d4fe6b10fd912e605cf16c1b53758bf1ca3",
+          "prompt": "e266f8ef1925edfafa200e6ab8f240cca8fb97d78a4817b5d73648ca54d3a729",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_0_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "067313b4e6ba1e0d5d61d38ee1734435ed3147b05b04c99446c8b327c3de9571",
+          "prompt": "6a38342b36b9db00c172eb7ddd624d466bea4e4c96ebbee14bdaa0a1422290bc",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_1_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "3b27cbaa11a0cbaf66672d11a27228f7375ecb10cf98cb2ffc491b8477c310f6",
+          "prompt": "7f083e4c660675b3467902710300881e4050abe1641fda2fc5e3bd8d9251f2f7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_0_1_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "6a4c28daa71f6a2113adf2792bf661e9610d74824151f8df6168901a663ef0f9",
+          "prompt": "86db6249de8cb35d7858f6bd090532a9a1ceb7d7fbecb7bb29b7ac7764798c0f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_0_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b576a8db42a394691303238f778cb905fbdbd48207f095557d92e54d18502c3b",
+          "prompt": "90f910c56969d853c7256da643115701e330d5dc68830a8ad946131d18258dc8",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_0_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "55d7925712667b4e91ff05ce15292f5ed1c09040f054ee99ca1a3e51baae519c",
+          "prompt": "3a028476abd08121ff088497f6abb19e16d629ebfec7dd2b70c1be451ca4145e",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_1_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "5d63ab7636f78653eff849113cf8bb7f042bfe99c9c407d7c6f0b645935d8fb7",
+          "prompt": "ebf1a3647bc7747cb77b908328614ed0a2af03a331de04f0e5286cd85686a39a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_1_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "e4caef8c93c459c0d0f1630b8b6fb692d86299fca3c0ef1ad8a026eefbcffc37",
+          "prompt": "5545e7ba83300483cfefbe1cb03d5262724e9e926e727ba6c120f35b72569d8a",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_0_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "0931cf8b289ebeae59849e7d8a330d4fe6b10fd912e605cf16c1b53758bf1ca3",
+          "prompt": "98c4203bcdf2d2c02a2cf9a05c466783d35eaf434d7f7c1d057f0ef5351b5699",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_0_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "067313b4e6ba1e0d5d61d38ee1734435ed3147b05b04c99446c8b327c3de9571",
+          "prompt": "af4a7fdc673035762ccb61e5a86da58e173659eec9c08ad443189612ed39bb7f",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_1_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "3b27cbaa11a0cbaf66672d11a27228f7375ecb10cf98cb2ffc491b8477c310f6",
+          "prompt": "1bcbc84c46bad7595dd1f898ac96b55353f8ec182297a75350851b38178b46a7",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_1_1_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "6a4c28daa71f6a2113adf2792bf661e9610d74824151f8df6168901a663ef0f9",
+          "prompt": "f41d61585d7ad1e3a8401662588d4a483db267ba2de62dca38e62d6ae31bb630",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_0_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "b576a8db42a394691303238f778cb905fbdbd48207f095557d92e54d18502c3b",
+          "prompt": "398b4ab13941b30f1ae7695c54dbe06c6d18ddda808bf481de458e49316831ae",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_0_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "55d7925712667b4e91ff05ce15292f5ed1c09040f054ee99ca1a3e51baae519c",
+          "prompt": "ee1fa974d41eeee5c3f0c712708049d3542dff936c51c4d1025ae419358c8cd9",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_1_0_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "5d63ab7636f78653eff849113cf8bb7f042bfe99c9c407d7c6f0b645935d8fb7",
+          "prompt": "798175547b33dff041143d1afe36a3d13a088c45be6d7d9e4c7a2bed95883383",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_1_1_Aspen",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "e4caef8c93c459c0d0f1630b8b6fb692d86299fca3c0ef1ad8a026eefbcffc37",
+          "prompt": "90b45685702cd9ee512d708f4894eb741616deb58e989a1940d7a835932aa4d5",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_0_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "0931cf8b289ebeae59849e7d8a330d4fe6b10fd912e605cf16c1b53758bf1ca3",
+          "prompt": "5cb9180129ad16bebbf28848d9a4fc28786a376aa4e2d130361684c705c32fac",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_0_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "067313b4e6ba1e0d5d61d38ee1734435ed3147b05b04c99446c8b327c3de9571",
+          "prompt": "b69ca3b85adc1e038d2d9847f00a14ee3f7801aaee4cd608d6a6fce873ed58bf",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_1_0_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "3b27cbaa11a0cbaf66672d11a27228f7375ecb10cf98cb2ffc491b8477c310f6",
+          "prompt": "cc528c17175f6b147ce4d075cccd266181e6d203afa9f43453e70ec669bae8bc",
+          "length": 679
+        },
+        {
+          "case": "s1_dev_eval_b02_021_2_1_1_Moss",
+          "position": 564,
+          "site_id": 13,
+          "prefix": "6a4c28daa71f6a2113adf2792bf661e9610d74824151f8df6168901a663ef0f9",
+          "prompt": "3eb0eb6bf144a39fdcbd382d7cb6477ad6a1599c93b9a27606ee31fbd3885bb3",
+          "length": 679
+        }
+      ]
+    }
+  ]
+}

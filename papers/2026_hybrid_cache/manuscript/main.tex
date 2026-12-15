@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{lmr}
+\DeclareFontFamily{T1}{lmr}{}
+\DeclareFontShape{T1}{lmr}{m}{n}{<->ec-lmr10}{}
+\DeclareFontShape{T1}{lmr}{bx}{n}{<->ec-lmbx10}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<->ec-lmri10}{}
+\usepackage{booktabs,amsmath,graphicx,geometry}
+\geometry{margin=0.92in}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2.5em}
+
+\title{Sparse Softmax-KV Bottlenecks, Query-Time Lexical Resolution, and BF16 Split-Cache Fidelity Boundaries in Hybrid Recurrent-Attention Multi-Hop Reasoning}
+\author{Jacob Sullivan \\ {\small Independent Researcher} \\ {\small \texttt{jacobrsullivan@gmail.com}}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Hybrid sequence models interleave linear-time recurrent state-space blocks with sparse grouped-query full-attention (\texttt{GQA}) blocks, raising a basic mechanistic question: when a frozen hybrid model solves multi-hop relational, programmatic, or arithmetic tasks silently, which prefix facts are compressed into recurrent matrix state, which remain uncomposed inside per-token key-value (\texttt{KV}) caches, and when are intermediate hops bound into a final lexical answer? Following our qualification and causal-coupling studies in Qwen3.6-27B \cite{sullivan2026e0,sullivan2026coupling}---a 64-layer hybrid interleaving 48 GatedDeltaNet recurrent blocks with 16 full-attention blocks (4 \texttt{KV} heads serving 32 query heads per block)---we report 150,656 unrestricted full-vocabulary (\texttt{bfloat16}) predictions across four preparatory localization studies (20,736 predictions) and an 80-world, four-domain (\texttt{Table}, \texttt{Prose}, \texttt{Code}, \texttt{Arithmetic}) three-split closeout (129,920 predictions across 40 Development, 16 Locked in-distribution, and 24 Out-of-Distribution worlds). First, pre-map prefix-cache swaps localize multi-hop relational storage to the 12 middle-and-late full-attention blocks (\texttt{19..63}; early blocks \texttt{3..15} transfer 0/64), while 18-token query-window self-attention output (\texttt{o\_proj}) transplants suffice to transfer both hops without modifying the recipient's prefix cache (53/64 and 54/64; 44/44 and 48/48 on clean pairs). Second, under the zero-tolerance (100.00\%) exact top-token split-vs.-unsplit parity gate registered for closeout, every split failed confirmatory qualification by $0.074\%\text{--}0.149\%$ (6,711/6,720 $= 99.866\%$ combined; 9 discrepant prompts across 7/80 worlds); exact CPU \texttt{float64} readout and 880/880 microbatch replays prove that 8/9 discrepant prompts sit on exact $0.000$-logit \texttt{bfloat16} top-1 ties (and the ninth on a $0.125$-logit, 1-ULP near-tie) upstream of \texttt{lm\_head}, while all 14/14 affected \texttt{self} and \texttt{whole} patches match their split references and all primary contrasts remain strictly positive under adversarial finite-panel sensitivity bounds. Third, four-way crossed map-by-row transplants across 307 reciprocally identifiable arm pairs prove that query-window attention outputs transmit the donor's resolved destination word rather than physical row index, intermediate bridge, or recipient answer ($+96.6/+96.5$~pp Dev, $+91.9/+91.9$~pp Locked, $+74.4/+77.5$~pp OOD; $97.5\%\text{--}100.0\%$ on clean pairs), faithfully copying 26/26 Hop-1 and 22/22 Hop-2 erroneous donor words on OOD. Fourth, exhaustive $2^4=16$ \texttt{KV}-head ablations pinpoint \texttt{KV}-Head Index~2 across blocks \texttt{19..63} as a single-channel bottleneck for Hop-2 storage ($95.0$, $90.6$, and $60.4$~pp drop [$88.5\%\text{--}98.7\%$ clean] vs.\ $0.0$~pp for Head~1), whereas reversing upstream register order on OOD shifts Hop-1 adjacent to the source clue and recruits cooperative hybrid memory ($37.5\%$ 16-block \texttt{KV} $+ 16.7\%$ 48-block recurrence $\to 72.9\%$ whole-cache). Fifth, across imperative Python variable aliasing with overwrite traps and sequential arithmetic ledgers, 16-layer \texttt{KV} caches transfer $100.0\%$ (640/640) vs.\ $0.0\%$ (0/640) for 48-layer recurrence across all three splits ($100.0\%$ specificity; $+98.1$, $+98.4$, and $+77.1$~pp [$91.7\%$ clean] on relational prose).
+\end{abstract}
+
+\section{Introduction and hybrid recurrent-attention architecture}
+Modern long-context language models increasingly combine linear-attention or gated delta-rule recurrence with sparse softmax full-attention layers \cite{gateddeltanet,mamba2}. In Qwen3.6-27B (\texttt{1cda14dd...}), every four-block cycle places three GatedDeltaNet recurrent layers (\texttt{LinearAttentionLayer}, compressing prefix history into fixed-size recurrent matrix state plus short causal \texttt{conv1d} state) before one grouped-query softmax attention layer (\texttt{DynamicLayer} at indices $3, 7, 11, \dots, 63$, retaining per-token $(K, V)$ caches across 4 \texttt{KV} heads shared by 32 query heads). In our companion studies \cite{sullivan2026e0,sullivan2026coupling}, single-site residual-stream projections onto Jacobian workspace lenses (\texttt{J++}) \cite{workspace,jpp} yielded 0/95 final-position causal swaps, whereas upstream token-span swaps bypassed layer-40 resets via distributed cross-attention and late whole-state swaps copied already-resolved donor answers.
+
+Those findings left open how a hybrid $3{:}1$ recurrent-attention backbone partitions multi-hop reasoning across its two memory systems, across depth and \texttt{GQA} head families, and across prompt processing windows. Here we resolve those questions across 150,656 unquantized \texttt{bfloat16} next-token predictions executed locally on Apple Silicon Metal with zero cloud compute expenditure. To preserve confirmatory custody for future workspace-lens studies, all 80 \texttt{test\_locked} and 120 \texttt{test\_ood} worlds from the founding \texttt{E0} catalog remain unopened; Paper~3's fresh Locked in-distribution (16 worlds) and Out-of-Distribution (24 worlds) panels were drawn from a separate off-repository 256-bit CSPRNG HMAC key with zero prompt overlap against the 40 Development worlds or 640 historical prompts. Five contributions structure the paper:
+\begin{enumerate}
+\item \textbf{Four-step preparatory localization (\S\ref{sec:prep}):} Pre-map prefix swaps dissociate 16-layer \texttt{KV} storage from 48-layer recurrence while uncovering $+8$ paired Hop-1 recurrent rescues; three-band ablations localize $100\%$ of \texttt{KV} transfer to the 12 middle-and-late blocks (\texttt{19..63}); 18-token query-window self-attention output transplants suffice without prefix edits; and crossed donor/recipient maps refute late bridge transport ($0/56$ reuse vs.\ $47/56$ donor-map oracle, copying $9/9$ donor errors).
+\item \textbf{Forensic \texttt{bfloat16} split-cache tie boundary and sensitivity bounds (\S\ref{sec:forensics}):} Auditing why zero-tolerance split-vs.-unsplit argmax parity failed on $9/6{,}720$ ($0.134\%$) closeout prompts demonstrates that non-associative chunked kernel reductions shift top logits by $0\text{--}1$ \texttt{bfloat16} ULP ($0.000\text{--}0.125$), flipping $8$ exact top-logit ties and $1$ one-ULP near-tie upstream of \texttt{lm\_head} while every patch matches its split reference ($14/14$) and adversarial world-flip bounds preserve all conclusions.
+\item \textbf{Deconfounding destination word from physical row at query time (\S\ref{sec:pillar1}):} Varying semantic key-to-landmark maps orthogonally to printed row permutations across 307 distinct reciprocal arm pairs shows that query-window \texttt{o\_proj} transplants carry the donor's lexical destination word ($+96.6/+96.5$~pp Dev, $+91.9/+91.9$~pp Locked, $+74.4/+77.5$~pp OOD) and transfer $100\%$ of OOD donor errors ($26/26$ and $22/22$).
+\item \textbf{\texttt{KV}-Head Index~2 bottleneck vs.\ OOD reversed-order hybrid shift (\S\ref{sec:pillar2}):} Exhaustive 16-subset \texttt{KV}-head ablations isolate \texttt{KV}-Head Index~2 as the $95.0 / 90.6 / 60.4$~pp ($88.5\%\text{--}98.7\%$ clean) Hop-2 causal bottleneck, while reversing OOD register order places Hop-1 adjacent to the clue and shifts Hop-1 into cooperative \texttt{KV}-plus-recurrent storage ($37.5\%$ \texttt{KV}, $16.7\%$ recurrent, $72.9\%$ whole).
+\item \textbf{Complete \texttt{KV} dominance in imperative code and sequential arithmetic (\S\ref{sec:pillar3}):} Even on straight-line Python variable aliasing with subsequent reassignment and sequential coin/bank ledgers, 16-block \texttt{KV} transfer moves $640/640$ ($100.0\%$) counterfactuals vs.\ $0/640$ ($0.0\%$) for 48-block recurrence across all splits with $0/640$ overwrite-trap false alarms.
+\end{enumerate}
+
+\section{Preparatory mechanistic localization across Studies 1--4}\label{sec:prep}
+In three-hop tabular chains (\texttt{Sources} $T_1{:}\ \alpha \to b_1$; \texttt{Links} $T_2{:}\ b_1 \to b_2$; \texttt{Clue: source = }$\alpha$\texttt{.}; followed after the split boundary by position-controlled \texttt{Destinations} $T_3{:}\ b_2 \to y$ under two maps $A, B$ assigning each of the 8 bridges a unique ordered pair $(y_A, y_B)$ disjoint from all physical-row repeats), splitting the forward pass at the clue period makes donor final-answer copying physically impossible because $T_3$ lies strictly in the suffix.
+
+In \textbf{Study~1} (\texttt{s1\_\allowbreak hybrid\_\allowbreak cache\_\allowbreak mediation}, 3,456 continuations across 8 \texttt{dev\_eval} worlds; Table~\ref{tab:t1}), replacing all 16 full-attention \texttt{KV} layers (\texttt{attention\_only}) transferred $46/64$ ($71.9\%$) Hop-1 (\texttt{first}-table) and $54/64$ ($84.4\%$; $52/52 = 100.0\%$ clean) Hop-2 (\texttt{middle}-table) bridges, whereas replacing all 48 GatedDeltaNet recurrent layers (\texttt{linear\_only}) transferred $0/64$ on both hops ($0/64$ unused-row false alarms). However, a paired per-prefix recount revealed an important Hop-1 asymmetry: \texttt{linear\_only} perturbed $11/64$ Hop-1 answer pairs away from \texttt{self} (vs.\ $0/64$ on Hop~2) and combining donor recurrence with donor \texttt{KV} (\texttt{whole}) rescued $+8$ exact Hop-1 transfers ($46/64 \to 54/64$, $+12.5$~pp $[1.6, 28.1]$, zero losses, lifting clean pairs from $40/44$ to $44/44$) while leaving Hop~2 unchanged ($54/64$).
+
+In \textbf{Study~2} (\texttt{s1\_\allowbreak attention\_\allowbreak bands}, 5,120 continuations), partitioning the 16 \texttt{KV} blocks into Early $E$ (\texttt{3,7,11,15}), Middle $M$ (\texttt{19,23,27,31,35,39}), and Late $L$ (\texttt{43,47,51,55,59,63}) across all $2^3=8$ masks plus four-block size controls ($M_4, L_4$) showed that $E$ alone transferred $0/64$ on both hops (marginal effect $+0.4$~pp Hop~1, $-0.4$~pp Hop~2), whereas the 12-block union $M{+}L$ (\texttt{19..63}) recovered $100\%$ of 16-block transfer ($46/64$ Hop~1, $55/64$ Hop~2). Within $M{+}L$, $M$ dominated Hop~2 ($+67.6$~pp $[51.6, 84.4]$ marginal effect; $33/64$ alone vs.\ $1/64$ for $L$), while $M$ and $L$ cooperated super-additively on Hop~1 ($14/64$ and $11/64$ alone $\to 46/64$ combined).
+
+In \textbf{Study~3} (\texttt{s1\_\allowbreak suffix\_\allowbreak transfer}, 10,432 observations on 8 fresh worlds), $M \times L$ prefix synergy replicated ($+25.0$~pp $[6.2, 46.9]$ Hop~1; $+10.9$~pp $[1.6, 23.4]$ Hop~2; $ML$ reaching $49/64$ and $54/64$). Holding the recipient's prefix cache untouched and transplanting only the post-projection self-attention outputs (\texttt{o\_proj}) of the 12 $ML$ blocks during the final 18-token \texttt{query} window transferred $53/64$ ($44/44 = 100\%$ clean) Hop-1 and $54/64$ ($48/48 = 100\%$ clean) Hop-2 bridges, exceeding transplants restricted to the 48-token final-\texttt{table} window on Hop~1 by $+53.1$~pp ($[37.5, 68.8]$; $53/64$ vs.\ $19/64$). Thus, Hop-1 lookup is executed lazily during the final 18 query tokens rather than eagerly while reading $T_3$.
+
+In \textbf{Study~4} (\texttt{s1\_\allowbreak crossed\_\allowbreak query\_\allowbreak maps}, 1,728 observations), crossing donor and recipient final maps $T_3$ across 56 map-distinguishing pairs tested whether 18-token query-window \texttt{o\_proj} transplants carry the intermediate bridge $b_2'$ or the donor's already-mapped answer. Zero pairs ($0/56$) followed bridge reuse in the recipient's map, $47/56$ ($83.9\%$; $40/40$ Hop-1 clean, $42/42$ Hop-2 clean; $-83.9$~pp $[-96.4, -66.1]$) matched the donor-map oracle, and on all $9/9$ natural donor errors per hop the recipient copied the donor's exact wrong word ($56/56$ actual donor token match on both hops). Because Study~4 varied key-to-destination pairings while keeping destination words on fixed printed rows, it left open whether late transplants encode the lexical destination word or its physical row slot.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Preparatory mechanistic localization across Studies 1--4 (\texttt{t1\_preparatory\_studies.csv}; 20,736 predictions).}\label{tab:t1}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lrlrrr@{}}
+\toprule
+Study & Preds & Primary contrast & Hop-1 (\texttt{first}) & Hop-2 (\texttt{middle}) & Clean / paired detail \\
+\midrule
+\texttt{s1\_hybrid\_cache} & 3,456 & 16-\texttt{KV} vs.\ 48-recurrent prefix & 46/64 vs.\ 0/64 & 54/64 vs.\ 0/64 & H1 \texttt{whole} 54/64 ($+8$ rescues); H2 clean 52/52 \\
+\texttt{s1\_attn\_bands} & 5,120 & Early $E$ vs.\ Mid+Late $ML$ vs.\ $EML$ & 0 / 46 / 46 & 0 / 55 / 54 & Single-band $M$: 14 \& 33/64; $L$: 11 \& 1/64 \\
+\texttt{s1\_suffix\_transfer} & 10,432 & 12-block \texttt{o\_proj}: \texttt{query} vs.\ \texttt{table} & 53/64 vs.\ 19/64 & 54/64 vs.\ 50/64 & Query clean: 44/44 (H1), 48/48 (H2) \\
+\texttt{s1\_crossed\_maps} & 1,728 & Crossed maps: reuse vs.\ donor map & 0/56 vs.\ 47/56 & 0/56 vs.\ 47/56 & Clean 40/40 \& 42/42; actual donor 56/56 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Three-split closeout design and forensic BF16 split-parity audit}\label{sec:forensics}
+To resolve word-vs.-row addressing, localize storage across the four \texttt{GQA} \texttt{KV}-head indices, and test cross-domain generalization, Paper~3 Closeout (\texttt{paper3\_\allowbreak closeout\_\allowbreak v2}) evaluated 80 independent world groups ($1{,}624$ predictions/world $= 1{,}408$ \texttt{Table} $+ 72$ \texttt{Prose} $+ 72$ \texttt{Code} $+ 72$ \texttt{Arithmetic}; 129,920 total predictions across 6,720 distinct prompts): \textbf{Development} (40 worlds, 64,960 predictions), \textbf{Locked ID} (16 worlds, 25,984 predictions), and \textbf{OOD} (24 worlds, 38,976 predictions). On OOD, \texttt{Table} reversed upstream register order so \texttt{Register~II} ($T_2{:}\ b_1 \to b_2$) appeared \emph{before} \texttt{Register~I} ($T_1{:}\ \alpha \to b_1$) and \texttt{Starting entry: $\alpha$.}; \texttt{Prose} inverted active employee-first clauses into employer-first and passive clauses; \texttt{Code} replaced single aliasing with two-step \texttt{picked} aliasing and double reassignment; and \texttt{Arithmetic} reframed coin inventories as opening bank balances with deposits and withdrawals. Every active prefix edit (\texttt{first}, \texttt{middle}) was matched in exact token-ID Hamming distance ($2$ tokens on \texttt{Table}/\texttt{Prose}, $1$ token on \texttt{Code}/\texttt{Arithmetic}) by an inactive control (\texttt{unused}) editing an unqueried row, bystander balance, or overwritten variable.
+
+Two pre-inference registration audits fired before holdout model execution and were resolved deterministically along the original seeded streams without relaxing any prompt constraint: (i) SHA-256 preflight detected a 12-prompt collision between Locked World \texttt{007} and Development World \texttt{021} in the small-integer \texttt{Code} template, advancing only \texttt{locked/007/code} prior to inference ($0$ collisions across all 6,720 closeout and 640 historical prompts); and (ii) in OOD \texttt{Prose}, placing employer nouns at line start without a leading space (\texttt{"\{site\} employs \{person\}."}) caused multi-subword BPE splits for all botanicals except three single-token nouns (\texttt{Ash, Fir, Oak}), requiring 66 deterministic continuation draws across 19/24 OOD worlds to satisfy exact 2-token edit alignment and bounding OOD prose lexical scope to those three employers.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Three-split closeout baseline parity and forensic \texttt{bfloat16} tie census (\texttt{t2\_fidelity\_and\_forensics.csv}).}\label{tab:t2}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lrrlllrrll@{}}
+\toprule
+Split & Worlds & Preds & \texttt{split == full} & \texttt{self == full} & \texttt{whole == donor} & Prompts & Checks & World hit & Registered disposition \\
+\midrule
+Development & 40 & 64,960 & 3355/3360 (99.851\%) & 2155/2160 (99.769\%) & 2795/2800 (99.821\%) & 5 & 15 & 3/40 & Unqualified (diagnostic + bounds) \\
+Locked ID & 16 & 25,984 & 1343/1344 (99.926\%) & 863/864 (99.884\%) & 1120/1120 (100.000\%) & 1 & 2 & 1/16 & Unqualified (diagnostic + bounds) \\
+OOD & 24 & 38,976 & 2013/2016 (99.851\%) & 1295/1296 (99.923\%) & 1678/1680 (99.881\%) & 3 & 6 & 3/24 & Unqualified (diagnostic + bounds) \\
+\midrule
+Combined & 80 & 129,920 & 6711/6720 (99.866\%) & 4313/4320 (99.838\%) & 5593/5600 (99.875\%) & 9 & 23 & 7/80 & 8 exact BF16 ties + 1 1-ULP flip \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Under the prespecified confirmatory rule requiring $100.00\%$ exact argmax identity between chunked prefix-cache continuation and unsplit full-sequence prefill, \textbf{every split failed exact qualification} (Table~\ref{tab:t2}): $5/3{,}360$ prompts on Development, $1/1{,}344$ on Locked ID, and $3/2{,}016$ on OOD ($9/6{,}720 = 0.134\%$ combined, producing 23 failed checks across 7/80 worlds). Forensic audit ruled out intervention bugs: (1) replaying all 110 original Development microbatches ($880/880$ predictions) reproduced every token identically, and all $14/14$ discrepant \texttt{self} and \texttt{whole} patches across the three splits matched their \emph{split} reference $100\%$ of the time; (2) at logit magnitudes $16\text{--}24$, one \texttt{bfloat16} unit in the last place (ULP) equals $0.125$, and \textbf{8 of the 9 discrepant prompts exhibited exact $0.000$-logit \texttt{bfloat16} top-1 ties} on either the unsplit or split reference pass (e.g., \texttt{Bay} and \texttt{Ridge} tied at $18.875$ in Dev \texttt{027}; \texttt{East} and \texttt{Cove} tied at $18.125$ in Locked \texttt{011}; \texttt{Glen} and \texttt{East} tied at $16.375$ in OOD \texttt{017}), while the ninth flipped across a $0.125$-logit (1-ULP) margin between two wrong digits (\texttt{4} vs.\ \texttt{5} when the true answer was \texttt{3} in Dev \texttt{017}); and (3) projecting saved final hidden vectors through \texttt{lm\_head} in exact CPU \texttt{float64} preserved the sign flip ($-0.0258$ unsplit vs.\ $+0.0887$ split on \texttt{Ridge} $-$ \texttt{Bay}), confirming $1$-ULP accumulation differences inside chunked vs.\ unsplit Metal SDPA/GatedDeltaNet kernels upstream of \texttt{lm\_head}. Rather than relaxing the registered gate post hoc, we retain all \texttt{unqualified} labels and report every primary contrast alongside \textbf{adversarial finite-panel sensitivity bounds} that simultaneously assign the worst mathematically possible paired contrast value ($\pm 1$) to every affected world ($3/40$ Dev [plus an extra 3-world clean stress allowance in two-term contrasts], $1/16$ Locked, $3/24$ OOD).
+
+\section{Pillar 1: Four-way crossed query-output transplants}\label{sec:pillar1}
+Each world's \texttt{Table} panel constructed four final destination tables ($2$ semantic key-to-landmark maps $\times 2$ row orders) and scored reciprocally identifiable arm pairs ($151$ pairs across $40$ Dev worlds, $58$ across $16$ Locked worlds, $98$ across $24$ OOD worlds) in which \textbf{donor destination word}, \textbf{donor physical row}, \textbf{intermediate bridge reuse}, and \textbf{unchanged recipient answer} predict four distinct words in \emph{both} transplant directions ($A \to B$ and $B \to A$). Transplanting the 12 Mid+Late (\texttt{19..63}) self-attention outputs strictly during the 18-token query window decisively favored the donor's lexical destination word on every split and hop (Table~\ref{tab:t3}): \textbf{Word minus Row} reached $+96.6$~pp $[91.7, 100.0]$ (Hop~1) and $+96.5$~pp $[91.1, 100.0]$ (Hop~2) on Development (worst-case bounds $[+82.5, +97.5]$ and $[+81.5, +96.5]$), $+91.9$~pp $[80.6, 100.0]$ and $+91.9$~pp $[78.8, 100.0]$ on Locked ID (bounds $[+79.4, +91.9]$; $100.0\%$ on clean pairs), and $+74.4$~pp $[58.4, 88.1]$ and $+77.5$~pp $[59.4, 92.5]$ on OOD (bounds $[+49.4, +74.4]$ and $[+52.5, +77.5]$). Bridge reuse and unchanged recipient rules scored $0.0\%$ across every split and hop, and physical-row addressing scored $0.0\%$ everywhere except $2.2\%$ on OOD Hop~2.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Four-way reciprocally identifiable query-window transplants (\texttt{t3\_crossed\_query\_transplants.csv}; Bonferroni-adjusted 95\% world-bootstrap CIs and adversarial finite-panel sensitivity bounds).}\label{tab:t3}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrrrrrllll@{}}
+\toprule
+Split & Hop & Pairs (clean) & Word & Row & Bridge & Recip. & Word $-$ Row (pp) & Clean & Worst-case bounds & Error copy \\
+\midrule
+Development & \texttt{first} & 151 (139) & 96.6\% & 0.0\% & 0.0\% & 0.0\% & $+96.6$ $[91.7, 100.0]$ & $+97.5$ & $[+82.5, +97.5]$ & 5/5 (100\%) \\
+Development & \texttt{middle} & 151 (140) & 96.5\% & 0.0\% & 0.0\% & 0.0\% & $+96.5$ $[91.1, 100.0]$ & $+98.8$ & $[+81.5, +96.5]$ & 5/5 (100\%) \\
+Locked ID & \texttt{first} & 58 (45) & 91.9\% & 0.0\% & 0.0\% & 0.0\% & $+91.9$ $[80.6, 100.0]$ & $+100.0$ & $[+79.4, +91.9]$ & 6/7 (85.7\%) \\
+Locked ID & \texttt{middle} & 58 (47) & 91.9\% & 0.0\% & 0.0\% & 0.0\% & $+91.9$ $[78.8, 100.0]$ & $+100.0$ & $[+79.4, +91.9]$ & 6/7 (85.7\%) \\
+OOD & \texttt{first} & 98 (53) & 74.4\% & 0.0\% & 0.0\% & 0.0\% & $+74.4$ $[58.4, 88.1]$ & $+100.0$ & $[+49.4, +74.4]$ & 26/26 (100\%) \\
+OOD & \texttt{middle} & 98 (59) & 79.7\% & 2.2\% & 0.0\% & 0.0\% & $+77.5$ $[59.4, 92.5]$ & $+98.3$ & $[+52.5, +77.5]$ & 22/22 (100\%) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Crucially, the apparent OOD drop in oracle destination-word rate ($74.4\%$ and $79.7\%$) is \emph{entirely} accounted for by natural donor errors on the harder reversed-register OOD template: on clean OOD pairs where the donor itself answered correctly, donor-word transfer reached \textbf{$100.0\%$ ($53/53$) on Hop~1 and $98.3\%$ ($58/59$) on Hop~2}, while on \textbf{$26/26$ ($100\%$) Hop-1 and $22/22$ ($100\%$) Hop-2 erroneous OOD donor pairs}, the recipient reproduced the donor's exact wrong word ($5/5$ and $5/5$ on Dev; $6/7$ and $6/7$ on Locked ID). Query-window attention outputs thus transmit the donor's committed lexical decision rather than a row coordinate or an unmapped key.
+
+\section{Pillar 2: GQA KV-Head Index 2 bottleneck and OOD hybrid shift}\label{sec:pillar2}
+Replacing all $2^4=16$ subsets of the four \texttt{GQA} \texttt{KV}-head indices ($\{0,1,2,3\}$) across the upstream table span (\texttt{table\_start : clue\_start}) of the 12 Mid+Late attention blocks (\texttt{19..63}) uncovered a striking mechanistic dissociation between Hop~2 and Hop~1 (Table~\ref{tab:t4}). On \textbf{Hop~2 (\texttt{middle})}, omitting solely \textbf{\texttt{KV}-Head Index~2} collapsed causal transfer by \textbf{$95.0$~pp $[85.0, 100.0]$ on Development} ($98.7\%$ clean; bounds $[+80.0, +95.0]$), \textbf{$90.6$~pp $[75.0, 100.0]$ on Locked ID} ($96.2\%$ clean; bounds $[+78.1, +90.6]$), and \textbf{$60.4$~pp $[39.6, 81.2]$ on OOD} ($88.5\%$ clean; bounds $[+35.4, +60.4]$). By contrast, omitting \texttt{KV}-Head Index~1 produced \textbf{$0.0$~pp loss on every split}, and omitting Head~0 or Head~3 produced $0.0\text{--}10.4$~pp. Because each \texttt{KV} head index is ablated jointly across blocks \texttt{19..63}, this identifies \texttt{KV}-Head Index~2 as a dedicated cross-layer \texttt{GQA} relational-lookup channel for non-adjacent links.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Exhaustive 16-mask \texttt{GQA} \texttt{KV}-head localization across blocks \texttt{19..63} and full-prefix hybrid comparators (\texttt{t4\_kv\_head\_localization.csv}).}\label{tab:t4}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrlrrlrrll@{}}
+\toprule
+Hop & Split & Pairs & All 4 $-$ Empty (pp) & $-\mathrm{H0}$ & $-\mathrm{H1}$ & Drop Head 2 (pp) & $-\mathrm{H3}$ & Clean $-\mathrm{H2}$ & $-\mathrm{H2}$ bounds & Prefix 16KV / 48Rec / Whole \\
+\midrule
+\texttt{middle} & Development & 80 & $+97.5$ $[91.2, 100.0]$ & $0.0$ & $0.0$ & $+95.0$ $[85.0, 100.0]$ & $0.0$ & $98.7$ & $[+80.0, +95.0]$ & 97.5\% / 0.0\% / 97.5\% \\
+\texttt{middle} & Locked ID & 32 & $+93.8$ $[81.2, 100.0]$ & $9.4$ & $0.0$ & $+90.6$ $[75.0, 100.0]$ & $6.2$ & $96.2$ & $[+78.1, +90.6]$ & 87.5\% / 0.0\% / 87.5\% \\
+\texttt{middle} & OOD & 48 & $+66.7$ $[47.9, 85.4]$ & $10.4$ & $0.0$ & $+60.4$ $[39.6, 81.2]$ & $4.2$ & $88.5$ & $[+35.4, +60.4]$ & 68.8\% / 0.0\% / 70.8\% \\
+\midrule
+\texttt{first} & Development & 80 & $+67.5$ $[50.0, 83.8]$ & $25.0$ & $7.5$ & $+50.0$ $[33.8, 66.2]$ & $15.0$ & $52.7$ & $[+37.5, +52.5]$ & 88.8\% / 0.0\% / 96.2\% \\
+\texttt{first} & Locked ID & 32 & $+40.6$ $[15.6, 68.8]$ & $21.9$ & $-3.1$ & $+31.2$ $[6.2, 62.5]$ & $9.4$ & $36.4$ & $[+18.8, +31.2]$ & 68.8\% / 0.0\% / 84.4\% \\
+\texttt{first} & OOD & 48 & $+4.2$ $[0.0, 14.6]$ & $0.0$ & $0.0$ & $+2.1$ $[0.0, 10.4]$ & $0.0$ & $0.0$ & $[-10.4, +14.6]$ & 37.5\% / 16.7\% / 72.9\% \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+On \textbf{Hop~1 (\texttt{first})}, storage is already broader in distribution on ID (Head~2 drop $50.0$~pp Dev, $31.2$~pp Locked; Head~0 drop $25.0$ and $21.9$~pp), and on \textbf{reversed-order OOD} 12-block table-span \texttt{KV} transfer dropped to $4.2\%$ ($2/48$; Head~2 drop $2.1$~pp). Full-prefix hybrid comparators on those exact 48 OOD Hop-1 pairs explain why (Table~\ref{tab:t4}, rightmost column): when \texttt{Register~II} precedes \texttt{Register~I}, \texttt{Register~I} ($\alpha \to b_1$) sits \emph{immediately before} \texttt{Starting entry: $\alpha$.} Full 16-block \texttt{attention\_only} (adding early \texttt{KV} blocks \texttt{3..15} and clue-span \texttt{KV}, where \texttt{clue\_only} alone transfers $14.6\%$) rises to $37.5\%$ ($18/48$), 48-block GatedDeltaNet \texttt{linear\_only} achieves \textbf{$16.7\%$ ($8/48$) standalone transfer}, and \texttt{whole} (\texttt{16~KV + 48~Recurrent}) jumps super-additively to \textbf{$72.9\%$ ($35/48$)}! Thus, when an upstream binding is adjacent to the entity clue during prefix encoding, Qwen3.6-27B partially binds Hop~1 eagerly into clue \texttt{KV} and GatedDeltaNet recurrent state, whereas earlier non-adjacent bindings (OOD Hop~2 in \texttt{Register~II}) cannot be resolved before the clue arrives and remain $100\%$ reliant on softmax \texttt{KV}-Head Index~2 ($0.0\%$ recurrent).
+
+\section{Pillar 3: Cross-domain prefix mediation in Code, Arithmetic, and Prose}\label{sec:pillar3}
+To test whether softmax-\texttt{KV} dominance is an artifact of key-value tables, we compared 16-layer \texttt{attention\_only} against 48-layer \texttt{linear\_only} prefix swaps across straight-line Python programs with copy-before-overwrite semantics (\texttt{left = 2; right = 4; alias = left; left = 7; current = alias} $\Vert$ \texttt{result = current $\pm$ 1}), sequential arithmetic ledgers with bystander balances, and three-hop relational prose (Table~\ref{tab:t5}).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Cross-domain prefix mediation across \texttt{Code}, \texttt{Arithmetic}, and \texttt{Prose} (\texttt{t5\_cross\_domain\_transfer.csv}; pooled Hop-1 and Hop-2 contrasts).}\label{tab:t5}
+\vspace{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}llrrrlrll@{}}
+\toprule
+Domain & Split & Pairs (clean w) & 16-\texttt{KV} Attn & 48-Recurrent & Attn $-$ Recurrent (pp) & Spec.\ (pp) & Clean (pp) & Worst-case bounds \\
+\midrule
+\texttt{Code} & Development & 160 (40/40w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+85.0, +100.0]$ \\
+\texttt{Code} & Locked ID & 64 (16/16w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+87.5, +100.0]$ \\
+\texttt{Code} & OOD & 96 (24/24w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+75.0, +100.0]$ \\
+\midrule
+\texttt{Arithmetic} & Development & 160 (40/40w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+85.0, +100.0]$ \\
+\texttt{Arithmetic} & Locked ID & 64 (16/16w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+87.5, +100.0]$ \\
+\texttt{Arithmetic} & OOD & 96 (24/24w) & 100.0\% & 0.0\% & $+100.0$ $[100.0, 100.0]$ & $+100.0$ & $+100.0$ & $[+75.0, +100.0]$ \\
+\midrule
+\texttt{Prose} & Development & 160 (38/40w) & 98.8\% & 0.6\% & $+98.1$ $[94.4, 100.0]$ & $+97.5$ & $+100.0$ & $[+83.1, +98.1]$ \\
+\texttt{Prose} & Locked ID & 64 (16/16w) & 98.4\% & 0.0\% & $+98.4$ $[93.8, 100.0]$ & $+98.4$ & $+98.4$ & $[+85.9, +98.4]$ \\
+\texttt{Prose} & OOD$^{\dagger}$ & 96 (15/24w) & 83.3\% & 6.2\% & $+77.1$ $[65.6, 87.5]$ & $+77.1$ & $+91.7$ & $[+53.1, +78.1]$ \\
+\bottomrule
+\end{tabular}}\par\vspace{2pt}
+{\scriptsize $^{\dagger}$OOD \texttt{Prose} had $15/24$ ($62.5\% < 75\%$) clean worlds and is lexically bounded to single-token line-start employers \texttt{\{Ash, Fir, Oak\}} (\S\ref{sec:forensics}).}
+\end{table}
+
+Even on imperative variable tracking and running integer tallies---canonical tasks where a 48-layer recurrent state-space backbone might be expected to maintain scalar registers (\texttt{alias}, \texttt{balance}) in recurrent state---48-layer \texttt{linear\_only} swaps transferred \textbf{$0/320$ \texttt{Code} and $0/320$ \texttt{Arithmetic} counterfactuals ($0.0\%$)}, whereas 16-layer \texttt{attention\_only} swaps transferred \textbf{$320/320$ \texttt{Code} and $320/320$ \texttt{Arithmetic} counterfactuals ($100.0\%$)} across Development, Locked ID, and OOD, with $0/640$ false triggers on the \texttt{left = 7 $\to$ 8} overwrite trap or bystander balance (worst-case sensitivity lower bounds $+75.0$ to $+87.5$~pp). Relational \texttt{Prose} likewise reached $+98.1$~pp (Dev), $+98.4$~pp (Locked ID), and $+77.1$~pp ($+91.7$~pp clean; bounds $[+53.1, +78.1]$) on OOD.
+
+\section{Discussion, methodological lessons, and J++ workspace boundaries}
+Together with Papers~1 and~2 \cite{sullivan2026e0,sullivan2026coupling}, these results yield a unified mechanistic account of silent multi-hop reasoning in Qwen3.6-27B. Before the final query tokens arrive, arbitrary relational, programmatic, and arithmetic bindings are \emph{not} compressed into a single residual-stream workspace slot or into the 48-layer GatedDeltaNet recurrent state (except partially when an entity clue sits adjacent to its first-hop binding); instead, they remain distributed across per-token softmax \texttt{KV} caches in blocks \texttt{19..63}---concentrated for non-adjacent relational hops inside \texttt{KV}-Head Index~2. Conversely, once the final 18-token query window arrives, those 12 attention blocks resolve the chain directly into a committed lexical destination readout, transferring donor truths and donor errors alike ($26/26$ and $22/22$ on OOD).
+
+Methodologically, our closeout audit demonstrates that zero-tolerance ($100.00\%$) argmax parity between chunked-prefix \texttt{KV} continuation and unsplit prefill in \texttt{bfloat16} is guaranteed to trip at multi-thousand-prompt scale ($0.134\%$ failure rate here), because non-associative chunked kernel reductions perturb logits by $1$ \texttt{bfloat16} ULP ($0.125$) on prompts whose top candidates sit on exact \texttt{bfloat16} ties. Future pre-registrations on split-cache interventions should either anchor baseline parity on margin-qualified prompts ($\Delta_{\text{top1-top2}} > 2\text{ ULPs}$) and total-variation bounds, or pre-register finite-panel worst-case sensitivity bounds directly in the primary decision rule. Finally, because Paper~3 intervenes on architectural memory compartments rather than \texttt{J++} coordinate subspaces and transfers donor errors rather than repairing incoherence, whether \texttt{KV}-Head Index~2 value/readout subspaces align with \texttt{J++}---and whether externalizing intermediate hops into \texttt{<think>} tokens converts single-pass errors into repairable \texttt{KV}-Head-2 lookups---defines the next prospective frontier, for which all 200 reserved \texttt{E0} holdout worlds remain sealed.
+
+\paragraph{Data and reproducibility.} Source code (\texttt{jspace.hybrid\_cache}, \texttt{jspace.s1\_cache\_panel}), sanitized summaries for Studies~1--4 and all three closeout splits (\texttt{data/summaries/hybrid\_cache/}), and three-tier reproduction entrypoints (\texttt{reproduce\_tables.py}, \texttt{replay\_archive.py}, and \texttt{run\_gpu.py}) are available under release tag \texttt{v3.0.0-hybrid-cache} at \url{https://github.com/jacobrsullivan/j-space-coherence}. Eight SHA-256-verified Paper~3 off-repo bundles ($10{,}489$ files, $24.23$~MiB covering all $150{,}656$ predictions and \texttt{hidden.safetensors} parity vectors; $60$ manifests across the three-paper repository) are verified via \texttt{data/fetch\_artifacts.py -{}-paper hybrid}. Both the Paper~3 CSPRNG holdout seed and the founding \texttt{E0} master seed and holdouts remain sealed outside the repository.
+
+\begin{thebibliography}{9}\small
+\bibitem{sullivan2026e0} J. Sullivan. Qualifying J++ for role-bound readout and intervention in silent multi-hop reasoning. Release \texttt{v1.0.0-e0-qualification}, \url{https://github.com/jacobrsullivan/j-space-coherence} (2026).
+\bibitem{sullivan2026coupling} J. Sullivan. Input-site causal recombination, distributed cross-attention bypass, and probe confounds in multi-hop language model reasoning. Release \texttt{v2.0.0-causal-coupling}, \url{https://github.com/jacobrsullivan/j-space-coherence} (2026).
+\bibitem{gateddeltanet} S. Yang, J. Kautz, and A. Hatamizadeh. Gated Delta Networks: Improving Mamba2 with Delta Rule. International Conference on Learning Representations (2025).
+\bibitem{mamba2} T. Dao and A. Gu. Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality. International Conference on Machine Learning (2024).
+\bibitem{workspace} W. Gurnee, N. Sofroniew, A. Pearce et al. Verbalizable Representations Form a Global Workspace in Language Models. Transformer Circuits Thread (2026).
+\bibitem{jpp} K. Ayonrinde and J. Lindsey. J++ Lens: Jacobian Filtering Enables More Faithful Workspace Lenses. Technical research post (2026).
+\bibitem{causal} A. Geiger, D. Ibeling, A. Zur et al. Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability. Journal of Machine Learning Research 26(83), 1--64 (2025).
+\end{thebibliography}
+
+\end{document}

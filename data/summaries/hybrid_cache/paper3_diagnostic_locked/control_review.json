@@ -1,0 +1,318 @@
+{
+  "failed_controls": 2,
+  "raw": "$JSPACE_DATA_DIR/runs/paper3_closeout_v2_locked/control_replays/20261214T002930Z",
+  "rows": 128,
+  "tasks": {
+    "011_table": {
+      "failed_controls": [
+        {
+          "control": "split",
+          "domain": "table",
+          "donor": [
+            "middle",
+            0,
+            3
+          ],
+          "group": 11,
+          "natural_full": {
+            "archived": 6127,
+            "competitor_logits": {
+              "6127": 18.125,
+              "62206": 18.125
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "unsplit",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "natural",
+            "token": 6127,
+            "top": [
+              [
+                6127,
+                " East",
+                18.125
+              ],
+              [
+                62206,
+                " Cove",
+                18.125
+              ],
+              [
+                8881,
+                " Bay",
+                14.375
+              ],
+              [
+                4634,
+                " North",
+                14.0
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 2,
+            "word": " East"
+          },
+          "natural_split": {
+            "archived": 62206,
+            "competitor_logits": {
+              "6127": 18.0,
+              "62206": 18.25
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "split",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "natural",
+            "token": 62206,
+            "top": [
+              [
+                62206,
+                " Cove",
+                18.25
+              ],
+              [
+                6127,
+                " East",
+                18.0
+              ],
+              [
+                8881,
+                " Bay",
+                14.3125
+              ],
+              [
+                4634,
+                " North",
+                13.9375
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Cove"
+          },
+          "observed": 62206,
+          "patch_replay": {
+            "archived": 62206,
+            "competitor_logits": {
+              "6127": 18.0,
+              "62206": 18.25
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "split",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "natural",
+            "token": 62206,
+            "top": [
+              [
+                62206,
+                " Cove",
+                18.25
+              ],
+              [
+                6127,
+                " East",
+                18.0
+              ],
+              [
+                8881,
+                " Bay",
+                14.3125
+              ],
+              [
+                4634,
+                " North",
+                13.9375
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Cove"
+          },
+          "receiver": [
+            "middle",
+            0,
+            3
+          ],
+          "reference_oracle": 62206,
+          "reference_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 62206,
+          "stage": "natural",
+          "unsplit": 6127
+        },
+        {
+          "control": "self",
+          "domain": "table",
+          "donor": [
+            "middle",
+            0,
+            3
+          ],
+          "group": 11,
+          "natural_full": {
+            "archived": 6127,
+            "competitor_logits": {
+              "6127": 18.125,
+              "62206": 18.125
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "unsplit",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "natural",
+            "token": 6127,
+            "top": [
+              [
+                6127,
+                " East",
+                18.125
+              ],
+              [
+                62206,
+                " Cove",
+                18.125
+              ],
+              [
+                8881,
+                " Bay",
+                14.375
+              ],
+              [
+                4634,
+                " North",
+                14.0
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 2,
+            "word": " East"
+          },
+          "natural_split": {
+            "archived": 62206,
+            "competitor_logits": {
+              "6127": 18.0,
+              "62206": 18.25
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "split",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "natural",
+            "token": 62206,
+            "top": [
+              [
+                62206,
+                " Cove",
+                18.25
+              ],
+              [
+                6127,
+                " East",
+                18.0
+              ],
+              [
+                8881,
+                " Bay",
+                14.3125
+              ],
+              [
+                4634,
+                " North",
+                13.9375
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Cove"
+          },
+          "observed": 62206,
+          "patch_replay": {
+            "archived": 62206,
+            "competitor_logits": {
+              "6127": 18.0,
+              "62206": 18.25
+            },
+            "donor_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "mode": "query",
+            "receiver_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+            "stage": "query",
+            "token": 62206,
+            "top": [
+              [
+                62206,
+                " Cove",
+                18.25
+              ],
+              [
+                6127,
+                " East",
+                18.0
+              ],
+              [
+                8881,
+                " Bay",
+                14.3125
+              ],
+              [
+                4634,
+                " North",
+                13.9375
+              ],
+              [
+                33072,
+                " Ridge",
+                13.8125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Cove"
+          },
+          "receiver": [
+            "middle",
+            0,
+            3
+          ],
+          "reference_oracle": 62206,
+          "reference_sha": "9b9008f6a66d9746398c33f0a00b67efed3d8f63b783fce89013a395abd845c7",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 62206,
+          "stage": "query",
+          "unsplit": 6127
+        }
+      ],
+      "recomputed_microbatches": [
+        "natural_split_62_44_000.parquet",
+        "natural_split_62_44_001.parquet",
+        "natural_unsplit_62_44_000.parquet",
+        "natural_unsplit_62_44_001.parquet",
+        "query__62_44_008.parquet"
+      ],
+      "recomputed_observations": {
+        "natural": 96,
+        "query": 32
+      },
+      "replay_disagreements": [],
+      "replay_receipt_sha256": "e82ee03dc5d9784b77a437701465d0ec9081071604df51237c503e8f854f008e",
+      "source_receipt_sha256": "ed89e263767a3f6ea3ed5f6106239e79ea487f9dc458e219b77776ccd57f604b"
+    }
+  },
+  "unexplained": []
+}

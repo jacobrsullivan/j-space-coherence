@@ -25,6 +25,14 @@ def test_paper2_tables_check() -> None:
     assert res.returncode == 0, f"Paper 2 reproduce_tables.py --check failed:\n{res.stdout}\n{res.stderr}"
 
 
+def test_paper3_tables_check() -> None:
+    script = REPO_ROOT / "papers" / "2026_hybrid_cache" / "reproduce_tables.py"
+    if not script.is_file():
+        pytest.skip("Paper 3 package not present on earlier release tags")
+    res = subprocess.run([sys.executable, str(script), "--check"], capture_output=True, text=True, check=False)
+    assert res.returncode == 0, f"Paper 3 reproduce_tables.py --check failed:\n{res.stdout}\n{res.stderr}"
+
+
 def test_all_manifests_schema_and_counts() -> None:
     sys.path.insert(0, str(REPO_ROOT / "data"))
     import fetch_artifacts  # noqa: PLC0415
@@ -32,13 +40,18 @@ def test_all_manifests_schema_and_counts() -> None:
     e0_mfs = fetch_artifacts.select_manifests("e0")
     assert len(e0_mfs) == 10
     has_p2 = (REPO_ROOT / "papers" / "2026_causal_coupling").is_dir()
+    has_p3 = (REPO_ROOT / "papers" / "2026_hybrid_cache").is_dir()
     all_mfs = fetch_artifacts.select_manifests("all")
+    expected_total = 10
     if has_p2:
         p2_mfs = fetch_artifacts.select_manifests("coupling")
         assert len(p2_mfs) == 42
-        assert len(all_mfs) == 52
-    else:
-        assert len(all_mfs) == 10
+        expected_total += 42
+    if has_p3:
+        p3_mfs = fetch_artifacts.select_manifests("hybrid")
+        assert len(p3_mfs) == 8
+        expected_total += 8
+    assert len(all_mfs) == expected_total
 
     for mf in all_mfs:
         assert mf["run_id"]

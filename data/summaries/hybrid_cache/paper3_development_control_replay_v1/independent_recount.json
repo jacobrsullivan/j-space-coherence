@@ -1,0 +1,15 @@
+{
+  "census_sha256": "f66814c77b972f44ffc8fd28ff035cf944f6b8d2cdd307cefd59998cf44ff1be",
+  "development_worlds": 40,
+  "diagnostic_sha256": "7ff76bb17a82aec4501ebaab4578fc210184c84c6a52da11bc67da1d34903eca",
+  "failed_controls": 15,
+  "implementation_sha256": "e9268efe44c8799296fdea6dd569d54395267ed34490416e7fa09bd54f5ea758",
+  "patched_failures_matching_split": 10,
+  "raw_microbatch_rows": {
+    "cache": 192,
+    "natural": 240,
+    "query": 96
+  },
+  "raw_token_differences": 0,
+  "total": 528
+}

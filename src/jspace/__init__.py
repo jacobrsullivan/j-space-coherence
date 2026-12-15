@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-__version__ = "2.0.0"
+__version__ = "3.0.0"
 
 from jspace.constraints import (
     MAX_EXHAUSTIVE_ASSIGNMENTS,
@@ -59,6 +59,13 @@ _LAZY_EXPORTS: dict[str, tuple[str, str]] = {
     "runs_root": ("jspace.paths", "runs_root"),
     "export_serialized_catalog": ("jspace.tasks", "export_serialized_catalog"),
     "load_serialized_catalog": ("jspace.tasks", "load_serialized_catalog"),
+    "VALID_HYBRID_CACHE_MODES": ("jspace.hybrid_cache", "VALID_MODES"),
+    "cache_fingerprint": ("jspace.hybrid_cache", "cache_fingerprint"),
+    "cache_layer_fingerprint": ("jspace.hybrid_cache", "cache_layer_fingerprint"),
+    "compose_hybrid_cache": ("jspace.hybrid_cache", "compose_hybrid_cache"),
+    "extract_single_cache": ("jspace.hybrid_cache", "extract_single_cache"),
+    "load_offloaded_bf16_model": ("jspace.hybrid_cache", "load_offloaded_bf16_model"),
+    "stack_single_caches": ("jspace.hybrid_cache", "stack_single_caches"),
 }
 
 

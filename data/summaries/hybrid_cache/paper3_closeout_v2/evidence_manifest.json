@@ -1,0 +1,35 @@
+{
+  "claim_evidence_sha256": "22b193c6e31170a55907c67dd115ea1303782d730e416ba31f3a7f8300a78ed8",
+  "sources": {
+    "development": {
+      "decision.json": "991b8d2a93423fa75bbc4ba928e53142a6c7a6afaa7c17b86d0c2aaae7979c0e",
+      "donor_error_transfer.csv": "ac8964640c6cc793f41b64bd3b0040e4a9b297cdfaae43776872be8d05b11412",
+      "estimates.csv": "2c4c0f39bc7b0b9991fb3bb970db09e309015dcaf2ac11a1fdf83128f401f3eb",
+      "fidelity.json": "362c4e69a357cf3ab47a2998d01110131375d20f11a8b00a543b693e54d2f458",
+      "fidelity_census.json": "f66814c77b972f44ffc8fd28ff035cf944f6b8d2cdd307cefd59998cf44ff1be",
+      "historical_overlap.json": "e5f7c3a88f10324ea62667842377428f10fb1e9754c36db07f730d21c356e1b5",
+      "independent_replay.json": "0c620dd64c8571a7a8524a316c0247033c79c91386aaaafb99294614292df322",
+      "paper3_closeout_v2_development.json": "59a9f78b5fe2882e166c3d5b9e54d058320916d0bf6219b9e4bbe16234ded149"
+    },
+    "locked": {
+      "decision.json": "9224a21b9360bd1013e257111ca70cb1f68d4e538eca305ae652ca5b232b0533",
+      "donor_error_transfer.csv": "0dc09f4ca47cc0439257d55fccd6b5092103d588651d134b4cff98566e805ac6",
+      "estimates.csv": "6863a7ea334476cc57bf4c3ced5a2d8c1cf61a67198793b6fe17a23a47e4a9a7",
+      "fidelity.json": "12fa8543d88863fdd096fd278c40eb59e8b34576fa3dcb406ab4f75aae8315df",
+      "fidelity_census.json": "0fef040e4a519085a3b95ccf33da2ce24d52b9279c8b76357a384581e5841b52",
+      "historical_overlap.json": "1a76498fd83c8351f2eadfb9d4b97d5bc14d613785e8ae0d2c0d1097fe5dae69",
+      "independent_replay.json": "ded9855a9390bfb29b343f491a21ce971400c27e2811aa609cd792057c92dc75",
+      "paper3_closeout_v2_locked.json": "b36867693cfe6bdfb4877c24807f7db99c53243246670e518b05e839bcadd400"
+    },
+    "ood": {
+      "decision.json": "b4771be6ba16f38bf396194c8f524e68c70e4a4875d39af98cb2e665896fd986",
+      "donor_error_transfer.csv": "807d901fa40ff532b01ceff39fd272ccd7bbbeceb6edd8e0517a0579cceb34a4",
+      "estimates.csv": "999a63f59a4f29b42f49b37e6540b927c35ce816a37cab9552f59214a1b067b2",
+      "fidelity.json": "a787a08cd5ffb6ad07b285db40f408e0312ad35de6b613e8f327d1034115d5f0",
+      "fidelity_census.json": "8d7f7dfad876c9ac76aa9aa903fc911e3b850333cee42b673ff006bd0d871b60",
+      "historical_overlap.json": "8c7d912c8ec0667fa7809e90c7dbf819b74c2c1787083e3606b5d80b04c093a5",
+      "independent_replay.json": "93db420354d49320f839c11c675fc22880c72bf865f0a286d9424af5db035737",
+      "paper3_closeout_v2_ood.json": "3c1b2915465c6f2e56af9f81e188f2cf5d89145dac22ce3a29ecce9bf7a5a241"
+    }
+  }
+}

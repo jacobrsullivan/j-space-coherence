@@ -1,4 +1,4 @@
-"""Download and SHA-256-verify off-repo Parquet/NPZ/NPY bundles for Paper 1 and Paper 2."""
+"""Download and SHA-256-verify off-repo Parquet/NPZ/NPY/Safetensors bundles for Papers 1, 2, and 3."""
 
 from __future__ import annotations
 
@@ -17,7 +17,8 @@ DEFAULT_HF_REPO = "jacobrsullivan/j-space-coherence-artifacts"
 PAPER_MAP = {
     "e0": {"2026_e0_qualification"},
     "coupling": {"2026_causal_coupling"},
-    "all": {"2026_e0_qualification", "2026_causal_coupling"},
+    "hybrid": {"2026_hybrid_cache"},
+    "all": {"2026_e0_qualification", "2026_causal_coupling", "2026_hybrid_cache"},
 }
 
 
@@ -96,7 +97,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--paper",
-        choices=("e0", "coupling", "all"),
+        choices=("e0", "coupling", "hybrid", "all"),
         default="all",
         help="Which paper's artifact bundles to fetch/verify.",
     )

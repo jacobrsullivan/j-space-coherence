@@ -1,0 +1,17 @@
+study: paper3_closeout_v2
+model:
+  repo_id: Qwen/Qwen3.6-27B
+  revision: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  dtype: bfloat16
+development_key: paper3-development-20261211
+holdout_seed_custody: REDACTED_PRIVATE_CSPRNG_VAULT
+bootstrap_seed: 20261210
+groups:
+  development: 40
+  locked: 16
+  ood: 24
+domains: [table, prose, code, math]
+mid_late_layers: [19, 23, 27, 31, 35, 39, 43, 47, 51, 55, 59, 63]
+kv_heads: [0, 1, 2, 3]
+query_window_tokens: 18
+batch: 32

@@ -1,0 +1,7 @@
+split,hop,distinct_pairs,donor_word_pct,physical_row_pct,bridge_reuse_pct,receiver_pct,word_minus_row_pp,clean_word_minus_row_pp,sensitivity_bounds_pp,donor_error_copy
+development,first,151 (139),96.6,0.0,0.0,0.0,"96.6 [91.7, 100.0]",97.5,"[82.5, 97.5]",5/5
+development,middle,151 (140),96.5,0.0,0.0,0.0,"96.5 [91.1, 100.0]",98.8,"[81.5, 96.5]",5/5
+locked,first,58 (45),91.9,0.0,0.0,0.0,"91.9 [80.6, 100.0]",100.0,"[79.4, 91.9]",6/7
+locked,middle,58 (47),91.9,0.0,0.0,0.0,"91.9 [78.8, 100.0]",100.0,"[79.4, 91.9]",6/7
+ood,first,98 (53),74.4,0.0,0.0,0.0,"74.4 [58.4, 88.1]",100.0,"[49.4, 74.4]",26/26
+ood,middle,98 (59),79.7,2.2,0.0,0.0,"77.5 [59.4, 92.5]",98.3,"[52.5, 77.5]",22/22

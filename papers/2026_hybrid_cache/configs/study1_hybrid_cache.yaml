@@ -1,0 +1,10 @@
+study: s1_hybrid_cache_mediation_20261208
+model:
+  repo_id: Qwen/Qwen3.6-27B
+  revision: 1cda14dd71a3f47115850eb790f416f165da1cb5
+  dtype: bfloat16
+panel_source: data/summaries/hybrid_cache/s1_position_controlled_future_maps_20261207/panel.json.gz
+worlds: 8
+continuations: 3456
+modes: [self, whole, linear_only, attention_only, attention_tables_only, attention_clue_only]
+bootstrap_draws: 10000

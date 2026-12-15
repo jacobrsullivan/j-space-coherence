@@ -1,0 +1,5 @@
+study,observations,contrast,hop1_result,hop2_result,clean_or_paired_detail
+s1_hybrid_cache_mediation,3456,16-KV attention_only vs 48-block linear_only,46/64 vs 0/64,54/64 vs 0/64,Hop 1 whole=54/64 (+8 paired rescues; 11/64 linear perturbations); Hop 2 clean 52/52
+s1_attention_bands,5120,Early 4 KV (3..15) vs Mid+Late 12 KV (19..63) vs All 16 KV,E=0/64; ML=46/64; EML=46/64,E=0/64; ML=55/64; EML=54/64,"Single-band M=14/64 (H1), 33/64 (H2); L=11/64 (H1), 1/64 (H2)"
+s1_suffix_transfer,10432,12-block ML suffix o_proj: 18-tok query vs 48-tok table window,query=53/64 vs table=19/64,query=54/64 vs table=50/64,"Query clean: 44/44 (H1), 48/48 (H2)"
+s1_crossed_query_maps,1728,Crossed maps (56 distinct pairs): bridge reuse vs donor-map oracle,reuse=0/56 vs donor_map=47/56,reuse=0/56 vs donor_map=47/56,"Clean donor_map: 40/40 (H1), 42/42 (H2); actual donor copied: 56/56 & 56/56"

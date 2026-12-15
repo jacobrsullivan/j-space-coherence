@@ -1,0 +1,934 @@
+{
+  "failed_controls": 6,
+  "raw": "$JSPACE_DATA_DIR/runs/paper3_closeout_v2_ood/control_replays/20261214T163132Z",
+  "rows": 224,
+  "tasks": {
+    "006_prose": {
+      "failed_controls": [
+        {
+          "control": "donor_replay",
+          "domain": "prose",
+          "donor": [
+            "middle_unused",
+            0,
+            1
+          ],
+          "group": 6,
+          "natural_full": {
+            "archived": 9214,
+            "competitor_logits": {
+              "73339": 16.625,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "unsplit",
+            "receiver_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "stage": "natural",
+            "token": 9214,
+            "top": [
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                73339,
+                " Reef",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.3125
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.4375
+              ]
+            ],
+            "top_ties": 2,
+            "word": " Arch"
+          },
+          "natural_split": {
+            "archived": 73339,
+            "competitor_logits": {
+              "73339": 16.75,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "split",
+            "receiver_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "stage": "natural",
+            "token": 73339,
+            "top": [
+              [
+                73339,
+                " Reef",
+                16.75
+              ],
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.25
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.375
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Reef"
+          },
+          "observed": 73339,
+          "patch_replay": {
+            "archived": 73339,
+            "competitor_logits": {
+              "73339": 16.75,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "whole",
+            "receiver_sha": "e0633ec963bb2fc0695144f0d0f4364adda973661377d1407ab6b3812af3b8ca",
+            "stage": "cache",
+            "token": 73339,
+            "top": [
+              [
+                73339,
+                " Reef",
+                16.75
+              ],
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.25
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.375
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Reef"
+          },
+          "receiver": [
+            "middle",
+            0,
+            1
+          ],
+          "reference_oracle": 73339,
+          "reference_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 73339,
+          "stage": "cache",
+          "unsplit": 9214
+        },
+        {
+          "control": "split",
+          "domain": "prose",
+          "donor": [
+            "middle_unused",
+            0,
+            1
+          ],
+          "group": 6,
+          "natural_full": {
+            "archived": 9214,
+            "competitor_logits": {
+              "73339": 16.625,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "unsplit",
+            "receiver_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "stage": "natural",
+            "token": 9214,
+            "top": [
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                73339,
+                " Reef",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.3125
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.4375
+              ]
+            ],
+            "top_ties": 2,
+            "word": " Arch"
+          },
+          "natural_split": {
+            "archived": 73339,
+            "competitor_logits": {
+              "73339": 16.75,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "split",
+            "receiver_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "stage": "natural",
+            "token": 73339,
+            "top": [
+              [
+                73339,
+                " Reef",
+                16.75
+              ],
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.25
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.375
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Reef"
+          },
+          "observed": 73339,
+          "patch_replay": {
+            "archived": 73339,
+            "competitor_logits": {
+              "73339": 16.75,
+              "9214": 16.625
+            },
+            "donor_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "mode": "split",
+            "receiver_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+            "stage": "natural",
+            "token": 73339,
+            "top": [
+              [
+                73339,
+                " Reef",
+                16.75
+              ],
+              [
+                9214,
+                " Arch",
+                16.625
+              ],
+              [
+                2972,
+                " **",
+                15.25
+              ],
+              [
+                46257,
+                " Cliff",
+                14.6875
+              ],
+              [
+                248046,
+                "<|im_end|>",
+                14.375
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Reef"
+          },
+          "receiver": [
+            "middle_unused",
+            0,
+            1
+          ],
+          "reference_oracle": 73339,
+          "reference_sha": "39f920daed3d6d41a8e4138192b925355d7778d65d02040b04d06c497d50b690",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 73339,
+          "stage": "natural",
+          "unsplit": 9214
+        }
+      ],
+      "recomputed_microbatches": [
+        "cache__43_27_001.parquet",
+        "natural_split_43_27_000.parquet",
+        "natural_unsplit_43_27_000.parquet"
+      ],
+      "recomputed_observations": {
+        "cache": 16,
+        "natural": 24
+      },
+      "replay_disagreements": [],
+      "replay_receipt_sha256": "812d347f52dde08f6f9793fa8c90eadc3dead511f34bee7f2442652e3c30013f",
+      "source_receipt_sha256": "ee2eb3505a00fca2bf895f8e4f2bda95612d6f266e2e0ed1d2a9d7806fc6ef34"
+    },
+    "008_math": {
+      "failed_controls": [
+        {
+          "control": "donor_replay",
+          "domain": "math",
+          "donor": [
+            "first_unused",
+            0,
+            0
+          ],
+          "group": 8,
+          "natural_full": {
+            "archived": 18,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.625
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "unsplit",
+            "receiver_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "stage": "natural",
+            "token": 18,
+            "top": [
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                19,
+                "4",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.125
+              ],
+              [
+                16,
+                "1",
+                18.5
+              ],
+              [
+                17,
+                "2",
+                18.375
+              ]
+            ],
+            "top_ties": 2,
+            "word": "3"
+          },
+          "natural_split": {
+            "archived": 19,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.75
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "split",
+            "receiver_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "stage": "natural",
+            "token": 19,
+            "top": [
+              [
+                19,
+                "4",
+                21.75
+              ],
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.375
+              ],
+              [
+                16,
+                "1",
+                18.625
+              ],
+              [
+                17,
+                "2",
+                18.5
+              ]
+            ],
+            "top_ties": 1,
+            "word": "4"
+          },
+          "observed": 19,
+          "patch_replay": {
+            "archived": 19,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.75
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "whole",
+            "receiver_sha": "e198feae3fa94066bf27221cb31fbe11c6a6c83d05a9f14178d3a70162c1613f",
+            "stage": "cache",
+            "token": 19,
+            "top": [
+              [
+                19,
+                "4",
+                21.75
+              ],
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.375
+              ],
+              [
+                16,
+                "1",
+                18.625
+              ],
+              [
+                17,
+                "2",
+                18.5
+              ]
+            ],
+            "top_ties": 1,
+            "word": "4"
+          },
+          "receiver": [
+            "first",
+            0,
+            0
+          ],
+          "reference_oracle": 19,
+          "reference_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 19,
+          "stage": "cache",
+          "unsplit": 18
+        },
+        {
+          "control": "split",
+          "domain": "math",
+          "donor": [
+            "first_unused",
+            0,
+            0
+          ],
+          "group": 8,
+          "natural_full": {
+            "archived": 18,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.625
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "unsplit",
+            "receiver_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "stage": "natural",
+            "token": 18,
+            "top": [
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                19,
+                "4",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.125
+              ],
+              [
+                16,
+                "1",
+                18.5
+              ],
+              [
+                17,
+                "2",
+                18.375
+              ]
+            ],
+            "top_ties": 2,
+            "word": "3"
+          },
+          "natural_split": {
+            "archived": 19,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.75
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "split",
+            "receiver_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "stage": "natural",
+            "token": 19,
+            "top": [
+              [
+                19,
+                "4",
+                21.75
+              ],
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.375
+              ],
+              [
+                16,
+                "1",
+                18.625
+              ],
+              [
+                17,
+                "2",
+                18.5
+              ]
+            ],
+            "top_ties": 1,
+            "word": "4"
+          },
+          "observed": 19,
+          "patch_replay": {
+            "archived": 19,
+            "competitor_logits": {
+              "18": 21.625,
+              "19": 21.75
+            },
+            "donor_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "mode": "split",
+            "receiver_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+            "stage": "natural",
+            "token": 19,
+            "top": [
+              [
+                19,
+                "4",
+                21.75
+              ],
+              [
+                18,
+                "3",
+                21.625
+              ],
+              [
+                20,
+                "5",
+                19.375
+              ],
+              [
+                16,
+                "1",
+                18.625
+              ],
+              [
+                17,
+                "2",
+                18.5
+              ]
+            ],
+            "top_ties": 1,
+            "word": "4"
+          },
+          "receiver": [
+            "first_unused",
+            0,
+            0
+          ],
+          "reference_oracle": 19,
+          "reference_sha": "4240fa8b1f2475ffed841f9e143d98b93743d28997e522c6f03ef5bc626b058b",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 19,
+          "stage": "natural",
+          "unsplit": 18
+        }
+      ],
+      "recomputed_microbatches": [
+        "cache__28_11_000.parquet",
+        "natural_split_28_11_000.parquet",
+        "natural_unsplit_28_11_000.parquet"
+      ],
+      "recomputed_observations": {
+        "cache": 32,
+        "natural": 24
+      },
+      "replay_disagreements": [],
+      "replay_receipt_sha256": "e608ce66d9322a99ced19744765b7c4b9f3cf703af23d82ce4ee07e58b7433d6",
+      "source_receipt_sha256": "b23ad07ca3ce6df0e3004ec8be33dd56f16f4fa32b90e042d40814ef71dade76"
+    },
+    "017_table": {
+      "failed_controls": [
+        {
+          "control": "split",
+          "domain": "table",
+          "donor": [
+            "middle",
+            2,
+            1
+          ],
+          "group": 17,
+          "natural_full": {
+            "archived": 6127,
+            "competitor_logits": {
+              "38634": 16.375,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "unsplit",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "natural",
+            "token": 6127,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.375
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.1875
+              ]
+            ],
+            "top_ties": 2,
+            "word": " East"
+          },
+          "natural_split": {
+            "archived": 38634,
+            "competitor_logits": {
+              "38634": 16.5,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "split",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "natural",
+            "token": 38634,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.5
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Glen"
+          },
+          "observed": 38634,
+          "patch_replay": {
+            "archived": 38634,
+            "competitor_logits": {
+              "38634": 16.5,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "split",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "natural",
+            "token": 38634,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.5
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Glen"
+          },
+          "receiver": [
+            "middle",
+            2,
+            1
+          ],
+          "reference_oracle": 38634,
+          "reference_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 38634,
+          "stage": "natural",
+          "unsplit": 6127
+        },
+        {
+          "control": "self",
+          "domain": "table",
+          "donor": [
+            "middle",
+            2,
+            1
+          ],
+          "group": 17,
+          "natural_full": {
+            "archived": 6127,
+            "competitor_logits": {
+              "38634": 16.375,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "unsplit",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "natural",
+            "token": 6127,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.375
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.1875
+              ]
+            ],
+            "top_ties": 2,
+            "word": " East"
+          },
+          "natural_split": {
+            "archived": 38634,
+            "competitor_logits": {
+              "38634": 16.5,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "split",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "natural",
+            "token": 38634,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.5
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Glen"
+          },
+          "observed": 38634,
+          "patch_replay": {
+            "archived": 38634,
+            "competitor_logits": {
+              "38634": 16.5,
+              "6127": 16.375
+            },
+            "donor_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "mode": "query",
+            "receiver_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+            "stage": "query",
+            "token": 38634,
+            "top": [
+              [
+                38634,
+                " Glen",
+                16.5
+              ],
+              [
+                6127,
+                " East",
+                16.375
+              ],
+              [
+                13608,
+                " Ford",
+                16.125
+              ],
+              [
+                41738,
+                " Peak",
+                15.625
+              ],
+              [
+                4171,
+                " West",
+                15.125
+              ]
+            ],
+            "top_ties": 1,
+            "word": " Glen"
+          },
+          "receiver": [
+            "middle",
+            2,
+            1
+          ],
+          "reference_oracle": 38634,
+          "reference_sha": "cca38bcf415817eec6e909980db8eb180536564c76cfe0200c9154f8f6caf2f1",
+          "replay_matches_split": true,
+          "replay_matches_unsplit": false,
+          "split": 38634,
+          "stage": "query",
+          "unsplit": 6127
+        }
+      ],
+      "recomputed_microbatches": [
+        "natural_split_62_44_000.parquet",
+        "natural_split_62_44_001.parquet",
+        "natural_unsplit_62_44_000.parquet",
+        "natural_unsplit_62_44_001.parquet",
+        "query__62_44_009.parquet"
+      ],
+      "recomputed_observations": {
+        "natural": 96,
+        "query": 32
+      },
+      "replay_disagreements": [],
+      "replay_receipt_sha256": "839f89c984137144e64d6a8b6f3bde25d2f2a165bd08b3a263e0ec7d33de8362",
+      "source_receipt_sha256": "f7c75fed7d3f1d58b6ded18a0b92ca2c24695867522f1e9cc215b87f455290b0"
+    }
+  },
+  "unexplained": []
+}

@@ -1,0 +1,39 @@
+{
+  "decisions": {
+    "domain_code": "insufficient_fidelity_or_clean_coverage",
+    "domain_math": "insufficient_fidelity_or_clean_coverage",
+    "domain_prose": "insufficient_fidelity_or_clean_coverage",
+    "kv_first_all_minus_empty": false,
+    "kv_first_drop_0": false,
+    "kv_first_drop_1": false,
+    "kv_first_drop_2": false,
+    "kv_first_drop_3": false,
+    "kv_middle_all_minus_empty": false,
+    "kv_middle_drop_0": false,
+    "kv_middle_drop_1": false,
+    "kv_middle_drop_2": false,
+    "kv_middle_drop_3": false,
+    "query_bridge": {
+      "both": false,
+      "first": false,
+      "middle": false
+    },
+    "query_receiver": {
+      "both": false,
+      "first": false,
+      "middle": false
+    },
+    "query_row": {
+      "both": false,
+      "first": false,
+      "middle": false
+    },
+    "query_word": {
+      "both": false,
+      "first": false,
+      "middle": false
+    }
+  },
+  "pass_fidelity": false,
+  "worlds": 24
+}

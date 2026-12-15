@@ -1,0 +1,2294 @@
+{
+  "004_table": {
+    "failed_controls": [
+      {
+        "control": "split",
+        "domain": "table",
+        "donor": [
+          "first",
+          0,
+          1
+        ],
+        "group": 4,
+        "natural_full": {
+          "archived": 8881,
+          "competitor_logits": {
+            "33072": 18.875,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "unsplit",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "natural",
+          "token": 8881,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              18.875
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.25
+            ],
+            [
+              42033,
+              " Maple",
+              12.875
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Bay"
+        },
+        "natural_split": {
+          "archived": 33072,
+          "competitor_logits": {
+            "33072": 19.0,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "split",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "natural",
+          "token": 33072,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              19.0
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.3125
+            ],
+            [
+              42033,
+              " Maple",
+              12.75
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Ridge"
+        },
+        "observed": 33072,
+        "patch_replay": {
+          "archived": 33072,
+          "competitor_logits": {
+            "33072": 19.0,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "split",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "natural",
+          "token": 33072,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              19.0
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.3125
+            ],
+            [
+              42033,
+              " Maple",
+              12.75
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Ridge"
+        },
+        "receiver": [
+          "first",
+          0,
+          1
+        ],
+        "reference_oracle": 8881,
+        "reference_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 33072,
+        "stage": "natural",
+        "unsplit": 8881
+      },
+      {
+        "control": "self",
+        "domain": "table",
+        "donor": [
+          "first",
+          0,
+          1
+        ],
+        "group": 4,
+        "natural_full": {
+          "archived": 8881,
+          "competitor_logits": {
+            "33072": 18.875,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "unsplit",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "natural",
+          "token": 8881,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              18.875
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.25
+            ],
+            [
+              42033,
+              " Maple",
+              12.875
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Bay"
+        },
+        "natural_split": {
+          "archived": 33072,
+          "competitor_logits": {
+            "33072": 19.0,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "split",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "natural",
+          "token": 33072,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              19.0
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.3125
+            ],
+            [
+              42033,
+              " Maple",
+              12.75
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Ridge"
+        },
+        "observed": 33072,
+        "patch_replay": {
+          "archived": 33072,
+          "competitor_logits": {
+            "33072": 19.0,
+            "8881": 18.875
+          },
+          "donor_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "mode": "query",
+          "receiver_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+          "stage": "query",
+          "token": 33072,
+          "top": [
+            [
+              33072,
+              " Ridge",
+              19.0
+            ],
+            [
+              8881,
+              " Bay",
+              18.875
+            ],
+            [
+              51059,
+              " Flint",
+              15.3125
+            ],
+            [
+              2972,
+              " **",
+              13.3125
+            ],
+            [
+              42033,
+              " Maple",
+              12.75
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Ridge"
+        },
+        "receiver": [
+          "first",
+          0,
+          1
+        ],
+        "reference_oracle": 8881,
+        "reference_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 33072,
+        "stage": "query",
+        "unsplit": 8881
+      }
+    ],
+    "recomputed_microbatches": [
+      "natural_split_62_44_000.parquet",
+      "natural_split_62_44_001.parquet",
+      "natural_unsplit_62_44_000.parquet",
+      "natural_unsplit_62_44_001.parquet",
+      "query__62_44_004.parquet"
+    ],
+    "recomputed_observations": {
+      "natural": 96,
+      "query": 32
+    },
+    "replay_disagreements": [],
+    "replay_receipt_sha256": "e3279f0e1d905c2fc770722ce513977685293e357c8ccce7551f0c324bcc5165",
+    "source_receipt_sha256": "2891fc1550ac895660f7464482748b88c5ca3ad51f43a8f89b28ba7f2f864cef"
+  },
+  "017_math": {
+    "failed_controls": [
+      {
+        "control": "donor_replay",
+        "domain": "math",
+        "donor": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "group": 17,
+        "natural_full": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "unsplit",
+          "receiver_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "stage": "natural",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.25
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              17,
+              "2",
+              16.5
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "natural_split": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.5
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "split",
+          "receiver_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "stage": "natural",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.125
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              21,
+              "6",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": "4"
+        },
+        "observed": 19,
+        "patch_replay": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.5
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "whole",
+          "receiver_sha": "2ee6b78bb39b28a6f1b1ff654f7b88cbb5544d8c09ec46519a85c6d1b69511aa",
+          "stage": "cache",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.125
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              21,
+              "6",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": "4"
+        },
+        "receiver": [
+          "middle",
+          0,
+          1
+        ],
+        "reference_oracle": 19,
+        "reference_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 19,
+        "stage": "cache",
+        "unsplit": 20
+      },
+      {
+        "control": "split",
+        "domain": "math",
+        "donor": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "group": 17,
+        "natural_full": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "unsplit",
+          "receiver_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "stage": "natural",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.25
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              17,
+              "2",
+              16.5
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "natural_split": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.5
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "split",
+          "receiver_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "stage": "natural",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.125
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              21,
+              "6",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": "4"
+        },
+        "observed": 19,
+        "patch_replay": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.5
+          },
+          "donor_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "mode": "split",
+          "receiver_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+          "stage": "natural",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.125
+            ],
+            [
+              16,
+              "1",
+              16.625
+            ],
+            [
+              21,
+              "6",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": "4"
+        },
+        "receiver": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "reference_oracle": 19,
+        "reference_sha": "068584b8eb743cc22f19378f75b9e279c1dcdf7c798120b7f04c6f5c815fc14d",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 19,
+        "stage": "natural",
+        "unsplit": 20
+      }
+    ],
+    "recomputed_microbatches": [
+      "cache__27_10_001.parquet",
+      "natural_split_27_10_000.parquet",
+      "natural_unsplit_27_10_000.parquet"
+    ],
+    "recomputed_observations": {
+      "cache": 16,
+      "natural": 24
+    },
+    "replay_disagreements": [],
+    "replay_receipt_sha256": "35bd64b0818a17629d6c1f3da0515eddf27c8a325adb7c3cbe042a166f45bb1b",
+    "source_receipt_sha256": "1ba8c0d62ef8dbbcfb131bea5aa56ee2e6cdcb9c3429fe5158131206fc08723f"
+  },
+  "027_math": {
+    "failed_controls": [
+      {
+        "control": "donor_replay",
+        "domain": "math",
+        "donor": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.625,
+            "20": 20.5
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "unsplit",
+          "receiver_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "stage": "natural",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.625
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.0
+            ],
+            [
+              17,
+              "2",
+              16.875
+            ]
+          ],
+          "top_ties": 1,
+          "word": "4"
+        },
+        "natural_split": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "split",
+          "receiver_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "stage": "natural",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.125
+            ],
+            [
+              17,
+              "2",
+              17.0
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "observed": 20,
+        "patch_replay": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "whole",
+          "receiver_sha": "1e7cb65cb15244f744ce1b6275fcd23a26b0ebc53b4d7d748b1345441592b7ef",
+          "stage": "cache",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.125
+            ],
+            [
+              17,
+              "2",
+              17.0
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "receiver": [
+          "middle",
+          0,
+          1
+        ],
+        "reference_oracle": 19,
+        "reference_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 20,
+        "stage": "cache",
+        "unsplit": 19
+      },
+      {
+        "control": "split",
+        "domain": "math",
+        "donor": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 19,
+          "competitor_logits": {
+            "19": 20.625,
+            "20": 20.5
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "unsplit",
+          "receiver_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "stage": "natural",
+          "token": 19,
+          "top": [
+            [
+              19,
+              "4",
+              20.625
+            ],
+            [
+              20,
+              "5",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.0
+            ],
+            [
+              17,
+              "2",
+              16.875
+            ]
+          ],
+          "top_ties": 1,
+          "word": "4"
+        },
+        "natural_split": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "split",
+          "receiver_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "stage": "natural",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.125
+            ],
+            [
+              17,
+              "2",
+              17.0
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "observed": 20,
+        "patch_replay": {
+          "archived": 20,
+          "competitor_logits": {
+            "19": 20.5,
+            "20": 20.625
+          },
+          "donor_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "mode": "split",
+          "receiver_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+          "stage": "natural",
+          "token": 20,
+          "top": [
+            [
+              20,
+              "5",
+              20.625
+            ],
+            [
+              19,
+              "4",
+              20.5
+            ],
+            [
+              18,
+              "3",
+              17.875
+            ],
+            [
+              16,
+              "1",
+              17.125
+            ],
+            [
+              17,
+              "2",
+              17.0
+            ]
+          ],
+          "top_ties": 1,
+          "word": "5"
+        },
+        "receiver": [
+          "middle_unused",
+          0,
+          1
+        ],
+        "reference_oracle": 19,
+        "reference_sha": "abd2905841d21c81fa476f20381ec10b1b7a5228254041acef91b1f8907ec4d0",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 20,
+        "stage": "natural",
+        "unsplit": 19
+      }
+    ],
+    "recomputed_microbatches": [
+      "cache__27_10_001.parquet",
+      "natural_split_27_10_000.parquet",
+      "natural_unsplit_27_10_000.parquet"
+    ],
+    "recomputed_observations": {
+      "cache": 16,
+      "natural": 24
+    },
+    "replay_disagreements": [],
+    "replay_receipt_sha256": "c64195954ede5dc6be6271dd5b68dd5fa16ccda75556e5b31a540241e491196f",
+    "source_receipt_sha256": "580d6587f79a9340dda988b85947336ac933efed5f6d2d4f8d7ad0a08c74fcb5"
+  },
+  "027_table": {
+    "failed_controls": [
+      {
+        "control": "donor_replay",
+        "domain": "table",
+        "donor": [
+          "middle",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 27680,
+          "competitor_logits": {
+            "27680": 18.75,
+            "30369": 18.75,
+            "4171": 17.625
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "unsplit",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 27680,
+          "top": [
+            [
+              27680,
+              " Cape",
+              18.75
+            ],
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              4171,
+              " West",
+              17.625
+            ],
+            [
+              38634,
+              " Glen",
+              15.9375
+            ],
+            [
+              8881,
+              " Bay",
+              15.625
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Cape"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "split",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "whole",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "cache",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "base",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "cache",
+        "unsplit": 27680
+      },
+      {
+        "control": "self",
+        "domain": "table",
+        "donor": [
+          "base",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 4171,
+          "competitor_logits": {
+            "27680": 16.5,
+            "30369": 18.375,
+            "4171": 18.375
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "unsplit",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 4171,
+          "top": [
+            [
+              4171,
+              " West",
+              18.375
+            ],
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": " West"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "self",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "cache",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "base",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "cache",
+        "unsplit": 4171
+      },
+      {
+        "control": "donor_replay",
+        "domain": "table",
+        "donor": [
+          "base",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 4171,
+          "competitor_logits": {
+            "27680": 16.5,
+            "30369": 18.375,
+            "4171": 18.375
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "unsplit",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 4171,
+          "top": [
+            [
+              4171,
+              " West",
+              18.375
+            ],
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": " West"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "whole",
+          "receiver_sha": "e71dde0363684c7ebd7f3eafda1dd7e72f59c8f243a3b6a9ef25b9e01c9acbb0",
+          "stage": "cache",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "first",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "cache",
+        "unsplit": 4171
+      },
+      {
+        "control": "donor_replay",
+        "domain": "table",
+        "donor": [
+          "base",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 4171,
+          "competitor_logits": {
+            "27680": 16.5,
+            "30369": 18.375,
+            "4171": 18.375
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "unsplit",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 4171,
+          "top": [
+            [
+              4171,
+              " West",
+              18.375
+            ],
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": " West"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "whole",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "cache",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "middle",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "cache",
+        "unsplit": 4171
+      },
+      {
+        "control": "self",
+        "domain": "table",
+        "donor": [
+          "middle",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 27680,
+          "competitor_logits": {
+            "27680": 18.75,
+            "30369": 18.75,
+            "4171": 17.625
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "unsplit",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 27680,
+          "top": [
+            [
+              27680,
+              " Cape",
+              18.75
+            ],
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              4171,
+              " West",
+              17.625
+            ],
+            [
+              38634,
+              " Glen",
+              15.9375
+            ],
+            [
+              8881,
+              " Bay",
+              15.625
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Cape"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "split",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "self",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "cache",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "middle",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "cache",
+        "unsplit": 27680
+      },
+      {
+        "control": "split",
+        "domain": "table",
+        "donor": [
+          "base",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 4171,
+          "competitor_logits": {
+            "27680": 16.5,
+            "30369": 18.375,
+            "4171": 18.375
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "unsplit",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 4171,
+          "top": [
+            [
+              4171,
+              " West",
+              18.375
+            ],
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": " West"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "base",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "natural",
+        "unsplit": 4171
+      },
+      {
+        "control": "split",
+        "domain": "table",
+        "donor": [
+          "middle",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 27680,
+          "competitor_logits": {
+            "27680": 18.75,
+            "30369": 18.75,
+            "4171": 17.625
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "unsplit",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 27680,
+          "top": [
+            [
+              27680,
+              " Cape",
+              18.75
+            ],
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              4171,
+              " West",
+              17.625
+            ],
+            [
+              38634,
+              " Glen",
+              15.9375
+            ],
+            [
+              8881,
+              " Bay",
+              15.625
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Cape"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "split",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "split",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "middle",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "natural",
+        "unsplit": 27680
+      },
+      {
+        "control": "self",
+        "domain": "table",
+        "donor": [
+          "base",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 4171,
+          "competitor_logits": {
+            "27680": 16.5,
+            "30369": 18.375,
+            "4171": 18.375
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "unsplit",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 4171,
+          "top": [
+            [
+              4171,
+              " West",
+              18.375
+            ],
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.5
+            ]
+          ],
+          "top_ties": 2,
+          "word": " West"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "split",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 16.375,
+            "30369": 18.375,
+            "4171": 18.25
+          },
+          "donor_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "mode": "query",
+          "receiver_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+          "stage": "query",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.375
+            ],
+            [
+              4171,
+              " West",
+              18.25
+            ],
+            [
+              8881,
+              " Bay",
+              16.625
+            ],
+            [
+              38634,
+              " Glen",
+              16.5
+            ],
+            [
+              27680,
+              " Cape",
+              16.375
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "base",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "55d042af23f1b413dc42101a175aec92c50325bf84db4722bd9b79511340604e",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "query",
+        "unsplit": 4171
+      },
+      {
+        "control": "self",
+        "domain": "table",
+        "donor": [
+          "middle",
+          2,
+          0
+        ],
+        "group": 27,
+        "natural_full": {
+          "archived": 27680,
+          "competitor_logits": {
+            "27680": 18.75,
+            "30369": 18.75,
+            "4171": 17.625
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "unsplit",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 27680,
+          "top": [
+            [
+              27680,
+              " Cape",
+              18.75
+            ],
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              4171,
+              " West",
+              17.625
+            ],
+            [
+              38634,
+              " Glen",
+              15.9375
+            ],
+            [
+              8881,
+              " Bay",
+              15.625
+            ]
+          ],
+          "top_ties": 2,
+          "word": " Cape"
+        },
+        "natural_split": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "split",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "natural",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "observed": 30369,
+        "patch_replay": {
+          "archived": 30369,
+          "competitor_logits": {
+            "27680": 18.625,
+            "30369": 18.75,
+            "4171": 17.5
+          },
+          "donor_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "mode": "query",
+          "receiver_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+          "stage": "query",
+          "token": 30369,
+          "top": [
+            [
+              30369,
+              " Clay",
+              18.75
+            ],
+            [
+              27680,
+              " Cape",
+              18.625
+            ],
+            [
+              4171,
+              " West",
+              17.5
+            ],
+            [
+              38634,
+              " Glen",
+              16.0
+            ],
+            [
+              8881,
+              " Bay",
+              15.6875
+            ]
+          ],
+          "top_ties": 1,
+          "word": " Clay"
+        },
+        "receiver": [
+          "middle",
+          2,
+          0
+        ],
+        "reference_oracle": 4171,
+        "reference_sha": "d07790244a80f097c4e23efd5665463d220bf432f60a1da80ef531576b4cb1a9",
+        "replay_matches_split": true,
+        "replay_matches_unsplit": false,
+        "split": 30369,
+        "stage": "query",
+        "unsplit": 27680
+      }
+    ],
+    "recomputed_microbatches": [
+      "cache__62_44_007.parquet",
+      "cache__62_44_009.parquet",
+      "cache__62_44_017.parquet",
+      "cache__62_44_026.parquet",
+      "cache__62_44_028.parquet",
+      "natural_split_62_44_000.parquet",
+      "natural_split_62_44_001.parquet",
+      "natural_unsplit_62_44_000.parquet",
+      "natural_unsplit_62_44_001.parquet",
+      "query__62_44_002.parquet",
+      "query__62_44_008.parquet"
+    ],
+    "recomputed_observations": {
+      "cache": 160,
+      "natural": 96,
+      "query": 64
+    },
+    "replay_disagreements": [],
+    "replay_receipt_sha256": "db931339125053c16b71c25acd5b9f0835ce8a1840cd78a323b0001afa695504",
+    "source_receipt_sha256": "7230dd5a9b7d6be2f768d327fefe70f45db010023235541b16633d0f370aaa2d"
+  }
+}

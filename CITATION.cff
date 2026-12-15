@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "J-Space Coherence: Role-Bound Workspace Readouts, Input-Site Causal Recombination, and Probe Confounds in Multi-Hop Reasoning"
-message: "If you use this software, datasets, or manuscripts, please cite the repository and corresponding paper(s)."
+message: "If you use this software, catalogs, or reproduction packages, please cite the relevant release below."
+title: "j-space-coherence: Mechanistic Interpretability, LP Compatibility Bounds, and Hybrid-Cache Causal Mediation in Multi-Hop Reasoning"
 type: software
 authors:
   - given-names: Jacob
@@ -9,8 +9,8 @@ authors:
     affiliation: Independent Researcher
 license: Apache-2.0
 repository-code: "https://github.com/jacobrsullivan/j-space-coherence"
-version: 2.0.0
-date-released: "2026-12-06"
+version: 3.0.0
+date-released: "2026-12-15"
 references:
   - type: article
     title: "Qualifying J++ for Role-Bound Readout and Intervention in Silent Multi-Hop Reasoning"
@@ -21,6 +21,13 @@ references:
     year: 2026
   - type: article
     title: "Input-Site Causal Recombination, Distributed Cross-Attention Bypass, and Probe Confounds in Multi-Hop Language Model Reasoning"
+    authors:
+      - given-names: Jacob
+        family-names: Sullivan
+        affiliation: Independent Researcher
+    year: 2026
+  - type: article
+    title: "Sparse Softmax-KV Bottlenecks, Query-Time Lexical Resolution, and BF16 Split-Cache Fidelity Boundaries in Hybrid Recurrent-Attention Multi-Hop Reasoning"
     authors:
       - given-names: Jacob
         family-names: Sullivan

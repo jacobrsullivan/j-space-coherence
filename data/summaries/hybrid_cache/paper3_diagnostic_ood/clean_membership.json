@@ -1,0 +1,866 @@
+[
+  {
+    "gained": [],
+    "group": 0,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 0,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 0,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 0,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 1,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 1,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 1,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 1,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 2,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 2,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 2,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 2,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 3,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 3,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 3,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 3,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 4,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 4,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 4,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 4,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 5,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 5,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 5,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 5,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 6,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 6,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 6,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 6,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 7,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 7,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 7,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 7,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 8,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 8,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 8,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 8,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 9,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 9,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 9,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 9,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 10,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 10,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 10,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 10,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 11,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 11,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 11,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 11,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 12,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 12,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 12,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 12,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 13,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 13,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 13,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 13,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 14,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 14,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 14,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 14,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 15,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 15,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 15,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 15,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 16,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 16,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 16,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 16,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 17,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 17,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 17,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 17,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 18,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 18,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 18,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 18,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 19,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 19,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 19,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 19,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 20,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 20,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 2,
+    "unsplit": 2
+  },
+  {
+    "gained": [],
+    "group": 20,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 20,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 0,
+    "unsplit": 0
+  },
+  {
+    "gained": [],
+    "group": 21,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 4,
+    "unsplit": 4
+  },
+  {
+    "gained": [],
+    "group": 21,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 21,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 9,
+    "unsplit": 9
+  },
+  {
+    "gained": [],
+    "group": 21,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 1,
+    "unsplit": 1
+  },
+  {
+    "gained": [],
+    "group": 22,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 22,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 22,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 22,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 3,
+    "unsplit": 3
+  },
+  {
+    "gained": [],
+    "group": 23,
+    "hop": "first",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 23,
+    "hop": "first",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  },
+  {
+    "gained": [],
+    "group": 23,
+    "hop": "middle",
+    "lost": [],
+    "population": "factorial",
+    "split": 16,
+    "unsplit": 16
+  },
+  {
+    "gained": [],
+    "group": 23,
+    "hop": "middle",
+    "lost": [],
+    "population": "distinct",
+    "split": 5,
+    "unsplit": 5
+  }
+]

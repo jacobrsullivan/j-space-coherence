@@ -1,0 +1,5 @@
+split,worlds,endpoints,split_eq_full,self_eq_full,whole_eq_donor,discrepant_prompts,failed_checks,affected_worlds,registered_gate
+development,40,64960,3355/3360 (99.851%),2155/2160 (99.769%),2795/2800 (99.821%),5,15,3/40,unqualified (diagnostic + sensitivity bounds)
+locked,16,25984,1343/1344 (99.926%),863/864 (99.884%),1120/1120 (100.000%),1,2,1/16,unqualified (diagnostic + sensitivity bounds)
+ood,24,38976,2013/2016 (99.851%),1295/1296 (99.923%),1678/1680 (99.881%),3,6,3/24,unqualified (diagnostic + sensitivity bounds)
+combined,80,129920,6711/6720 (99.866%),4313/4320 (99.838%),5593/5600 (99.875%),9,23,7/80,9/6720 prompts (8 exact BF16 ties + 1 0.125-logit 1-ULP flip)

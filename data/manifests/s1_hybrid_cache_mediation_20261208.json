@@ -1,0 +1,48 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "checkpoint_s1_dev_eval_b01_025.json": {
+      "sha256": "6318906e62da8dfa68de131046e9c0cc652e414dca68ab565f95cb4b519d20e4",
+      "size_bytes": 274879
+    },
+    "checkpoint_s1_dev_eval_b02_021.json": {
+      "sha256": "e50c212c123915688a1bf202873bccc9fe58759cd618906bbc9d343140aff546",
+      "size_bytes": 275938
+    },
+    "checkpoint_s1_dev_eval_b02_022.json": {
+      "sha256": "706620ca099c5035a322d49677ee2dc65850196e83f95124f39aecc7c549b9f0",
+      "size_bytes": 276516
+    },
+    "checkpoint_s1_dev_eval_b03_024.json": {
+      "sha256": "2be746477296d3d8b0f480d2b574d1ffd1c70b06f3d826df89391839d536f09c",
+      "size_bytes": 275187
+    },
+    "checkpoint_s1_dev_eval_b04_027.json": {
+      "sha256": "9752af654f707028db4ce98a417da29508797f1b9b21adabceebda9dee1e6e46",
+      "size_bytes": 274844
+    },
+    "checkpoint_s1_dev_eval_b05_026.json": {
+      "sha256": "ada234c42a7bf2850e9537f192e405f0d634635b9ccc8719cb69e33b14e25477",
+      "size_bytes": 273409
+    },
+    "checkpoint_s1_dev_eval_b06_027.json": {
+      "sha256": "5b4e6bd2bef3ec3a844c499fa78ed99cbac2edd879ae3af94ace2b46f4c61255",
+      "size_bytes": 275862
+    },
+    "checkpoint_s1_dev_eval_b07_025.json": {
+      "sha256": "a804f069e723cd796bf332e47e9936bbdf915b3ab60bb475fe7a11d9c70b42b2",
+      "size_bytes": 274475
+    },
+    "observations.parquet": {
+      "sha256": "bf3ec4580ba5fbbeba6733d304162024b4e9fc7382c6dc9189ac9724fec75efa",
+      "size_bytes": 37303
+    }
+  },
+  "assay": "s1_hybrid_cache_mediation_20261208",
+  "dtype": "bfloat16",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_hybrid_cache",
+  "run_id": "s1_hybrid_cache_mediation_20261208",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

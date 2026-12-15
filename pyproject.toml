@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "j-space-coherence"
-version = "2.0.0"
+version = "3.0.0"
 description = "Constraint-Consistent Coupling in J-Space: mechanistic interpretability, LP coherence bounds, and causal workspace interventions"
 readme = "README.md"
 license = { text = "Apache-2.0" }

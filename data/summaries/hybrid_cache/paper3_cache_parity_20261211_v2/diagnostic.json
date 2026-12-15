@@ -1,0 +1,757 @@
+{
+  "archived_correct": 8881,
+  "hidden_pair_max": {
+    "registered_split": {
+      "registered_split": 0.0,
+      "registered_unsplit": 0.125,
+      "single_cut_112_direct": 0.140625,
+      "single_cut_112_restacked": 0.140625,
+      "single_cut_128_direct": 0.1875,
+      "single_cut_64_direct": 0.25,
+      "single_full_cache_0": 0.125,
+      "single_full_cache_1": 0.125
+    },
+    "registered_unsplit": {
+      "registered_split": 0.125,
+      "registered_unsplit": 0.0,
+      "single_cut_112_direct": 0.125,
+      "single_cut_112_restacked": 0.125,
+      "single_cut_128_direct": 0.125,
+      "single_cut_64_direct": 0.1875,
+      "single_full_cache_0": 0.25,
+      "single_full_cache_1": 0.25
+    },
+    "single_cut_112_direct": {
+      "registered_split": 0.140625,
+      "registered_unsplit": 0.125,
+      "single_cut_112_direct": 0.0,
+      "single_cut_112_restacked": 0.0,
+      "single_cut_128_direct": 0.125,
+      "single_cut_64_direct": 0.1875,
+      "single_full_cache_0": 0.25,
+      "single_full_cache_1": 0.25
+    },
+    "single_cut_112_restacked": {
+      "registered_split": 0.140625,
+      "registered_unsplit": 0.125,
+      "single_cut_112_direct": 0.0,
+      "single_cut_112_restacked": 0.0,
+      "single_cut_128_direct": 0.125,
+      "single_cut_64_direct": 0.1875,
+      "single_full_cache_0": 0.25,
+      "single_full_cache_1": 0.25
+    },
+    "single_cut_128_direct": {
+      "registered_split": 0.1875,
+      "registered_unsplit": 0.125,
+      "single_cut_112_direct": 0.125,
+      "single_cut_112_restacked": 0.125,
+      "single_cut_128_direct": 0.0,
+      "single_cut_64_direct": 0.25,
+      "single_full_cache_0": 0.25,
+      "single_full_cache_1": 0.25
+    },
+    "single_cut_64_direct": {
+      "registered_split": 0.25,
+      "registered_unsplit": 0.1875,
+      "single_cut_112_direct": 0.1875,
+      "single_cut_112_restacked": 0.1875,
+      "single_cut_128_direct": 0.25,
+      "single_cut_64_direct": 0.0,
+      "single_full_cache_0": 0.25,
+      "single_full_cache_1": 0.25
+    },
+    "single_full_cache_0": {
+      "registered_split": 0.125,
+      "registered_unsplit": 0.25,
+      "single_cut_112_direct": 0.25,
+      "single_cut_112_restacked": 0.25,
+      "single_cut_128_direct": 0.25,
+      "single_cut_64_direct": 0.25,
+      "single_full_cache_0": 0.0,
+      "single_full_cache_1": 0.0
+    },
+    "single_full_cache_1": {
+      "registered_split": 0.125,
+      "registered_unsplit": 0.25,
+      "single_cut_112_direct": 0.25,
+      "single_cut_112_restacked": 0.25,
+      "single_cut_128_direct": 0.25,
+      "single_cut_64_direct": 0.25,
+      "single_full_cache_0": 0.0,
+      "single_full_cache_1": 0.0
+    }
+  },
+  "paths": {
+    "registered_split": {
+      "argmax": 33072,
+      "bay_minus_alternative": -0.125,
+      "competitor_logits": [
+        18.875,
+        19.0
+      ],
+      "fp32_fp64_max_abs_error": 3.0554947443306446e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 33072,
+        "bay_minus_alternative": -0.02376556396484375,
+        "competitor_logits": [
+          18.928062438964844,
+          18.951828002929688
+        ],
+        "ties": 1,
+        "top": [
+          [
+            33072,
+            " Ridge",
+            18.951828002929688
+          ],
+          [
+            8881,
+            " Bay",
+            18.928062438964844
+          ],
+          [
+            51059,
+            " Flint",
+            15.322930335998535
+          ],
+          [
+            2972,
+            " **",
+            13.292879104614258
+          ],
+          [
+            42033,
+            " Maple",
+            12.772114753723145
+          ]
+        ],
+        "word": " Ridge"
+      },
+      "fp64_competitor_logits": [
+        18.92803954816918,
+        18.951797447982244
+      ],
+      "max_hidden_difference_from_single_full": 0.125,
+      "native_fp64_max_abs_error": 0.053039548169181217,
+      "native_fp64_within_tolerance": true,
+      "ties": 1,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          19.0
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.3125
+        ],
+        [
+          2972,
+          " **",
+          13.3125
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Ridge"
+    },
+    "registered_unsplit": {
+      "argmax": 8881,
+      "bay_minus_alternative": 0.0,
+      "competitor_logits": [
+        18.875,
+        18.875
+      ],
+      "fp32_fp64_max_abs_error": 1.794397394405678e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 8881,
+        "bay_minus_alternative": 0.008663177490234375,
+        "competitor_logits": [
+          18.892791748046875,
+          18.88412857055664
+        ],
+        "ties": 1,
+        "top": [
+          [
+            8881,
+            " Bay",
+            18.892791748046875
+          ],
+          [
+            33072,
+            " Ridge",
+            18.88412857055664
+          ],
+          [
+            51059,
+            " Flint",
+            15.3024263381958
+          ],
+          [
+            2972,
+            " **",
+            13.239740371704102
+          ],
+          [
+            42033,
+            " Maple",
+            12.847699165344238
+          ]
+        ],
+        "word": " Bay"
+      },
+      "fp64_competitor_logits": [
+        18.89277380407293,
+        18.884121528972173
+      ],
+      "max_hidden_difference_from_single_full": 0.25,
+      "native_fp64_max_abs_error": 0.017773804072930943,
+      "native_fp64_within_tolerance": true,
+      "ties": 2,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          18.875
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.3125
+        ],
+        [
+          2972,
+          " **",
+          13.25
+        ],
+        [
+          42033,
+          " Maple",
+          12.875
+        ]
+      ],
+      "word": " Bay"
+    },
+    "single_cut_112_direct": {
+      "argmax": 8881,
+      "bay_minus_alternative": 0.0,
+      "competitor_logits": [
+        18.875,
+        18.875
+      ],
+      "fp32_fp64_max_abs_error": 2.800993388518691e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 33072,
+        "bay_minus_alternative": -0.024600982666015625,
+        "competitor_logits": [
+          18.880672454833984,
+          18.9052734375
+        ],
+        "ties": 1,
+        "top": [
+          [
+            33072,
+            " Ridge",
+            18.9052734375
+          ],
+          [
+            8881,
+            " Bay",
+            18.880672454833984
+          ],
+          [
+            51059,
+            " Flint",
+            15.266536712646484
+          ],
+          [
+            2972,
+            " **",
+            13.197748184204102
+          ],
+          [
+            42033,
+            " Maple",
+            12.74205493927002
+          ]
+        ],
+        "word": " Ridge"
+      },
+      "fp64_competitor_logits": [
+        18.88065759618985,
+        18.905301447433885
+      ],
+      "max_hidden_difference_from_single_full": 0.25,
+      "native_fp64_max_abs_error": 0.030301447433885187,
+      "native_fp64_within_tolerance": true,
+      "ties": 2,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          18.875
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.25
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Bay"
+    },
+    "single_cut_112_restacked": {
+      "argmax": 8881,
+      "bay_minus_alternative": 0.0,
+      "competitor_logits": [
+        18.875,
+        18.875
+      ],
+      "fp32_fp64_max_abs_error": 2.800993388518691e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 33072,
+        "bay_minus_alternative": -0.024600982666015625,
+        "competitor_logits": [
+          18.880672454833984,
+          18.9052734375
+        ],
+        "ties": 1,
+        "top": [
+          [
+            33072,
+            " Ridge",
+            18.9052734375
+          ],
+          [
+            8881,
+            " Bay",
+            18.880672454833984
+          ],
+          [
+            51059,
+            " Flint",
+            15.266536712646484
+          ],
+          [
+            2972,
+            " **",
+            13.197748184204102
+          ],
+          [
+            42033,
+            " Maple",
+            12.74205493927002
+          ]
+        ],
+        "word": " Ridge"
+      },
+      "fp64_competitor_logits": [
+        18.88065759618985,
+        18.905301447433885
+      ],
+      "max_hidden_difference_from_single_full": 0.25,
+      "native_fp64_max_abs_error": 0.030301447433885187,
+      "native_fp64_within_tolerance": true,
+      "ties": 2,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          18.875
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.25
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Bay"
+    },
+    "single_cut_128_direct": {
+      "argmax": 8881,
+      "bay_minus_alternative": 0.0,
+      "competitor_logits": [
+        18.875,
+        18.875
+      ],
+      "fp32_fp64_max_abs_error": 2.4321838282048702e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 8881,
+        "bay_minus_alternative": 0.05709648132324219,
+        "competitor_logits": [
+          18.90328598022461,
+          18.846189498901367
+        ],
+        "ties": 1,
+        "top": [
+          [
+            8881,
+            " Bay",
+            18.90328598022461
+          ],
+          [
+            33072,
+            " Ridge",
+            18.846189498901367
+          ],
+          [
+            51059,
+            " Flint",
+            15.315956115722656
+          ],
+          [
+            2972,
+            " **",
+            13.162697792053223
+          ],
+          [
+            42033,
+            " Maple",
+            12.765494346618652
+          ]
+        ],
+        "word": " Bay"
+      },
+      "fp64_competitor_logits": [
+        18.90331030206289,
+        18.846199048217386
+      ],
+      "max_hidden_difference_from_single_full": 0.25,
+      "native_fp64_max_abs_error": 0.028800951782613993,
+      "native_fp64_within_tolerance": true,
+      "ties": 2,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          18.875
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.3125
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Bay"
+    },
+    "single_cut_64_direct": {
+      "argmax": 8881,
+      "bay_minus_alternative": 0.125,
+      "competitor_logits": [
+        19.0,
+        18.875
+      ],
+      "fp32_fp64_max_abs_error": 9.478710126131773e-06,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 8881,
+        "bay_minus_alternative": 0.03397941589355469,
+        "competitor_logits": [
+          18.94350814819336,
+          18.909528732299805
+        ],
+        "ties": 1,
+        "top": [
+          [
+            8881,
+            " Bay",
+            18.94350814819336
+          ],
+          [
+            33072,
+            " Ridge",
+            18.909528732299805
+          ],
+          [
+            51059,
+            " Flint",
+            15.2554349899292
+          ],
+          [
+            2972,
+            " **",
+            13.215889930725098
+          ],
+          [
+            42033,
+            " Maple",
+            12.699593544006348
+          ]
+        ],
+        "word": " Bay"
+      },
+      "fp64_competitor_logits": [
+        18.943504888033203,
+        18.90953821100993
+      ],
+      "max_hidden_difference_from_single_full": 0.25,
+      "native_fp64_max_abs_error": 0.056495111966796685,
+      "native_fp64_within_tolerance": true,
+      "ties": 1,
+      "top": [
+        [
+          8881,
+          " Bay",
+          19.0
+        ],
+        [
+          33072,
+          " Ridge",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.25
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.6875
+        ]
+      ],
+      "word": " Bay"
+    },
+    "single_full_cache_0": {
+      "argmax": 33072,
+      "bay_minus_alternative": -0.125,
+      "competitor_logits": [
+        18.875,
+        19.0
+      ],
+      "fp32_fp64_max_abs_error": 2.024503191933036e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 33072,
+        "bay_minus_alternative": -0.048633575439453125,
+        "competitor_logits": [
+          18.92810821533203,
+          18.976741790771484
+        ],
+        "ties": 1,
+        "top": [
+          [
+            33072,
+            " Ridge",
+            18.976741790771484
+          ],
+          [
+            8881,
+            " Bay",
+            18.92810821533203
+          ],
+          [
+            51059,
+            " Flint",
+            15.350915908813477
+          ],
+          [
+            2972,
+            " **",
+            13.216422080993652
+          ],
+          [
+            42033,
+            " Maple",
+            12.757136344909668
+          ]
+        ],
+        "word": " Ridge"
+      },
+      "fp64_competitor_logits": [
+        18.92810105602257,
+        18.976721545739565
+      ],
+      "max_hidden_difference_from_single_full": 0.0,
+      "native_fp64_max_abs_error": 0.05310105602256954,
+      "native_fp64_within_tolerance": true,
+      "ties": 1,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          19.0
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.375
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Ridge"
+    },
+    "single_full_cache_1": {
+      "argmax": 33072,
+      "bay_minus_alternative": -0.125,
+      "competitor_logits": [
+        18.875,
+        19.0
+      ],
+      "fp32_fp64_max_abs_error": 2.024503191933036e-05,
+      "fp32_fp64_within_tolerance": true,
+      "fp32_readout": {
+        "argmax": 33072,
+        "bay_minus_alternative": -0.048633575439453125,
+        "competitor_logits": [
+          18.92810821533203,
+          18.976741790771484
+        ],
+        "ties": 1,
+        "top": [
+          [
+            33072,
+            " Ridge",
+            18.976741790771484
+          ],
+          [
+            8881,
+            " Bay",
+            18.92810821533203
+          ],
+          [
+            51059,
+            " Flint",
+            15.350915908813477
+          ],
+          [
+            2972,
+            " **",
+            13.216422080993652
+          ],
+          [
+            42033,
+            " Maple",
+            12.757136344909668
+          ]
+        ],
+        "word": " Ridge"
+      },
+      "fp64_competitor_logits": [
+        18.92810105602257,
+        18.976721545739565
+      ],
+      "max_hidden_difference_from_single_full": 0.0,
+      "native_fp64_max_abs_error": 0.05310105602256954,
+      "native_fp64_within_tolerance": true,
+      "ties": 1,
+      "top": [
+        [
+          33072,
+          " Ridge",
+          19.0
+        ],
+        [
+          8881,
+          " Bay",
+          18.875
+        ],
+        [
+          51059,
+          " Flint",
+          15.375
+        ],
+        [
+          2972,
+          " **",
+          13.1875
+        ],
+        [
+          42033,
+          " Maple",
+          12.75
+        ]
+      ],
+      "word": " Ridge"
+    }
+  },
+  "prefix": 112,
+  "reconstruction_pass": true,
+  "replay_mismatches": [],
+  "replayed": 96,
+  "source_sha": "91f65e9c597ddc1869f9ea49abc4b93d503954ddcf9aca013ac447b7e0c061d2",
+  "suffix": 62
+}

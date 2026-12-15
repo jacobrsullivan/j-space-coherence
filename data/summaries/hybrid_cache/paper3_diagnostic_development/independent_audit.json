@@ -1,0 +1,12 @@
+{
+  "affected_groups": [
+    4,
+    17,
+    27
+  ],
+  "all_assigned_contrasts": 84,
+  "clean_membership_records": 160,
+  "manifest_sha256": "c831350b1f84c98f2822716b9bd72660991bacd4ed4775b347682e303afaa820",
+  "script_sha256": "3b73ed358eb6754f3389ea06b4ebc566ec34e5748ac53069e67124d77aada17f",
+  "worlds": 40
+}

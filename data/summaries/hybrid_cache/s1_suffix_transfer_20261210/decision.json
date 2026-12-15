@@ -1,0 +1,236 @@
+{
+  "worlds": [
+    "fresh_s1_dev_00",
+    "fresh_s1_dev_01",
+    "fresh_s1_dev_02",
+    "fresh_s1_dev_03",
+    "fresh_s1_dev_04",
+    "fresh_s1_dev_05",
+    "fresh_s1_dev_06",
+    "fresh_s1_dev_07"
+  ],
+  "rows": 10432,
+  "metrics": {
+    "interaction_first": {
+      "point": 0.25,
+      "ci": [
+        0.0625,
+        0.46875
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": -0.125,
+        "fresh_s1_dev_01": 0.0,
+        "fresh_s1_dev_02": 0.25,
+        "fresh_s1_dev_03": 0.125,
+        "fresh_s1_dev_04": 0.5,
+        "fresh_s1_dev_05": 0.875,
+        "fresh_s1_dev_06": 0.25,
+        "fresh_s1_dev_07": 0.125
+      }
+    },
+    "output_first_all": {
+      "point": 0.8125,
+      "ci": [
+        0.671875,
+        0.9375
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.75,
+        "fresh_s1_dev_01": 0.75,
+        "fresh_s1_dev_02": 0.875,
+        "fresh_s1_dev_03": 1.0,
+        "fresh_s1_dev_04": 1.0,
+        "fresh_s1_dev_05": 1.0,
+        "fresh_s1_dev_06": 0.75,
+        "fresh_s1_dev_07": 0.375
+      }
+    },
+    "output_first_table": {
+      "point": 0.28125,
+      "ci": [
+        0.203125,
+        0.359375
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.375,
+        "fresh_s1_dev_01": 0.375,
+        "fresh_s1_dev_02": 0.25,
+        "fresh_s1_dev_03": 0.25,
+        "fresh_s1_dev_04": 0.125,
+        "fresh_s1_dev_05": 0.25,
+        "fresh_s1_dev_06": 0.5,
+        "fresh_s1_dev_07": 0.125
+      }
+    },
+    "output_first_query": {
+      "point": 0.8125,
+      "ci": [
+        0.671875,
+        0.9375
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.75,
+        "fresh_s1_dev_01": 0.75,
+        "fresh_s1_dev_02": 0.875,
+        "fresh_s1_dev_03": 1.0,
+        "fresh_s1_dev_04": 1.0,
+        "fresh_s1_dev_05": 1.0,
+        "fresh_s1_dev_06": 0.75,
+        "fresh_s1_dev_07": 0.375
+      }
+    },
+    "query_minus_table_first": {
+      "point": 0.53125,
+      "ci": [
+        0.375,
+        0.6875
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.375,
+        "fresh_s1_dev_01": 0.375,
+        "fresh_s1_dev_02": 0.625,
+        "fresh_s1_dev_03": 0.75,
+        "fresh_s1_dev_04": 0.875,
+        "fresh_s1_dev_05": 0.75,
+        "fresh_s1_dev_06": 0.25,
+        "fresh_s1_dev_07": 0.25
+      }
+    },
+    "interaction_middle": {
+      "point": 0.109375,
+      "ci": [
+        0.015625,
+        0.234375
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.0,
+        "fresh_s1_dev_01": 0.0,
+        "fresh_s1_dev_02": 0.5,
+        "fresh_s1_dev_03": 0.0,
+        "fresh_s1_dev_04": 0.25,
+        "fresh_s1_dev_05": 0.0,
+        "fresh_s1_dev_06": 0.0,
+        "fresh_s1_dev_07": 0.125
+      }
+    },
+    "output_middle_all": {
+      "point": 0.8125,
+      "ci": [
+        0.671875,
+        0.9375
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.75,
+        "fresh_s1_dev_01": 0.75,
+        "fresh_s1_dev_02": 0.875,
+        "fresh_s1_dev_03": 1.0,
+        "fresh_s1_dev_04": 1.0,
+        "fresh_s1_dev_05": 1.0,
+        "fresh_s1_dev_06": 0.75,
+        "fresh_s1_dev_07": 0.375
+      }
+    },
+    "output_middle_table": {
+      "point": 0.765625,
+      "ci": [
+        0.625,
+        0.890625
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.75,
+        "fresh_s1_dev_01": 0.75,
+        "fresh_s1_dev_02": 0.75,
+        "fresh_s1_dev_03": 1.0,
+        "fresh_s1_dev_04": 0.625,
+        "fresh_s1_dev_05": 1.0,
+        "fresh_s1_dev_06": 0.875,
+        "fresh_s1_dev_07": 0.375
+      }
+    },
+    "output_middle_query": {
+      "point": 0.828125,
+      "ci": [
+        0.671875,
+        0.953125
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.75,
+        "fresh_s1_dev_01": 0.75,
+        "fresh_s1_dev_02": 0.875,
+        "fresh_s1_dev_03": 1.0,
+        "fresh_s1_dev_04": 1.0,
+        "fresh_s1_dev_05": 1.0,
+        "fresh_s1_dev_06": 0.875,
+        "fresh_s1_dev_07": 0.375
+      }
+    },
+    "query_minus_table_middle": {
+      "point": 0.0625,
+      "ci": [
+        0.0,
+        0.15625
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.0,
+        "fresh_s1_dev_01": 0.0,
+        "fresh_s1_dev_02": 0.125,
+        "fresh_s1_dev_03": 0.0,
+        "fresh_s1_dev_04": 0.375,
+        "fresh_s1_dev_05": 0.0,
+        "fresh_s1_dev_06": 0.0,
+        "fresh_s1_dev_07": 0.0
+      }
+    },
+    "signed_hop_contrast": {
+      "point": -0.109375,
+      "ci": [
+        -0.234375,
+        -0.007617187500002842
+      ],
+      "worlds": {
+        "fresh_s1_dev_00": 0.0625,
+        "fresh_s1_dev_01": -0.125,
+        "fresh_s1_dev_02": 0.0,
+        "fresh_s1_dev_03": -0.1875,
+        "fresh_s1_dev_04": 0.0625,
+        "fresh_s1_dev_05": -0.4375,
+        "fresh_s1_dev_06": -0.25,
+        "fresh_s1_dev_07": 0.0
+      }
+    }
+  },
+  "controls": {
+    "prefix": {
+      "unused_alternate": 7,
+      "unused_new_alternate": 0,
+      "inactive_assigned": 448,
+      "inactive_receiver": 336,
+      "inactive_changed": 6,
+      "strict": false
+    },
+    "output": {
+      "unused_alternate": 9,
+      "unused_new_alternate": 0,
+      "inactive_assigned": 576,
+      "inactive_receiver": 432,
+      "inactive_changed": 4,
+      "strict": false
+    }
+  },
+  "parity": {
+    "split": {
+      "matched": 192,
+      "missed": 0
+    },
+    "empty": {
+      "matched": 512,
+      "missed": 0
+    },
+    "sham": {
+      "matched": 1728,
+      "missed": 0
+    }
+  },
+  "replication_pass": false,
+  "suffix_whole_pass": false
+}

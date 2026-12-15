@@ -1,0 +1,61 @@
+{
+  "bundle_observation_counts": {
+    "paper3_closeout_v2_development": 64960,
+    "paper3_closeout_v2_locked": 25984,
+    "paper3_closeout_v2_ood": 38976,
+    "s1_attention_bands_20261209": 5120,
+    "s1_crossed_query_maps_20261210": 1728,
+    "s1_hybrid_cache_mediation_20261208": 3456,
+    "s1_suffix_transfer_20261210": 10432
+  },
+  "closeout_observations": 129920,
+  "closeout_prompts": 6720,
+  "closeout_split_discrepant_prompts": 9,
+  "closeout_worlds": {
+    "development": 40,
+    "locked": 16,
+    "ood": 24,
+    "total": 80
+  },
+  "headline_contrasts": {
+    "code_attn_minus_rec_pp": {
+      "development": 100.0,
+      "locked": 100.0,
+      "ood": 100.0
+    },
+    "kv_head2_middle_drop_pp": {
+      "development": 95.0,
+      "locked": 90.6,
+      "ood": 60.4
+    },
+    "math_attn_minus_rec_pp": {
+      "development": 100.0,
+      "locked": 100.0,
+      "ood": 100.0
+    },
+    "ood_hop1_hybrid_shift_pct": {
+      "attention_only": 37.5,
+      "linear_only": 16.7,
+      "table_12block": 4.2,
+      "whole": 72.9
+    },
+    "prose_attn_minus_rec_pp": {
+      "development": 98.1,
+      "locked": 98.4,
+      "ood": 77.1
+    },
+    "query_word_minus_row_hop1_pp": {
+      "development": 96.6,
+      "locked": 91.9,
+      "ood": 74.4
+    },
+    "query_word_minus_row_hop2_pp": {
+      "development": 96.5,
+      "locked": 91.9,
+      "ood": 77.5
+    }
+  },
+  "preparatory_observations": 20736,
+  "registered_confirmatory_verdict": "unqualified_exact_bf16_split_parity",
+  "total_campaign_observations": 150656
+}

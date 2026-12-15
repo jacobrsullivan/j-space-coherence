@@ -1,0 +1,49 @@
+{
+  "head_shard_sha256": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6",
+  "hidden_sha256": "cca927db8417e0b57dab64fdaa8c7a49a07797f3231753abb1b00cbd35a87459",
+  "implementation_sha256": "b227d3b6ed926f7415d6d551d891478f481fbdbb36a76f246bf0d4fae8c315f8",
+  "native_diagnostic_sha256": "27172ca0fb89335c7d51cd541e6369cb201d63fe060dbee8d2d0d233d4084394",
+  "paths": [
+    {
+      "fp64_winner": 33072,
+      "max_retained_error": 3.0554947443306446e-05,
+      "path": "registered_split"
+    },
+    {
+      "fp64_winner": 8881,
+      "max_retained_error": 1.794397394405678e-05,
+      "path": "registered_unsplit"
+    },
+    {
+      "fp64_winner": 33072,
+      "max_retained_error": 2.800993388518691e-05,
+      "path": "single_cut_112_direct"
+    },
+    {
+      "fp64_winner": 33072,
+      "max_retained_error": 2.800993388518691e-05,
+      "path": "single_cut_112_restacked"
+    },
+    {
+      "fp64_winner": 8881,
+      "max_retained_error": 2.4321838282048702e-05,
+      "path": "single_cut_128_direct"
+    },
+    {
+      "fp64_winner": 8881,
+      "max_retained_error": 1.6824182239361107e-05,
+      "path": "single_cut_64_direct"
+    },
+    {
+      "fp64_winner": 33072,
+      "max_retained_error": 2.024503191933036e-05,
+      "path": "single_full_cache_0"
+    },
+    {
+      "fp64_winner": 33072,
+      "max_retained_error": 2.024503191933036e-05,
+      "path": "single_full_cache_1"
+    }
+  ],
+  "vocabulary": 248320
+}

@@ -1,0 +1,23 @@
+{
+  "fidelity": {
+    "natural": [
+      320,
+      320
+    ],
+    "same_map": [
+      704,
+      704
+    ],
+    "self_patch": [
+      192,
+      192
+    ]
+  },
+  "pass_fidelity": true,
+  "decisions": {
+    "first": "donor_map_copy",
+    "middle": "donor_map_copy"
+  },
+  "rows": 1728,
+  "assignments": 352
+}

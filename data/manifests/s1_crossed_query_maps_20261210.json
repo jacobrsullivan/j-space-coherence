@@ -1,0 +1,80 @@
+{
+  "archive_root": "runs",
+  "artifacts": {
+    "fresh_s1_dev_00.json": {
+      "sha256": "d7a7d26759e98ea05e20fbf3c9b405b6bbb04533507819300108481cebc11e48",
+      "size_bytes": 157
+    },
+    "fresh_s1_dev_00.parquet": {
+      "sha256": "49d7502fcefcb1567ab6355733fba0398688dff3cc2788f6a8cfd8cb9b65fc52",
+      "size_bytes": 8823
+    },
+    "fresh_s1_dev_01.json": {
+      "sha256": "85de3218d62d7372fe1937790af824b37a0f6075a7b0362026bc0f1d7f1a5e38",
+      "size_bytes": 158
+    },
+    "fresh_s1_dev_01.parquet": {
+      "sha256": "1304c0316f4ee742d5dd2358b92ae10528788a148aee277d341ac250e3c16b0e",
+      "size_bytes": 8794
+    },
+    "fresh_s1_dev_02.json": {
+      "sha256": "9ed46aaf192942629033a1a99c87597930c4881bfada3ac1a18d06c5fa503860",
+      "size_bytes": 158
+    },
+    "fresh_s1_dev_02.parquet": {
+      "sha256": "bfff2b6c37b9bb1b7be7c204181fae20217b4585ef824bf2c3311df704f5da3c",
+      "size_bytes": 8806
+    },
+    "fresh_s1_dev_03.json": {
+      "sha256": "81855f2c248c7fc356f3cb69e00611f91a5c9de41c319b6cbd407ab7a8c34ceb",
+      "size_bytes": 156
+    },
+    "fresh_s1_dev_03.parquet": {
+      "sha256": "d443617fcbffb89ab4d4821b099a3aabe3de1c507277458b9ba0c157e5dfcb41",
+      "size_bytes": 8789
+    },
+    "fresh_s1_dev_04.json": {
+      "sha256": "28c4f85c8d1ba679d3723d9d48ca39a075c5b4b0c1214384d6c9086b09d55640",
+      "size_bytes": 157
+    },
+    "fresh_s1_dev_04.parquet": {
+      "sha256": "643f163aa364a403cfed016835e756ec0cecf7ab3d4d08e654ce44899576a00a",
+      "size_bytes": 8795
+    },
+    "fresh_s1_dev_05.json": {
+      "sha256": "0b4fc09bde6053986cf73f0ee6c7a6894b1ae4dc0b417570438e60a026758fda",
+      "size_bytes": 157
+    },
+    "fresh_s1_dev_05.parquet": {
+      "sha256": "d69718b450cf22e09f4d20b4d1c46600d08862c8ced6af80c9d15474a0c054d5",
+      "size_bytes": 8806
+    },
+    "fresh_s1_dev_06.json": {
+      "sha256": "4e8d26513e7dadfa3650137425b18ae48eb5b4a7940192a6ef944abe0ea52eac",
+      "size_bytes": 157
+    },
+    "fresh_s1_dev_06.parquet": {
+      "sha256": "87eee64825fe17d95be94e188c1748c4b24e7d8e0852a4e9baa168dfd79782d7",
+      "size_bytes": 8823
+    },
+    "fresh_s1_dev_07.json": {
+      "sha256": "b4d423bd78e862afaf2d0099840f111a43c362d3a6afa9f822870cef02677a6a",
+      "size_bytes": 158
+    },
+    "fresh_s1_dev_07.parquet": {
+      "sha256": "62a70f6a01510d6b3c3783c0eaeb87ddeb380b27fc8429c23a523ef265023c1f",
+      "size_bytes": 8818
+    },
+    "observations.parquet": {
+      "sha256": "594badbe9ce71af36bb55dd132caa874a20daf8035638d7f86d4a18d73cca7c1",
+      "size_bytes": 42582
+    }
+  },
+  "assay": "s1_crossed_query_maps_20261210",
+  "dtype": "bfloat16",
+  "model_repo": "Qwen/Qwen3.6-27B",
+  "model_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "paper": "2026_hybrid_cache",
+  "run_id": "s1_crossed_query_maps_20261210",
+  "tokenizer_revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5"
+}

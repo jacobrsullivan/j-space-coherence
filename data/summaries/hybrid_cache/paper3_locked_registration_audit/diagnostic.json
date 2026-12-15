@@ -1,0 +1,338 @@
+{
+  "changed_prompts": 12,
+  "conflicts": [
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "base",
+        0,
+        0
+      ],
+      "oracle": 19,
+      "previous": [
+        {
+          "answer": 19,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "base",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "4c528b2aace8c874b3528aacfdce3f5da5f6d6850ffd778dee19e0dd67be2c2d"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "base",
+        0,
+        1
+      ],
+      "oracle": 17,
+      "previous": [
+        {
+          "answer": 17,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "base",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "e30e5489a61c1159ed8283b7feb0f4ddd8f19f4c130aa4f4bb8e968118a7032d"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "base_unused",
+        0,
+        0
+      ],
+      "oracle": 19,
+      "previous": [
+        {
+          "answer": 19,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "base_unused",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "0285fd4d2002ccbe2efcda55b788b8887a9bc5e22f308cec4bde48c50eb5a083"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "base_unused",
+        0,
+        1
+      ],
+      "oracle": 17,
+      "previous": [
+        {
+          "answer": 17,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "base_unused",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "2eab924aa396812b3009c7841a57467882be47df1d48dcc26f9733792d20f71a"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "first",
+        0,
+        0
+      ],
+      "oracle": 20,
+      "previous": [
+        {
+          "answer": 20,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "first",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "a89b35043691889ccade0be6a69a20d46370194079ef5d7355aecdb1330041cd"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "first",
+        0,
+        1
+      ],
+      "oracle": 18,
+      "previous": [
+        {
+          "answer": 18,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "first",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "1ddddacbf76d82b71c4c29e5b3b038c811f6a00bf02ce63709c26ca73bfadb87"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "first_unused",
+        0,
+        0
+      ],
+      "oracle": 20,
+      "previous": [
+        {
+          "answer": 20,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "first_unused",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "041e30cb6debdbff8be1369afb82c166b640a3216cc6cbd896028814c82c82de"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "first_unused",
+        0,
+        1
+      ],
+      "oracle": 18,
+      "previous": [
+        {
+          "answer": 18,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "first_unused",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "8d262aacd076f4f364dc30dc51bb84acd4c2fad811b9ff49b8df55cf671fbb10"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "middle",
+        0,
+        0
+      ],
+      "oracle": 22,
+      "previous": [
+        {
+          "answer": 22,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "middle",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "82c4668085023f67d32725d78c4801673a59498694a9f0b4bfb35c252ba0baa0"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "middle",
+        0,
+        1
+      ],
+      "oracle": 20,
+      "previous": [
+        {
+          "answer": 20,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "middle",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "360a074615c87034a51a1b62aa36852eb5b6fad6f1f164823f639d1f0e696d93"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "middle_unused",
+        0,
+        0
+      ],
+      "oracle": 22,
+      "previous": [
+        {
+          "answer": 22,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "middle_unused",
+            0,
+            0
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "0fe135bc3749056f7f8d00961e01aa3cc8a53ab21164d186e4921db3c02e3811"
+    },
+    {
+      "domain": "code",
+      "group": 7,
+      "historical": false,
+      "key": [
+        "middle_unused",
+        0,
+        1
+      ],
+      "oracle": 20,
+      "previous": [
+        {
+          "answer": 20,
+          "domain": "code",
+          "group": 21,
+          "key": [
+            "middle_unused",
+            0,
+            1
+          ],
+          "split": "development"
+        }
+      ],
+      "prompt_sha": "ca649e35518416f857b8e477bc2321aa184646bacd33d2f26c45a3bbe5bed39a"
+    }
+  ],
+  "development_unique": 3360,
+  "groups": 16,
+  "historical_unique": 640,
+  "model_observations": 0,
+  "original_candidates": 1344,
+  "original_digest": "bd6477fb9d23d4837abad23c09ef21a8c24e7c8b5d7760376f75782b8a6cadff",
+  "original_unique": 1344,
+  "proposed_digest": "e3688d098cdf789df2b858e7f1fd45ceb0e64845ae84e7c8b5febe0c995f3613",
+  "proposed_overlaps": 0,
+  "retries": [
+    {
+      "accepted": true,
+      "attempt": 1,
+      "collisions": [],
+      "domain": "code",
+      "group": 7,
+      "prompts": [
+        "21ebcc085e0387141ab69cf6448e0bbeacc74f0d6cc49b3e3c537701acaf3908",
+        "84cd2d3b64d8065f79f76e4bb358f5adb194e0c3ee61d48da120d2c7c5184811",
+        "8cd72a8aadc5562eddb524ca9f6bcfec0f9f0ed257204e08f6f65e6955f7a344",
+        "88af9d3dab18a47e3432535853af7d3cf38da97cd0b9088c3386d1e73b923e10",
+        "8bf1c8e5e4cfc9114046bb622e100f29d7c3a6262c864409f018561d49b4df40",
+        "485f709948279ba49cbc6ef7dc12670ca4e42945e32a31c7f22ad64d03aacaf0",
+        "d89ec24e2f3d5850a18fbf04a0307454676eb22a30ef37aadbde5a27c8acf6b0",
+        "a29b0865f5dd367bd3dbcc1b58ccb866f6e59a1e03a10a7639b827c887367e3f",
+        "f5a15726b5e4f40e0cc750c4201263a56a98be08b9f6aa1ac7c51e65a20e76ac",
+        "3ec6b8ce4fc2007ff5786e04410ee7ef71ab357aefab99582afb1e9e4f9b021b",
+        "8647e8d752a7ed29033f83fc8af250cc8c6cd0a46089a7cf76e5ef047b958ae1",
+        "b8cc45b395917d271b98e3975f9f64229f4e514be701ead7a40e594c76946f24"
+      ]
+    }
+  ],
+  "split": "locked"
+}
